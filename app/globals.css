@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/*
+ * The look comes from machine-read answer sheets: violet form ink on white
+ * paper, and dark pencil marks for what the player has filled in.
+ */
+@theme {
+  --font-sans: "Fira Sans", system-ui, sans-serif;
+  --font-condensed: "Fira Sans Condensed", "Fira Sans", system-ui, sans-serif;
+
+  --color-ink: #1f1433;
+  --color-muted: #65577d;
+  --color-violet: #5b08a7;
+  --color-violet-deep: #43047d;
+  --color-line: #d5c4ea;
+  --color-wash: #f4effa;
+  --color-pencil: #2b2b31;
+  --color-pass: #00704a;
+  --color-danger: #b01f2e;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    overflow-y: scroll;
+  }
+  body {
+    @apply bg-wash font-sans text-base leading-relaxed text-ink;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-condensed leading-tight font-semibold text-balance;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-violet;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center rounded-md px-4 font-semibold whitespace-nowrap transition-colors disabled:cursor-default disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-violet text-white not-disabled:hover:bg-violet-deep;
+  }
+  .btn-outline {
+    @apply border border-violet text-violet not-disabled:hover:bg-wash;
+  }
+  .btn-quiet {
+    @apply px-3 text-violet not-disabled:hover:bg-wash;
+  }
+  .btn-danger {
+    @apply bg-danger text-white not-disabled:hover:brightness-90;
+  }
+  .field {
+    @apply min-h-11 w-full rounded-md border border-line bg-white px-3 py-2 text-ink placeholder:text-muted/70 focus:border-violet;
+  }
+  .link {
+    @apply font-semibold text-violet underline underline-offset-4 hover:text-violet-deep;
+  }
+  /* A sheet of paper. Rows inside are separated by printed form lines. */
+  .sheet {
+    @apply border-y border-line bg-white sm:border-x;
+  }
+}
