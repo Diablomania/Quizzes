@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { signup } from "@/actions/auth";
 import { AuthForm } from "@/components/auth-form";
+import { GuestPanel } from "@/components/guest-panel";
 
 export const metadata: Metadata = { title: "Create an account" };
 
 export default function SignupPage() {
   return (
-    <>
-      <h1 className="mb-6 text-4xl">Create an account</h1>
+    <GuestPanel title="Create an account">
       <AuthForm action={signup} fields={["name", "email", "new-password"]} submit="Create account" />
       <p className="mt-6">
         Already have one?{" "}
@@ -16,6 +16,6 @@ export default function SignupPage() {
           Log in
         </Link>
       </p>
-    </>
+    </GuestPanel>
   );
 }

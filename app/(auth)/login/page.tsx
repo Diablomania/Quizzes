@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { login } from "@/actions/auth";
 import { AuthForm } from "@/components/auth-form";
+import { GuestPanel } from "@/components/guest-panel";
 
 export const metadata: Metadata = { title: "Log in" };
 
@@ -14,8 +15,7 @@ const LINK_NOTICES: Record<string, string> = {
 
 export default function LoginPage({ searchParams }: PageProps<"/login">) {
   return (
-    <>
-      <h1 className="mb-6 text-4xl">Log in</h1>
+    <GuestPanel title="Log in">
       <Suspense>
         <LinkNotice searchParams={searchParams} />
       </Suspense>
@@ -28,7 +28,7 @@ export default function LoginPage({ searchParams }: PageProps<"/login">) {
           Forgot your password?
         </Link>
       </p>
-    </>
+    </GuestPanel>
   );
 }
 

@@ -2,7 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
 import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/env";
 
-const GUEST_PAGES = ["/login", "/signup", "/forgot"];
+const GUEST_PAGES = ["/welcome", "/login", "/signup", "/forgot"];
 
 /** Keeps the session fresh and sends people to the right side of the sign-in page. */
 export async function proxy(request: NextRequest) {
@@ -38,7 +38,7 @@ export async function proxy(request: NextRequest) {
   const isGuestPage = GUEST_PAGES.includes(pathname);
 
   if (!signedIn && !isGuestPage && !pathname.startsWith("/auth/")) {
-    return redirectTo("/login");
+    return redirectTo(pathname === "/" ? "/welcome" : "/login");
   }
   if (signedIn && isGuestPage) {
     // The account was deleted while its session was still valid, see lib/auth.ts.

@@ -102,7 +102,7 @@ export function QuizPlayer({ quiz }: { quiz: QuizSummary }) {
             {pending ? "Starting…" : "Start"}
           </button>
           <p className="mt-3 text-muted">
-            The clock starts right away. A question can have more than one right answer.
+            The clock starts right away. A question can have more than one right answer, and a wrong one can cost points.
           </p>
         </>
       ) : (

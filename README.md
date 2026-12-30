@@ -9,7 +9,8 @@ Next.js 16, React 19, Supabase, Tailwind 4. Окремого бекенду не
 
 1. Створіть новий проєкт на [supabase.com](https://supabase.com). Регіон: **Central EU (Frankfurt)**.
 2. **SQL Editor** → вставте весь файл `supabase/migrations/20261230000000_init.sql` → **Run**.
-3. За бажанням так само виконайте `supabase/seed.sql`: він додасть один тест для прикладу.
+3. Так само виконайте `supabase/content.sql`: він додасть 10 готових тестів по 10 питань. Повторний запуск нічого не дублює.
+   Якщо потрібен лише один короткий приклад, візьміть `supabase/seed.sql`.
 4. **Authentication → Sign In / Providers → Email** → вимкніть **Confirm email**.
 
 Про пункт 4: вбудована пошта Supabase пише лише учасникам вашої команди в Supabase, тому з увімкненим
@@ -62,7 +63,8 @@ npm run dev                  # http://localhost:3000
 | --- | --- |
 | `supabase/migrations/` | Таблиці, права доступу, підрахунок балів |
 | `app/(app)/` | Сторінки після входу: тести, результати, користувачі, акаунт |
-| `app/(auth)/` | Вхід, реєстрація, забутий пароль |
+| `app/(auth)/` | Вступний екран з анімацією, вхід, реєстрація, забутий пароль |
+| `supabase/content.sql` | Готові тести |
 | `actions/` | Усі зміни даних |
 | `lib/data.ts` | Усе читання даних |
 | `components/quiz-player.tsx` | Проходження тесту |

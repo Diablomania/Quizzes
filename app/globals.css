@@ -24,6 +24,11 @@
     color-scheme: light;
     overflow-y: scroll;
   }
+  html:has(.night) {
+    color-scheme: dark;
+    overflow-y: auto;
+    background: black;
+  }
   body {
     @apply bg-wash font-sans text-base leading-relaxed text-ink;
   }
@@ -61,6 +66,24 @@
   }
   .link {
     @apply font-semibold text-violet underline underline-offset-4 hover:text-violet-deep;
+  }
+  /* Guest pages: the same parts on a dark background. */
+  .night {
+    --color-ink: #e5e7eb;
+    --color-muted: #b3b9c6;
+    --color-violet: #ffffff;
+    --color-violet-deep: #d1d5db;
+    --font-sans: "Figtree", "Fira Sans", system-ui, sans-serif;
+    --font-condensed: var(--font-sans);
+    @apply font-sans text-ink;
+  }
+  .night .btn-primary {
+    @apply bg-[#1d4ed8] not-disabled:hover:bg-[#1e40af];
+  }
+  .night .field,
+  .night [role="status"],
+  .night [role="alert"] {
+    @apply bg-white text-[#1f2937];
   }
   /* A sheet of paper. Rows inside are separated by printed form lines. */
   .sheet {

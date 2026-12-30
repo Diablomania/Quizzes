@@ -5,5 +5,5 @@ import { createClient } from "@/lib/supabase";
 export async function POST(request: NextRequest) {
   const supabase = await createClient();
   await supabase.auth.signOut({ scope: "local" });
-  return NextResponse.redirect(new URL("/login", request.url), 303);
+  return NextResponse.redirect(new URL("/welcome", request.url), 303);
 }

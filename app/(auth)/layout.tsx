@@ -1,14 +1,16 @@
-import Image from "next/image";
-import icon from "../icon.svg";
+import "@fontsource/figtree/400.css";
+import "@fontsource/figtree/600.css";
 
-export default function AuthLayout({ children }: LayoutProps<"/">) {
+/** Three pulsing lights on a dark sky: the look of the previous site, QuizzesV2. */
+export default function GuestLayout({ children }: LayoutProps<"/">) {
   return (
-    <main className="mx-auto max-w-md px-4 py-10 sm:py-20">
-      <p className="mb-8 flex items-center gap-2.5 font-condensed text-2xl font-semibold">
-        <Image src={icon} alt="" width={28} height={28} unoptimized />
-        IT Quizzes
-      </p>
-      {children}
-    </main>
+    <div className="night relative min-h-dvh overflow-hidden bg-linear-to-b/srgb from-[#581c87] via-[#111827] to-black">
+      <div aria-hidden className="absolute inset-0">
+        <div className="absolute top-1/4 left-1/4 size-[500px] animate-pulse rounded-full bg-[#9333ea] opacity-50 blur-3xl" />
+        <div className="absolute top-2/3 left-2/3 size-[300px] animate-pulse rounded-full bg-[#ec4899] opacity-40 blur-3xl" />
+        <div className="absolute top-1/3 right-1/3 size-[400px] animate-pulse rounded-full bg-[#3b82f6] opacity-30 blur-3xl" />
+      </div>
+      <main className="relative flex min-h-dvh flex-col items-center justify-center px-4 py-10">{children}</main>
+    </div>
   );
 }
