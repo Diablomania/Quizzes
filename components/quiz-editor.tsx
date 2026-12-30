@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, useTransition } from "react";
+import { useEffect, useId, useMemo, useState, useTransition } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { saveQuiz } from "@/actions/quizzes";
@@ -56,13 +56,22 @@ function textField(text: Text, lang: Lang, onChange: (text: Text) => void, hint 
 }
 
 /** The whole quiz is edited in the browser and saved with one button. */
-export function QuizEditor({ quiz, isNew = false }: { quiz: QuizDraft; isNew?: boolean }) {
+export function QuizEditor({
+  quiz,
+  categories,
+  isNew = false,
+}: {
+  quiz: QuizDraft;
+  categories: Text[];
+  isNew?: boolean;
+}) {
   const t = useT();
   const [lang, setLang] = useState(useLang());
   const [draft, setDraft] = useState(() => toDraft(quiz));
   const [saved, setSaved] = useState(draft);
   const [error, setError] = useState<Key | null>(null);
   const [pending, startTransition] = useTransition();
+  const categoryList = useId();
   const router = useRouter();
   const toast = useToast();
 
@@ -93,14 +102,31 @@ export function QuizEditor({ quiz, isNew = false }: { quiz: QuizDraft; isNew?: b
       return next;
     });
 
+  /**
+   * Keeps the translations of a category together: the name of an existing one
+   * brings them along, a new name leaves those of the previous category behind.
+   */
+  function withCategory(current: Draft): Draft {
+    const typed = current.subject[lang]?.trim();
+    if (!typed) return current;
+    const isName = (category: Text) => pick(category, lang).toLowerCase() === typed.toLowerCase();
+    const replaced = (category: Text) =>
+      category[lang] && LANGS.every((code) => code === lang || category[code] === current.subject[code]);
+
+    const subject = categories.find(isName) ?? (categories.some(replaced) ? { [lang]: typed } : current.subject);
+    return JSON.stringify(subject) === JSON.stringify(current.subject) ? current : { ...current, subject };
+  }
+
   function save(event: React.SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     setError(null);
     startTransition(async () => {
       try {
-        const result = await saveQuiz(toQuiz(draft));
+        const complete = withCategory(draft);
+        const result = await saveQuiz(toQuiz(complete));
         if (!result.ok) return setError(result.error);
-        setSaved(draft);
+        setDraft((current) => (current === draft ? complete : current));
+        setSaved(complete);
         toast(t(isNew ? "edit.created" : "edit.saved"));
         if (isNew) router.replace(`/quizzes/${draft.id}/edit`);
       } catch {
@@ -144,8 +170,20 @@ export function QuizEditor({ quiz, isNew = false }: { quiz: QuizDraft; isNew?: b
         </label>
         <label className="space-y-1.5">
           <span className="font-semibold">{t("edit.field.subject")}</span>
-          <input className="field" maxLength={120} {...textField(draft.subject, lang, (subject) => set({ subject }))} />
+          <input
+            className="field"
+            maxLength={120}
+            list={categoryList}
+            autoComplete="off"
+            onBlur={() => setDraft(withCategory)}
+            {...textField(draft.subject, lang, (subject) => set({ subject }), t("edit.field.subject.hint"))}
+          />
         </label>
+        <datalist id={categoryList}>
+          {[...new Set(categories.map((category) => pick(category, lang)))].map((name) => (
+            <option key={name} value={name} />
+          ))}
+        </datalist>
         <label className="space-y-1.5 sm:col-span-2">
           <span className="font-semibold">{t("edit.field.about")}</span>
           <textarea

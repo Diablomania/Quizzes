@@ -44,7 +44,8 @@
     --color-pass: #62d6a6;
     --color-danger: #ff8d96;
   }
-  html:has(.night) {
+  /* After login Next keeps the guest page in memory, hidden with display: none. */
+  html:has(.night:not([style*="display: none"])) {
     color-scheme: dark;
     overflow-y: auto;
     background: black;

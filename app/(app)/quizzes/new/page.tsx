@@ -3,6 +3,7 @@ import { T } from "@/components/i18n";
 import { QuizEditor } from "@/components/quiz-editor";
 import { RowsSkeleton } from "@/components/skeleton";
 import { requireAdmin } from "@/lib/auth";
+import { getCategories } from "@/lib/data";
 import { pageTitle } from "@/lib/i18n/server";
 import type { QuizDraft } from "@/lib/types";
 
@@ -23,6 +24,7 @@ export default function NewQuizPage() {
 
 async function Editor() {
   await requireAdmin();
+  const categories = await getCategories();
   const id = () => crypto.randomUUID();
   const quiz: QuizDraft = {
     id: id(),
@@ -41,5 +43,5 @@ async function Editor() {
       },
     ],
   };
-  return <QuizEditor key={quiz.id} quiz={quiz} isNew />;
+  return <QuizEditor key={quiz.id} quiz={quiz} categories={categories} isNew />;
 }

@@ -1,5 +1,6 @@
 import "server-only";
 import { notFound } from "next/navigation";
+import { DEFAULT_LANG, pick, type Text } from "./i18n/config";
 import { createClient } from "./supabase";
 import type { QuizDraft, QuizSummary, ResultRow, UserRow } from "./types";
 
@@ -36,6 +37,18 @@ export async function getQuizDraft(id: string): Promise<{ quiz: QuizDraft; updat
   if (!data) notFound();
   const { updated_at, ...quiz } = data;
   return { quiz, updatedAt: updated_at };
+}
+
+/** Every category that is in use, the best translated ones first. */
+export async function getCategories(): Promise<Text[]> {
+  const subjects = (await getQuizzes()).map((quiz) => quiz.subject).filter((subject) => pick(subject, DEFAULT_LANG));
+  const languages = (text: Text) => Object.values(text).filter(Boolean).length;
+  const unique = new Map<string, Text>();
+  for (const subject of subjects.sort((a, b) => languages(b) - languages(a))) {
+    const key = pick(subject, DEFAULT_LANG);
+    if (!unique.has(key)) unique.set(key, subject);
+  }
+  return [...unique.values()];
 }
 
 export async function getResults(): Promise<ResultRow[]> {
