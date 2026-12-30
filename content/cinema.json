@@ -1,0 +1,506 @@
+{
+  "id": "0ff0f2dc-ea73-5ce1-a247-24e61a079176",
+  "title": {
+    "en": "Cinema: popcorn fan or film expert?",
+    "uk": "Кіно: любитель попкорну чи кіноман?",
+    "de": "Kino: Popcorn-Fan oder Filmkenner?",
+    "ru": "Кино: любитель попкорна или киноман?"
+  },
+  "subject": {
+    "en": "Hobbies",
+    "uk": "Захоплення",
+    "de": "Hobbys",
+    "ru": "Увлечения"
+  },
+  "about": {
+    "en": "Directors, prizes and tricks from behind the camera.",
+    "uk": "Режисери, нагороди й хитрощі по той бік камери.",
+    "de": "Regie, Preise und Tricks hinter der Kamera.",
+    "ru": "Режиссёры, награды и хитрости по ту сторону камеры."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Popcorn fan",
+        "uk": "Любитель попкорну",
+        "de": "Popcorn-Fan",
+        "ru": "Любитель попкорна"
+      },
+      "text": {
+        "en": "You go to the cinema to relax, and that is a fine reason.",
+        "uk": "Ти ходиш у кіно відпочити, і це чудова причина.",
+        "de": "Du gehst ins Kino, um dich zu entspannen, und das ist ein guter Grund.",
+        "ru": "Ты ходишь в кино отдохнуть, и это отличная причина."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Film fan",
+        "uk": "Кіноман",
+        "de": "Filmfan",
+        "ru": "Киноман"
+      },
+      "text": {
+        "en": "You stay until the end of the credits. Friends ask you what to watch.",
+        "uk": "Ти сидиш до кінця титрів. Друзі питають тебе, що подивитися.",
+        "de": "Du bleibst bis zum Ende des Abspanns. Freunde fragen dich, was sie schauen sollen.",
+        "ru": "Ты сидишь до конца титров. Друзья спрашивают тебя, что посмотреть."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Film expert",
+        "uk": "Кінознавець",
+        "de": "Filmkenner",
+        "ru": "Киновед"
+      },
+      "text": {
+        "en": "You could sit on a festival jury. Popcorn is optional.",
+        "uk": "Тобі місце в журі фестивалю. Попкорн за бажанням.",
+        "de": "Du könntest in einer Festivaljury sitzen. Popcorn nach Wunsch.",
+        "ru": "Тебе место в жюри фестиваля. Попкорн по желанию."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What is the main prize of the Cannes Film Festival?",
+        "uk": "Яка головна нагорода Каннського кінофестивалю?",
+        "de": "Wie heißt der Hauptpreis der Filmfestspiele von Cannes?",
+        "ru": "Какая главная награда Каннского кинофестиваля?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Golden Globe",
+            "uk": "Золотий глобус",
+            "de": "Golden Globe",
+            "ru": "Золотой глобус"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Golden Bear",
+            "uk": "Золотий ведмідь",
+            "de": "Goldener Bär",
+            "ru": "Золотой медведь"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Golden Lion",
+            "uk": "Золотий лев",
+            "de": "Goldener Löwe",
+            "ru": "Золотой лев"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Palme d'Or",
+            "uk": "Золота пальмова гілка",
+            "de": "Goldene Palme",
+            "ru": "Золотая пальмовая ветвь"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In \"The Matrix\", which pill shows the truth?",
+        "uk": "Яка пігулка в «Матриці» відкриває правду?",
+        "de": "Welche Pille zeigt in „Matrix“ die Wahrheit?",
+        "ru": "Какая таблетка в «Матрице» открывает правду?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The blue one",
+            "uk": "Синя",
+            "de": "Die blaue",
+            "ru": "Синяя"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The red one",
+            "uk": "Червона",
+            "de": "Die rote",
+            "ru": "Красная"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The green one",
+            "uk": "Зелена",
+            "de": "Die grüne",
+            "ru": "Зелёная"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The white one",
+            "uk": "Біла",
+            "de": "Die weiße",
+            "ru": "Белая"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Who directed \"Jaws\" and \"Jurassic Park\"?",
+        "uk": "Хто зняв «Щелепи» та «Парк Юрського періоду»?",
+        "de": "Wer führte bei „Der weiße Hai“ und „Jurassic Park“ Regie?",
+        "ru": "Кто снял «Челюсти» и «Парк юрского периода»?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Steven Spielberg",
+            "uk": "Стівен Спілберг",
+            "de": "Steven Spielberg",
+            "ru": "Стивен Спилберг"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "James Cameron",
+            "uk": "Джеймс Кемерон",
+            "de": "James Cameron",
+            "ru": "Джеймс Кэмерон"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "George Lucas",
+            "uk": "Джордж Лукас",
+            "de": "George Lucas",
+            "ru": "Джордж Лукас"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Ridley Scott",
+            "uk": "Рідлі Скотт",
+            "de": "Ridley Scott",
+            "ru": "Ридли Скотт"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many frames per second does classic cinema use?",
+        "uk": "Скільки кадрів на секунду в класичному кіно?",
+        "de": "Wie viele Bilder pro Sekunde hat klassisches Kino?",
+        "ru": "Сколько кадров в секунду в классическом кино?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "24"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "60"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "100"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is a shot called that shows only the face?",
+        "uk": "Як називають кадр, де видно лише обличчя?",
+        "de": "Wie nennt man eine Aufnahme, die nur das Gesicht zeigt?",
+        "ru": "Как называют кадр, где видно только лицо?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Long shot",
+            "uk": "Загальний план",
+            "de": "Totale",
+            "ru": "Общий план"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Flashback",
+            "uk": "Флешбек",
+            "de": "Rückblende",
+            "ru": "Флешбэк"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Time lapse",
+            "uk": "Таймлапс",
+            "de": "Zeitraffer",
+            "ru": "Таймлапс"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Close-up",
+            "uk": "Крупний план",
+            "de": "Großaufnahme",
+            "ru": "Крупный план"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Who wrote the music for \"Star Wars\"?",
+        "uk": "Хто написав музику до «Зоряних війн»?",
+        "de": "Wer schrieb die Musik zu „Star Wars“?",
+        "ru": "Кто написал музыку к «Звёздным войнам»?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Ennio Morricone",
+            "uk": "Енніо Морріконе",
+            "de": "Ennio Morricone",
+            "ru": "Эннио Морриконе"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "John Williams",
+            "uk": "Джон Вільямс",
+            "de": "John Williams",
+            "ru": "Джон Уильямс"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Danny Elfman",
+            "uk": "Денні Ельфман",
+            "de": "Danny Elfman",
+            "ru": "Дэнни Эльфман"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Hans Zimmer",
+            "uk": "Ганс Ціммер",
+            "de": "Hans Zimmer",
+            "ru": "Ханс Циммер"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which films won 11 Oscars each?",
+        "uk": "Які фільми отримали по 11 «Оскарів»?",
+        "de": "Welche Filme gewannen je 11 Oscars?",
+        "ru": "Какие фильмы получили по 11 «Оскаров»?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Avatar",
+            "uk": "Аватар",
+            "de": "Avatar",
+            "ru": "Аватар"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "The Godfather",
+            "uk": "Хрещений батько",
+            "de": "Der Pate",
+            "ru": "Крёстный отец"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Titanic",
+            "uk": "Титанік",
+            "de": "Titanic",
+            "ru": "Титаник"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "The Lord of the Rings: The Return of the King",
+            "uk": "Володар перснів: Повернення короля",
+            "de": "Der Herr der Ringe: Die Rückkehr des Königs",
+            "ru": "Властелин колец: Возвращение короля"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In which year did \"The Jazz Singer\", the first feature film with spoken dialogue, come out?",
+        "uk": "Якого року вийшов «Співак джазу», перший повнометражний фільм із діалогами?",
+        "de": "In welchem Jahr erschien „Der Jazzsänger“, der erste Spielfilm mit gesprochenen Dialogen?",
+        "ru": "В каком году вышел «Певец джаза», первый полнометражный фильм с диалогами?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1897"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1927"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1947"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1957"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "\"Psycho\" is black and white. What stood in for the blood?",
+        "uk": "«Психо» чорно-білий. Чим замінили кров?",
+        "de": "„Psycho“ ist schwarz-weiß. Was diente als Blut?",
+        "ru": "«Психо» чёрно-белый. Чем заменили кровь?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Red wine",
+            "uk": "Червоним вином",
+            "de": "Rotwein",
+            "ru": "Красным вином"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Blue paint",
+            "uk": "Синьою фарбою",
+            "de": "Blaue Farbe",
+            "ru": "Синей краской"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Tomato juice",
+            "uk": "Томатним соком",
+            "de": "Tomatensaft",
+            "ru": "Томатным соком"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Chocolate syrup",
+            "uk": "Шоколадним сиропом",
+            "de": "Schokoladensirup",
+            "ru": "Шоколадным сиропом"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is a MacGuffin?",
+        "uk": "Що таке макгафін?",
+        "de": "Was ist ein MacGuffin?",
+        "ru": "Что такое макгаффин?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The scene after the credits",
+            "uk": "Сцена після титрів",
+            "de": "Die Szene nach dem Abspann",
+            "ru": "Сцена после титров"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A thing everyone chases, though it hardly matters itself",
+            "uk": "Річ, за якою всі женуться, хоча сама вона майже не важлива",
+            "de": "Ein Ding, dem alle nachjagen, obwohl es selbst kaum wichtig ist",
+            "ru": "Вещь, за которой все гонятся, хотя сама она почти не важна"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "An actor who does the stunts",
+            "uk": "Актор, який виконує трюки",
+            "de": "Ein Schauspieler, der die Stunts macht",
+            "ru": "Актёр, который выполняет трюки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A camera on a crane",
+            "uk": "Камера на крані",
+            "de": "Eine Kamera am Kran",
+            "ru": "Камера на кране"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

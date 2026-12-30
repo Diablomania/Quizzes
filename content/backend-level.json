@@ -1,0 +1,598 @@
+{
+  "id": "f18d6905-fbc1-5d6d-bd74-3cee78d4fb86",
+  "title": {
+    "en": "Backend: junior, mid or senior?",
+    "uk": "Бекенд: джун, мід чи сеньйор?",
+    "de": "Backend: Junior, Mid oder Senior?",
+    "ru": "Бэкенд: джун, мид или сеньор?"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "12 questions of growing difficulty: HTTP, databases, queues and caches.",
+    "uk": "12 питань, що складнішають: HTTP, бази даних, черги й кеш.",
+    "de": "12 Fragen, die immer schwerer werden: HTTP, Datenbanken, Queues und Caches.",
+    "ru": "12 вопросов по нарастающей: HTTP, базы данных, очереди и кеш."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Trainee",
+        "uk": "Трейні",
+        "de": "Trainee",
+        "ru": "Трейни"
+      },
+      "text": {
+        "en": "Write a small API with one table, and half of these questions will become clear.",
+        "uk": "Напиши невеликий API з однією таблицею, і половина цих питань проясниться.",
+        "de": "Schreib eine kleine API mit einer Tabelle, dann klärt sich die Hälfte der Fragen.",
+        "ru": "Напиши небольшой API с одной таблицей, и половина этих вопросов прояснится."
+      }
+    },
+    {
+      "min": 22,
+      "title": {
+        "en": "Junior",
+        "uk": "Джун",
+        "de": "Junior",
+        "ru": "Джун"
+      },
+      "text": {
+        "en": "You know the basics. Look closely at how the database works under your code.",
+        "uk": "Основи ти знаєш. Придивися, як під твоїм кодом працює база.",
+        "de": "Die Grundlagen sitzen. Schau dir genau an, was die Datenbank unter deinem Code macht.",
+        "ru": "Основы ты знаешь. Присмотрись, как под твоим кодом работает база."
+      }
+    },
+    {
+      "min": 52,
+      "title": {
+        "en": "Mid-level",
+        "uk": "Мід",
+        "de": "Mid-Level",
+        "ru": "Мид"
+      },
+      "text": {
+        "en": "You build reliable services. Next: what happens when the network and the neighbours fail.",
+        "uk": "Ти робиш надійні сервіси. Далі: що буде, коли підведуть мережа й сусідні сервіси.",
+        "de": "Du baust zuverlässige Dienste. Als Nächstes: Was passiert, wenn Netz und Nachbardienste ausfallen?",
+        "ru": "Ты делаешь надёжные сервисы. Дальше: что будет, когда подведут сеть и соседние сервисы."
+      }
+    },
+    {
+      "min": 85,
+      "title": {
+        "en": "Senior",
+        "uk": "Сеньйор",
+        "de": "Senior",
+        "ru": "Сеньор"
+      },
+      "text": {
+        "en": "You think about failures before they happen. People call you at night, and not by chance.",
+        "uk": "Ти думаєш про збої ще до того, як вони стануться. Недарма вночі телефонують саме тобі.",
+        "de": "Du denkst an Ausfälle, bevor sie passieren. Nicht ohne Grund klingelt nachts dein Telefon.",
+        "ru": "Ты думаешь о сбоях до того, как они случатся. Не зря ночью звонят именно тебе."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Which HTTP method is meant for creating a new record?",
+        "uk": "Який метод HTTP призначений для створення нового запису?",
+        "de": "Welche HTTP-Methode ist dafür da, einen neuen Datensatz anzulegen?",
+        "ru": "Какой метод HTTP предназначен для создания новой записи?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "HEAD"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "DELETE"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "POST"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "GET"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does a primary key do?",
+        "uk": "Що робить первинний ключ?",
+        "de": "Was macht ein Primärschlüssel?",
+        "ru": "Что делает первичный ключ?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Encrypts the table",
+            "uk": "Шифрує таблицю",
+            "de": "Verschlüsselt die Tabelle",
+            "ru": "Шифрует таблицу"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Points to exactly one row in the table",
+            "uk": "Вказує рівно на один рядок таблиці",
+            "de": "Bestimmt genau eine Zeile der Tabelle",
+            "ru": "Указывает ровно на одну строку таблицы"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Makes a backup",
+            "uk": "Робить резервну копію",
+            "de": "Legt eine Sicherung an",
+            "ru": "Делает резервную копию"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Opens access to the database",
+            "uk": "Відкриває доступ до бази",
+            "de": "Öffnet den Zugang zur Datenbank",
+            "ru": "Открывает доступ к базе"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What should an API answer when the requested record does not exist?",
+        "uk": "Що має відповісти API, якщо потрібного запису немає?",
+        "de": "Was sollte eine API antworten, wenn es den Datensatz nicht gibt?",
+        "ru": "Что должен ответить API, если нужной записи нет?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "200"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "301"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "404"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "500"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Where does the database password belong?",
+        "uk": "Де має лежати пароль від бази?",
+        "de": "Wohin gehört das Passwort der Datenbank?",
+        "ru": "Где должен лежать пароль от базы?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "In an environment variable or a secret store",
+            "uk": "У змінній середовища чи сховищі секретів",
+            "de": "In eine Umgebungsvariable oder einen Secret Store",
+            "ru": "В переменной окружения или хранилище секретов"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "In the JavaScript of the page",
+            "uk": "У JavaScript сторінки",
+            "de": "In das JavaScript der Seite",
+            "ru": "В JavaScript страницы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "In the code, next to the query",
+            "uk": "У коді, поруч із запитом",
+            "de": "In den Code, neben die Abfrage",
+            "ru": "В коде, рядом с запросом"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "In the README of the repository",
+            "uk": "У README репозиторію",
+            "de": "In die README des Repositorys",
+            "ru": "В README репозитория"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How do you protect a query from SQL injection?",
+        "uk": "Як захистити запит від SQL-ін'єкції?",
+        "de": "Wie schützt man eine Abfrage vor SQL-Injection?",
+        "ru": "Как защитить запрос от SQL-инъекции?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Remove spaces from the input",
+            "uk": "Прибирати пробіли з введеного",
+            "de": "Leerzeichen aus der Eingabe entfernen",
+            "ru": "Убирать пробелы из ввода"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Write the query in capital letters",
+            "uk": "Писати запит великими літерами",
+            "de": "Die Abfrage in Großbuchstaben schreiben",
+            "ru": "Писать запрос заглавными буквами"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Pass the values as parameters",
+            "uk": "Передавати значення як параметри",
+            "de": "Werte als Parameter übergeben",
+            "ru": "Передавать значения как параметры"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Limit the number of rows",
+            "uk": "Обмежити кількість рядків",
+            "de": "Die Anzahl der Zeilen begrenzen",
+            "ru": "Ограничить число строк"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is the price of an extra index on a table?",
+        "uk": "Чим доводиться платити за зайвий індекс у таблиці?",
+        "de": "Was kostet ein zusätzlicher Index auf einer Tabelle?",
+        "ru": "Чем приходится платить за лишний индекс в таблице?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Passwords become visible",
+            "uk": "Паролі стають видимими",
+            "de": "Passwörter werden sichtbar",
+            "ru": "Пароли становятся видны"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Rows get lost",
+            "uk": "Рядки губляться",
+            "de": "Zeilen gehen verloren",
+            "ru": "Строки теряются"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Writes get slower",
+            "uk": "Запис стає повільнішим",
+            "de": "Schreiben wird langsamer",
+            "ru": "Запись становится медленнее"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Joins stop working",
+            "uk": "JOIN перестає працювати",
+            "de": "Joins funktionieren nicht mehr",
+            "ru": "JOIN перестаёт работать"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is the N+1 problem?",
+        "uk": "Що таке проблема N+1?",
+        "de": "Was ist das N+1-Problem?",
+        "ru": "Что такое проблема N+1?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "One more release than planned",
+            "uk": "На один реліз більше, ніж заплановано",
+            "de": "Ein Release mehr als geplant",
+            "ru": "На один релиз больше, чем запланировано"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A loop that runs one time too often",
+            "uk": "Цикл, що виконується на раз більше",
+            "de": "Eine Schleife, die einmal zu oft läuft",
+            "ru": "Цикл, который выполняется на раз больше"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "One server too many in the cluster",
+            "uk": "Один зайвий сервер у кластері",
+            "de": "Ein Server zu viel im Cluster",
+            "ru": "Один лишний сервер в кластере"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "One query for the list and one more for each item",
+            "uk": "Один запит на список і ще по одному на кожен елемент",
+            "de": "Eine Abfrage für die Liste und noch eine für jedes Element",
+            "ru": "Один запрос на список и ещё по одному на каждый элемент"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which methods are idempotent by the HTTP standard?",
+        "uk": "Які методи ідемпотентні за стандартом HTTP?",
+        "de": "Welche Methoden sind laut HTTP-Standard idempotent?",
+        "ru": "Какие методы идемпотентны по стандарту HTTP?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "DELETE"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "PATCH"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "PUT"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "POST"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A queue promises \"at least once\" delivery. What follows from that?",
+        "uk": "Черга обіцяє доставку «щонайменше один раз». Що з цього випливає?",
+        "de": "Eine Queue verspricht Zustellung „mindestens einmal“. Was folgt daraus?",
+        "ru": "Очередь обещает доставку «хотя бы один раз». Что из этого следует?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Only one reader is allowed",
+            "uk": "Дозволено лише одного читача",
+            "de": "Nur ein Empfänger ist erlaubt",
+            "ru": "Разрешён только один читатель"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Messages always come in order",
+            "uk": "Повідомлення завжди йдуть по порядку",
+            "de": "Nachrichten kommen immer der Reihe nach",
+            "ru": "Сообщения всегда идут по порядку"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A message may come twice, and the handler must cope",
+            "uk": "Повідомлення може прийти двічі, і обробник має це витримати",
+            "de": "Eine Nachricht kann doppelt kommen, und der Handler muss das aushalten",
+            "ru": "Сообщение может прийти дважды, и обработчик должен это выдержать"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Some messages will get lost",
+            "uk": "Частина повідомлень загубиться",
+            "de": "Einige Nachrichten gehen verloren",
+            "ru": "Часть сообщений потеряется"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The link between replicas is down. What do you choose between, according to the CAP theorem?",
+        "uk": "Зв'язок між репліками зник. Між чим доводиться обирати за теоремою CAP?",
+        "de": "Die Verbindung zwischen den Replikaten ist weg. Wozwischen muss man laut CAP-Theorem wählen?",
+        "ru": "Связь между репликами пропала. Между чем приходится выбирать по теореме CAP?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Security and convenience",
+            "uk": "Безпека й зручність",
+            "de": "Sicherheit und Komfort",
+            "ru": "Безопасность и удобство"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Reading and logging",
+            "uk": "Читання й логування",
+            "de": "Lesen und Protokollieren",
+            "ru": "Чтение и логирование"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Speed and price",
+            "uk": "Швидкість і ціна",
+            "de": "Geschwindigkeit und Preis",
+            "ru": "Скорость и цена"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Consistency and availability",
+            "uk": "Узгодженість і доступність",
+            "de": "Konsistenz und Verfügbarkeit",
+            "ru": "Согласованность и доступность"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does the isolation level Serializable promise?",
+        "uk": "Що обіцяє рівень ізоляції Serializable?",
+        "de": "Was verspricht die Isolationsstufe Serializable?",
+        "ru": "Что обещает уровень изоляции Serializable?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "All data is stored as JSON",
+            "uk": "Усі дані зберігаються як JSON",
+            "de": "Alle Daten werden als JSON gespeichert",
+            "ru": "Все данные хранятся как JSON"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Transactions never wait for each other",
+            "uk": "Транзакції ніколи не чекають одна на одну",
+            "de": "Transaktionen warten nie aufeinander",
+            "ru": "Транзакции никогда не ждут друг друга"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "No transaction is ever rolled back",
+            "uk": "Жодну транзакцію не буде скасовано",
+            "de": "Keine Transaktion wird je zurückgerollt",
+            "ru": "Ни одна транзакция не будет отменена"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The result is as if transactions ran one after another",
+            "uk": "Результат такий, ніби транзакції йшли одна за одною",
+            "de": "Das Ergebnis ist so, als liefen die Transaktionen nacheinander",
+            "ru": "Результат такой, будто транзакции шли одна за другой"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A popular cache entry expires, and thousands of requests rush to the database. What helps?",
+        "uk": "Популярний запис у кеші застарів, і тисячі запитів ринули в базу. Що допоможе?",
+        "de": "Ein beliebter Cache-Eintrag läuft ab, und Tausende Anfragen stürmen die Datenbank. Was hilft?",
+        "ru": "Популярная запись в кеше устарела, и тысячи запросов ринулись в базу. Что поможет?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Clearing the whole cache",
+            "uk": "Очищення всього кешу",
+            "de": "Den ganzen Cache leeren",
+            "ru": "Очистка всего кеша"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "One request refreshes the entry, the others get the old one",
+            "uk": "Один запит оновлює запис, решта поки бере старий",
+            "de": "Eine Anfrage erneuert den Eintrag, die anderen bekommen den alten",
+            "ru": "Один запрос обновляет запись, остальные пока берут старую"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Longer names for the keys",
+            "uk": "Довші назви ключів",
+            "de": "Längere Namen für die Schlüssel",
+            "ru": "Более длинные имена ключей"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A shorter lifetime for every entry",
+            "uk": "Коротший термін життя для всіх записів",
+            "de": "Eine kürzere Lebensdauer für alle Einträge",
+            "ru": "Более короткий срок жизни для всех записей"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

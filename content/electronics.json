@@ -1,0 +1,473 @@
+{
+  "id": "8a7855d1-9fd3-5ea7-bb49-16b5afa593ba",
+  "title": {
+    "en": "Electronics: newcomer, maker or engineer?",
+    "uk": "Електроніка: новачок, радіоаматор чи інженер?",
+    "de": "Elektronik: Neuling, Bastler oder Ingenieur?",
+    "ru": "Электроника: новичок, радиолюбитель или инженер?"
+  },
+  "subject": {
+    "en": "Science and logic",
+    "uk": "Наука й логіка",
+    "de": "Wissenschaft und Logik",
+    "ru": "Наука и логика"
+  },
+  "about": {
+    "en": "Resistors, sensors and a bit of Ohm's law.",
+    "uk": "Резистори, датчики й трохи закону Ома.",
+    "de": "Widerstände, Sensoren und ein bisschen ohmsches Gesetz.",
+    "ru": "Резисторы, датчики и немного закона Ома."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Newcomer",
+        "uk": "Новачок",
+        "de": "Neuling",
+        "ru": "Новичок"
+      },
+      "text": {
+        "en": "Take a battery, a resistor and an LED. The first light always feels like magic.",
+        "uk": "Візьми батарейку, резистор і світлодіод. Перше світло завжди схоже на диво.",
+        "de": "Nimm eine Batterie, einen Widerstand und eine LED. Das erste Licht wirkt immer wie Magie.",
+        "ru": "Возьми батарейку, резистор и светодиод. Первый свет всегда похож на чудо."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Maker",
+        "uk": "Радіоаматор",
+        "de": "Bastler",
+        "ru": "Радиолюбитель"
+      },
+      "text": {
+        "en": "The soldering iron is already warm, and there are always spare parts in the drawer.",
+        "uk": "Паяльник уже гарячий, а в шухляді завжди є запасні деталі.",
+        "de": "Der Lötkolben ist schon warm, und in der Schublade liegen immer Ersatzteile.",
+        "ru": "Паяльник уже горячий, а в ящике всегда есть запасные детали."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Engineer",
+        "uk": "Інженер",
+        "de": "Ingenieur",
+        "ru": "Инженер"
+      },
+      "text": {
+        "en": "You read circuit diagrams like others read comics.",
+        "uk": "Ти читаєш схеми, як інші читають комікси.",
+        "de": "Du liest Schaltpläne wie andere Comics.",
+        "ru": "Ты читаешь схемы, как другие читают комиксы."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "12 V, 4 Ω. What is the current?",
+        "uk": "12 V, 4 Ω. Який струм?",
+        "de": "12 V, 4 Ω. Wie groß ist der Strom?",
+        "ru": "12 V, 4 Ω. Какой ток?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "48 A"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "8 A"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "16 A"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "3 A"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does a diode do?",
+        "uk": "Що робить діод?",
+        "de": "Was macht eine Diode?",
+        "ru": "Что делает диод?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Stores energy for years",
+            "uk": "Роками зберігає енергію",
+            "de": "Speichert Energie über Jahre",
+            "ru": "Годами хранит энергию"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Turns sound into light",
+            "uk": "Перетворює звук на світло",
+            "de": "Macht aus Schall Licht",
+            "ru": "Превращает звук в свет"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Lets current through in one direction",
+            "uk": "Пропускає струм в один бік",
+            "de": "Lässt Strom in eine Richtung durch",
+            "ru": "Пропускает ток в одну сторону"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Measures temperature on a screen",
+            "uk": "Показує температуру на екрані",
+            "de": "Zeigt die Temperatur auf einem Display",
+            "ru": "Показывает температуру на экране"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "You connect an ordinary red LED to 5 V. What must be in series with it?",
+        "uk": "Ти під'єднуєш звичайний червоний світлодіод до 5 V. Що треба ввімкнути послідовно?",
+        "de": "Du schließt eine normale rote LED an 5 V an. Was gehört in Reihe dazu?",
+        "ru": "Ты подключаешь обычный красный светодиод к 5 V. Что нужно включить последовательно?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Nothing",
+            "uk": "Нічого",
+            "de": "Nichts",
+            "ru": "Ничего"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "An antenna",
+            "uk": "Антену",
+            "de": "Eine Antenne",
+            "ru": "Антенну"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A loudspeaker",
+            "uk": "Динамік",
+            "de": "Ein Lautsprecher",
+            "ru": "Динамик"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A resistor",
+            "uk": "Резистор",
+            "de": "Ein Widerstand",
+            "ru": "Резистор"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does a capacitor store?",
+        "uk": "Що накопичує конденсатор?",
+        "de": "Was speichert ein Kondensator?",
+        "ru": "Что накапливает конденсатор?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Heat",
+            "uk": "Тепло",
+            "de": "Wärme",
+            "ru": "Тепло"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Electric charge",
+            "uk": "Електричний заряд",
+            "de": "Elektrische Ladung",
+            "ru": "Электрический заряд"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Files",
+            "uk": "Файли",
+            "de": "Dateien",
+            "ru": "Файлы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Light",
+            "uk": "Світло",
+            "de": "Licht",
+            "ru": "Свет"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How do you connect a multimeter to measure current?",
+        "uk": "Як під'єднати мультиметр, щоб виміряти струм?",
+        "de": "Wie schließt man ein Multimeter an, um Strom zu messen?",
+        "ru": "Как подключить мультиметр, чтобы измерить ток?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "To a single wire end",
+            "uk": "До одного кінця дроту",
+            "de": "An ein einzelnes Drahtende",
+            "ru": "К одному концу провода"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "In series with the load",
+            "uk": "Послідовно з навантаженням",
+            "de": "In Reihe mit der Last",
+            "ru": "Последовательно с нагрузкой"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "In parallel with the load",
+            "uk": "Паралельно навантаженню",
+            "de": "Parallel zur Last",
+            "ru": "Параллельно нагрузке"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Straight across the battery",
+            "uk": "Просто до клем батареї",
+            "de": "Direkt an die Pole der Batterie",
+            "ru": "Прямо к клеммам батареи"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Two 100 Ω resistors in parallel. What is the total?",
+        "uk": "Два резистори по 100 Ω паралельно. Який загальний опір?",
+        "de": "Zwei 100-Ω-Widerstände parallel. Wie groß ist der Gesamtwiderstand?",
+        "ru": "Два резистора по 100 Ω параллельно. Какое общее сопротивление?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "100 Ω"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "25 Ω"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "200 Ω"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "50 Ω"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which bus connects many sensors over two signal lines, each with its own address?",
+        "uk": "Яка шина під'єднує багато датчиків двома сигнальними лініями, де кожен має адресу?",
+        "de": "Welcher Bus verbindet viele Sensoren über zwei Signalleitungen, jeden mit eigener Adresse?",
+        "ru": "Какая шина подключает много датчиков по двум сигнальным линиям, где у каждого свой адрес?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "I²C"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "HDMI"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "SPI"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "UART"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is the logic level on the pins of an ESP32?",
+        "uk": "Який логічний рівень на виводах ESP32?",
+        "de": "Welchen Logikpegel haben die Pins eines ESP32?",
+        "ru": "Какой логический уровень на выводах ESP32?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "5 V"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "12 V"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "9 V"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "3.3 V",
+            "uk": "3,3 V",
+            "de": "3,3 V",
+            "ru": "3,3 V"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these are pins of a MOSFET?",
+        "uk": "Які з цих виводів має MOSFET?",
+        "de": "Welche dieser Anschlüsse hat ein MOSFET?",
+        "ru": "Какие из этих выводов есть у MOSFET?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Drain"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Collector"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Gate"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Base"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Why is a diode placed across a relay coil?",
+        "uk": "Навіщо паралельно котушці реле ставлять діод?",
+        "de": "Wozu schaltet man eine Diode parallel zur Relaisspule?",
+        "ru": "Зачем параллельно катушке реле ставят диод?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "It absorbs the voltage spike at switch-off",
+            "uk": "Він гасить сплеск напруги під час вимкнення",
+            "de": "Sie fängt die Spannungsspitze beim Abschalten ab",
+            "ru": "Он гасит всплеск напряжения при выключении"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "It makes the relay click louder",
+            "uk": "З ним реле клацає гучніше",
+            "de": "Damit klickt das Relais lauter",
+            "ru": "С ним реле щёлкает громче"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It lights up when the relay is on",
+            "uk": "Він світиться, коли реле ввімкнене",
+            "de": "Sie leuchtet, wenn das Relais an ist",
+            "ru": "Он светится, когда реле включено"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It doubles the current in the coil",
+            "uk": "Він подвоює струм у котушці",
+            "de": "Sie verdoppelt den Strom in der Spule",
+            "ru": "Он удваивает ток в катушке"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

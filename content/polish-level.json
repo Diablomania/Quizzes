@@ -1,0 +1,708 @@
+{
+  "id": "af9fef01-ac7a-540c-9351-1a098d8e037a",
+  "title": {
+    "en": "How good is your Polish?",
+    "uk": "Яка в тебе польська?",
+    "de": "Wie gut ist dein Polnisch?",
+    "ru": "Какой у тебя польский?"
+  },
+  "subject": {
+    "en": "Languages",
+    "uk": "Мови",
+    "de": "Sprachen",
+    "ru": "Языки"
+  },
+  "about": {
+    "en": "20 tasks from simple to hard. At the end you get your level from A1 to B2.",
+    "uk": "20 завдань від простих до складних. Наприкінці дізнаєшся свій рівень від A1 до B2.",
+    "de": "20 Aufgaben von leicht bis schwer. Am Ende erfährst du dein Niveau von A1 bis B2.",
+    "ru": "20 заданий от простых до сложных. В конце узнаешь свой уровень от A1 до B2."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Just starting",
+        "uk": "Лише початок",
+        "de": "Ganz am Anfang",
+        "ru": "Самое начало"
+      },
+      "text": {
+        "en": "Start with dzień dobry, dziękuję and the letters ł, ą and ę.",
+        "uk": "Почни з dzień dobry, dziękuję і літер ł, ą та ę.",
+        "de": "Fang mit dzień dobry, dziękuję und den Buchstaben ł, ą und ę an.",
+        "ru": "Начни с dzień dobry, dziękuję и букв ł, ą и ę."
+      }
+    },
+    {
+      "min": 15,
+      "title": {
+        "en": "A1"
+      },
+      "text": {
+        "en": "You can introduce yourself and shop for food. Next step: the past tense and the genitive.",
+        "uk": "Ти можеш розповісти про себе й купити продукти. Далі: минулий час і родовий відмінок.",
+        "de": "Du kannst dich vorstellen und einkaufen. Als Nächstes: Vergangenheit und Genitiv.",
+        "ru": "Ты можешь рассказать о себе и купить продукты. Дальше: прошедшее время и родительный падеж."
+      }
+    },
+    {
+      "min": 38,
+      "title": {
+        "en": "A2"
+      },
+      "text": {
+        "en": "You manage everyday life in Warsaw. Next step: the conditional and cases after numbers.",
+        "uk": "Ти даєш раду в побуті у Варшаві. Далі: умовний спосіб і відмінки після чисел.",
+        "de": "Du kommst im Warschauer Alltag zurecht. Als Nächstes: Konditional und Fälle nach Zahlen.",
+        "ru": "Ты справляешься в быту в Варшаве. Дальше: условное наклонение и падежи после чисел."
+      }
+    },
+    {
+      "min": 62,
+      "title": {
+        "en": "B1"
+      },
+      "text": {
+        "en": "You can work and make friends in Polish. A few fine points are left.",
+        "uk": "Ти можеш працювати й дружити польською. Лишилося кілька тонкощів.",
+        "de": "Du kannst auf Polnisch arbeiten und Freunde finden. Es fehlen nur noch ein paar Feinheiten.",
+        "ru": "Ты можешь работать и дружить по-польски. Осталось несколько тонкостей."
+      }
+    },
+    {
+      "min": 88,
+      "title": {
+        "en": "B2"
+      },
+      "text": {
+        "en": "Even the masculine plural does not confuse you. Gratulacje!",
+        "uk": "Тебе не збиває навіть чоловічо-особова форма. Gratulacje!",
+        "de": "Nicht einmal die Personalform im Plural bringt dich durcheinander. Gratulacje!",
+        "ru": "Тебя не сбивает даже лично-мужская форма. Gratulacje!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Mam na ___ Olena."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "wiek"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "imię"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "nazwa"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "imieniem"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Ja ___ z Ukrainy."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "jesteś"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "jest"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "jestem"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "są"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Ile ty ___ lat?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "mam"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "masz"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "ma"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "jesteś"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Codziennie piję czarną ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "kawa"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "kawę"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "kawą"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "kawy"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "To jest ___ dom."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "moje"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "mój"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "moja"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "moi"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Wczoraj Anna ___ w kinie."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "była"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "było"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "był"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "będzie"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Nie mam ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "czas"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "czasu"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "czasem"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "czasie"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Jutro ___ do Krakowa."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "pojadę"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "jechałem"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "jechać"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "pojechałem"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Warszawa jest ___ niż Kraków."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "większy"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "duża"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "największa"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "większa"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Idę do ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "lekarz"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "lekarzu"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "lekarzem"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "lekarza"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Gdybym miał czas, ___ z tobą."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "poszedłbym"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "iść"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "poszedłem"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "pójdę"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Interesuję się ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "muzyka"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "muzyki"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "muzykę"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "muzyką"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Zimno tu. ___ okno, proszę."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Zamknij"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Zamknąłeś"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Zamykasz"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Zamknie"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "W pokoju było pięć ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "osobom"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "osobami"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "osób"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "osoby"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Nie wiem, ___ on przyjdzie, czy nie."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "żeby"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "że"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "czy"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "niż"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Chcę, żebyś mi ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "pomożesz"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "pomóc"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "pomagasz"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "pomógł"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Dwaj ___ czekają na dworcu."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "mężczyźni"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "mężczyznom"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "mężczyzn"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "mężczyzna"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Nowa szkoła ___ otwarta w zeszłym roku."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "zostało"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "został"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "została"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "zostanie"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Mimo ___ poszliśmy na spacer."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "deszczem"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "deszcz"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "deszczu"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "deszczowi"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "___ do domu, spotkałem sąsiada."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Wraca"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Wracać"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Wróci"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Wracając"
+          },
+          "score": 3
+        }
+      ]
+    }
+  ]
+}

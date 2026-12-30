@@ -1,0 +1,530 @@
+{
+  "id": "e6f07d55-9bb2-5100-8326-9dcf5a2bef55",
+  "title": {
+    "en": "Myths and legends: mortal, hero or Olympian?",
+    "uk": "Міфи й легенди: смертний, герой чи олімпієць?",
+    "de": "Mythen und Sagen: Sterblicher, Held oder Olympier?",
+    "ru": "Мифы и легенды: смертный, герой или олимпиец?"
+  },
+  "subject": {
+    "en": "World and history",
+    "uk": "Світ та історія",
+    "de": "Welt und Geschichte",
+    "ru": "Мир и история"
+  },
+  "about": {
+    "en": "Gods and monsters of Greece, Egypt and the North.",
+    "uk": "Боги й чудовиська Греції, Єгипту та Півночі.",
+    "de": "Götter und Ungeheuer aus Griechenland, Ägypten und dem Norden.",
+    "ru": "Боги и чудовища Греции, Египта и Севера."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Mortal",
+        "uk": "Смертний",
+        "de": "Sterblicher",
+        "ru": "Смертный"
+      },
+      "text": {
+        "en": "The oracle says: read one good book of myths, and all this will become clear.",
+        "uk": "Оракул радить: прочитай одну добру книжку міфів, і все проясниться.",
+        "de": "Das Orakel rät: Lies ein gutes Buch mit Sagen, dann wird alles klar.",
+        "ru": "Оракул советует: прочти одну хорошую книгу мифов, и всё прояснится."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Hero",
+        "uk": "Герой",
+        "de": "Held",
+        "ru": "Герой"
+      },
+      "text": {
+        "en": "You would find the way out of the labyrinth.",
+        "uk": "Ти знайдеш вихід із лабіринту.",
+        "de": "Du würdest aus dem Labyrinth herausfinden.",
+        "ru": "Ты найдёшь выход из лабиринта."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Olympian",
+        "uk": "Олімпієць",
+        "de": "Olympier",
+        "ru": "Олимпиец"
+      },
+      "text": {
+        "en": "Zeus is moving over: there is a seat for you on Olympus.",
+        "uk": "Зевс посувається: на Олімпі є місце для тебе.",
+        "de": "Zeus rückt ein Stück: Auf dem Olymp ist ein Platz für dich frei.",
+        "ru": "Зевс подвинулся: на Олимпе есть место для тебя."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Who ruled the seas in Greek myths?",
+        "uk": "Хто правив морями в грецьких міфах?",
+        "de": "Wer herrschte in den griechischen Mythen über die Meere?",
+        "ru": "Кто правил морями в греческих мифах?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Hermes",
+            "uk": "Гермес",
+            "de": "Hermes",
+            "ru": "Гермес"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Poseidon",
+            "uk": "Посейдон",
+            "de": "Poseidon",
+            "ru": "Посейдон"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Hades",
+            "uk": "Аїд",
+            "de": "Hades",
+            "ru": "Аид"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Ares",
+            "uk": "Арес",
+            "de": "Ares",
+            "ru": "Арес"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What happened to those who looked Medusa in the face?",
+        "uk": "Що ставалося з тими, хто глянув Медузі в обличчя?",
+        "de": "Was geschah mit denen, die Medusa ins Gesicht sahen?",
+        "ru": "Что случалось с теми, кто посмотрел Медузе в лицо?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "They fell in love",
+            "uk": "Вони закохувалися",
+            "de": "Sie verliebten sich",
+            "ru": "Они влюблялись"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "They turned to stone",
+            "uk": "Вони кам'яніли",
+            "de": "Sie wurden zu Stein",
+            "ru": "Они каменели"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "They fell asleep for a hundred years",
+            "uk": "Вони засинали на сто років",
+            "de": "Sie schliefen hundert Jahre",
+            "ru": "Они засыпали на сто лет"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "They became snakes",
+            "uk": "Вони ставали зміями",
+            "de": "Sie wurden zu Schlangen",
+            "ru": "Они становились змеями"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is Thor's weapon?",
+        "uk": "Яка зброя в Тора?",
+        "de": "Welche Waffe hat Thor?",
+        "ru": "Какое оружие у Тора?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A trident",
+            "uk": "Тризуб",
+            "de": "Ein Dreizack",
+            "ru": "Трезубец"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A bow",
+            "uk": "Лук",
+            "de": "Ein Bogen",
+            "ru": "Лук"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A hammer",
+            "uk": "Молот",
+            "de": "Ein Hammer",
+            "ru": "Молот"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A spear",
+            "uk": "Спис",
+            "de": "Ein Speer",
+            "ru": "Копьё"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Where do fallen warriors feast with Odin?",
+        "uk": "Де полеглі воїни бенкетують з Одіном?",
+        "de": "Wo feiern gefallene Krieger mit Odin?",
+        "ru": "Где павшие воины пируют с Одином?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "In Valhalla",
+            "uk": "У Вальгаллі",
+            "de": "In Walhall",
+            "ru": "В Вальхалле"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "In Atlantis",
+            "uk": "В Атлантиді",
+            "de": "In Atlantis",
+            "ru": "В Атлантиде"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "In Avalon",
+            "uk": "На Авалоні",
+            "de": "In Avalon",
+            "ru": "На Авалоне"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "On Olympus",
+            "uk": "На Олімпі",
+            "de": "Auf dem Olymp",
+            "ru": "На Олимпе"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What was the weak spot of Achilles?",
+        "uk": "Яке місце в Ахілла було вразливим?",
+        "de": "Welche Stelle war bei Achilles verwundbar?",
+        "ru": "Какое место у Ахилла было уязвимым?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "His shoulder",
+            "uk": "Плече",
+            "de": "Die Schulter",
+            "ru": "Плечо"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "His heel",
+            "uk": "П'ята",
+            "de": "Die Ferse",
+            "ru": "Пята"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "His eye",
+            "uk": "Око",
+            "de": "Das Auge",
+            "ru": "Глаз"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "His left hand",
+            "uk": "Ліва рука",
+            "de": "Die linke Hand",
+            "ru": "Левая рука"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which Egyptian god has the head of a jackal?",
+        "uk": "Який єгипетський бог має голову шакала?",
+        "de": "Welcher ägyptische Gott hat den Kopf eines Schakals?",
+        "ru": "У какого египетского бога голова шакала?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Anubis",
+            "uk": "Анубіс",
+            "de": "Anubis",
+            "ru": "Анубис"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Ra",
+            "uk": "Ра",
+            "de": "Ra",
+            "ru": "Ра"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Horus",
+            "uk": "Гор",
+            "de": "Horus",
+            "ru": "Гор"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Thoth",
+            "uk": "Тот",
+            "de": "Thot",
+            "ru": "Тот"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which pairs are one god under a Greek and a Roman name?",
+        "uk": "Які пари означають одного бога під грецьким і римським іменем?",
+        "de": "Welche Paare sind ein Gott mit griechischem und römischem Namen?",
+        "ru": "Какие пары означают одного бога под греческим и римским именем?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Hermes and Vulcan",
+            "uk": "Гермес і Вулкан",
+            "de": "Hermes und Vulcanus",
+            "ru": "Гермес и Вулкан"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Zeus and Jupiter",
+            "uk": "Зевс і Юпітер",
+            "de": "Zeus und Jupiter",
+            "ru": "Зевс и Юпитер"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Ares and Neptune",
+            "uk": "Арес і Нептун",
+            "de": "Ares und Neptun",
+            "ru": "Арес и Нептун"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Aphrodite and Venus",
+            "uk": "Афродіта й Венера",
+            "de": "Aphrodite und Venus",
+            "ru": "Афродита и Венера"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What did Prometheus steal from the gods for people?",
+        "uk": "Що Прометей викрав у богів для людей?",
+        "de": "Was stahl Prometheus den Göttern für die Menschen?",
+        "ru": "Что Прометей похитил у богов для людей?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Wings",
+            "uk": "Крила",
+            "de": "Die Flügel",
+            "ru": "Крылья"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Gold",
+            "uk": "Золото",
+            "de": "Das Gold",
+            "ru": "Золото"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Water",
+            "uk": "Воду",
+            "de": "Das Wasser",
+            "ru": "Воду"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Fire",
+            "uk": "Вогонь",
+            "de": "Das Feuer",
+            "ru": "Огонь"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Who is the god of thunder in Slavic myths?",
+        "uk": "Хто в слов'янських міфах бог грому?",
+        "de": "Wer ist in den slawischen Mythen der Gott des Donners?",
+        "ru": "Кто в славянских мифах бог грома?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Perun",
+            "uk": "Перун",
+            "de": "Perun",
+            "ru": "Перун"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Yarilo",
+            "uk": "Ярило",
+            "de": "Jarilo",
+            "ru": "Ярило"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Veles",
+            "uk": "Велес",
+            "de": "Veles",
+            "ru": "Велес"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Stribog",
+            "uk": "Стрибог",
+            "de": "Stribog",
+            "ru": "Стрибог"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is Ragnarök in Norse myths?",
+        "uk": "Що таке Раґнарок у скандинавських міфах?",
+        "de": "Was ist Ragnarök in der nordischen Mythologie?",
+        "ru": "Что такое Рагнарёк в скандинавских мифах?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Odin's eight-legged horse",
+            "uk": "Восьминогий кінь Одіна",
+            "de": "Odins achtbeiniges Pferd",
+            "ru": "Восьминогий конь Одина"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The ship of the dead kings",
+            "uk": "Корабель померлих королів",
+            "de": "Das Schiff der toten Könige",
+            "ru": "Корабль умерших королей"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The last battle of the gods",
+            "uk": "Остання битва богів",
+            "de": "Die letzte Schlacht der Götter",
+            "ru": "Последняя битва богов"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The rainbow bridge to the gods",
+            "uk": "Веселковий міст до богів",
+            "de": "Die Regenbogenbrücke zu den Göttern",
+            "ru": "Радужный мост к богам"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

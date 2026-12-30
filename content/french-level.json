@@ -1,0 +1,708 @@
+{
+  "id": "bdd07a05-109b-566f-a03b-80faac2ae1ee",
+  "title": {
+    "en": "How good is your French?",
+    "uk": "Яка в тебе французька?",
+    "de": "Wie gut ist dein Französisch?",
+    "ru": "Какой у тебя французский?"
+  },
+  "subject": {
+    "en": "Languages",
+    "uk": "Мови",
+    "de": "Sprachen",
+    "ru": "Языки"
+  },
+  "about": {
+    "en": "20 tasks from simple to hard. At the end you get your level from A1 to B2.",
+    "uk": "20 завдань від простих до складних. Наприкінці дізнаєшся свій рівень від A1 до B2.",
+    "de": "20 Aufgaben von leicht bis schwer. Am Ende erfährst du dein Niveau von A1 bis B2.",
+    "ru": "20 заданий от простых до сложных. В конце узнаешь свой уровень от A1 до B2."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Just starting",
+        "uk": "Лише початок",
+        "de": "Ganz am Anfang",
+        "ru": "Самое начало"
+      },
+      "text": {
+        "en": "Start with bonjour, merci and the verbs être and avoir.",
+        "uk": "Почни з bonjour, merci і дієслів être та avoir.",
+        "de": "Fang mit bonjour, merci und den Verben être und avoir an.",
+        "ru": "Начни с bonjour, merci и глаголов être и avoir."
+      }
+    },
+    {
+      "min": 15,
+      "title": {
+        "en": "A1"
+      },
+      "text": {
+        "en": "You can introduce yourself and buy a croissant. Next step: the passé composé.",
+        "uk": "Ти можеш розповісти про себе й купити круасан. Далі: passé composé.",
+        "de": "Du kannst dich vorstellen und ein Croissant kaufen. Als Nächstes: das Passé composé.",
+        "ru": "Ты можешь рассказать о себе и купить круассан. Дальше: passé composé."
+      }
+    },
+    {
+      "min": 38,
+      "title": {
+        "en": "A2"
+      },
+      "text": {
+        "en": "You manage in shops, trains and cafés. Next step: the imparfait and the pronouns en and y.",
+        "uk": "Ти даєш раду в магазині, потязі й кав'ярні. Далі: imparfait і займенники en та y.",
+        "de": "Du kommst in Läden, Zügen und Cafés zurecht. Als Nächstes: das Imparfait und die Pronomen en und y.",
+        "ru": "Ты справляешься в магазине, поезде и кафе. Дальше: imparfait и местоимения en и y."
+      }
+    },
+    {
+      "min": 62,
+      "title": {
+        "en": "B1"
+      },
+      "text": {
+        "en": "You can explain your opinion and make plans. Time for films in the original.",
+        "uk": "Ти можеш пояснити свою думку й будувати плани. Час дивитися кіно в оригіналі.",
+        "de": "Du kannst deine Meinung erklären und Pläne machen. Zeit für Filme im Original.",
+        "ru": "Ты можешь объяснить своё мнение и строить планы. Пора смотреть кино в оригинале."
+      }
+    },
+    {
+      "min": 88,
+      "title": {
+        "en": "B2"
+      },
+      "text": {
+        "en": "You feel at home in French grammar. Félicitations !",
+        "uk": "У французькій граматиці ти як удома. Félicitations !",
+        "de": "In der französischen Grammatik bist du zu Hause. Félicitations !",
+        "ru": "Во французской грамматике ты как дома. Félicitations !"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Je ___ ukrainien."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "suis"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "est"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ai"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "es"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Comment tu t'___ ?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "appelle"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "appeler"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "appelez"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "appelles"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "C'est ___ maison."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "des"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "le"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "un"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "une"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "J'___ vingt ans."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "ai"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "a"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "suis"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "as"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Nous ___ français."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "parle"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "parlent"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "parlons"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "parlez"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Hier, je ___ allé au cinéma."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "ai"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "suis"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "es"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "vais"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Paris est ___ grande que Lyon."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "plus"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "beaucoup"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "très"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "trop"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Je ne bois ___ de café."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "pas"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "rien"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "aucun"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "non"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Je suis malade, je vais ___ médecin."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "à la"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "en"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "chez le"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "dans"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Ce livre est à ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "je"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "mon"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "me"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "moi"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Quand j'étais petit, je ___ souvent au parc."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "jouais"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "jouerai"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "joue"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "jouer"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Il faut que tu ___ tes devoirs."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "fais"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "faire"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "fasses"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "feras"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Si j'avais de l'argent, j'___ une maison."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "achèterai"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "achèterais"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "achète"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "achetais"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "C'est le film ___ je t'ai parlé."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "dont"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "que"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "où"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "qui"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Tu veux du pain ? Oui, j'___ veux bien."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "les"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "lui"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "en"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "le"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Si tu me l'avais dit, je ___ venu."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "serais"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "suis"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "étais"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "aurais"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Bien qu'il ___ froid, nous sortons."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "faisait"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "fait"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "fasse"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "fera"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Les fleurs que j'ai ___ sont belles."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "acheté"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "acheter"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "achetés"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "achetées"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Il est parti sans que je m'en ___ compte."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "rende"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "rends"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "rendre"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "rendrai"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Je crains qu'il ne ___ trop tard."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "sera"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "est"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "soit"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "était"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

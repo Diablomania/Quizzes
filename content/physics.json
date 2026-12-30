@@ -1,0 +1,530 @@
+{
+  "id": "0db0ba68-4ae6-5298-a9d6-4ad66fca3473",
+  "title": {
+    "en": "Everyday physics: do you see how the world works?",
+    "uk": "Фізика щодня: чи бачиш ти, як влаштований світ?",
+    "de": "Physik im Alltag: Siehst du, wie die Welt funktioniert?",
+    "ru": "Физика вокруг: видишь ли ты, как устроен мир?"
+  },
+  "subject": {
+    "en": "Science and logic",
+    "uk": "Наука й логіка",
+    "de": "Wissenschaft und Logik",
+    "ru": "Наука и логика"
+  },
+  "about": {
+    "en": "No formulas, only things you can see at home, in the lift and in the sky.",
+    "uk": "Без формул, лише те, що видно вдома, у ліфті й у небі.",
+    "de": "Ohne Formeln, nur Dinge, die man zu Hause, im Aufzug und am Himmel sieht.",
+    "ru": "Без формул, только то, что видно дома, в лифте и в небе."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Observer",
+        "uk": "Спостерігач",
+        "de": "Beobachter",
+        "ru": "Наблюдатель"
+      },
+      "text": {
+        "en": "The apple has already fallen. All that is left is to ask why.",
+        "uk": "Яблуко вже впало. Лишилося запитати чому.",
+        "de": "Der Apfel ist schon gefallen. Jetzt fehlt nur noch die Frage, warum.",
+        "ru": "Яблоко уже упало. Осталось спросить почему."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Experimenter",
+        "uk": "Експериментатор",
+        "de": "Experimentator",
+        "ru": "Экспериментатор"
+      },
+      "text": {
+        "en": "You trust your eyes but still check. That is how science starts.",
+        "uk": "Ти віриш очам, але перевіряєш. Так і починається наука.",
+        "de": "Du traust deinen Augen und prüfst trotzdem nach. So fängt Wissenschaft an.",
+        "ru": "Ты веришь глазам, но проверяешь. Так и начинается наука."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Physicist",
+        "uk": "Фізик",
+        "de": "Physiker",
+        "ru": "Физик"
+      },
+      "text": {
+        "en": "The world has fewer secrets for you than for most people.",
+        "uk": "Для тебе у світі менше таємниць, ніж для більшості.",
+        "de": "Für dich hat die Welt weniger Geheimnisse als für die meisten.",
+        "ru": "Для тебя в мире меньше тайн, чем для большинства."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Why do we see lightning before we hear thunder?",
+        "uk": "Чому ми спершу бачимо блискавку, а потім чуємо грім?",
+        "de": "Warum sehen wir erst den Blitz und hören dann den Donner?",
+        "ru": "Почему мы сначала видим молнию, а потом слышим гром?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The eyes work faster than the ears",
+            "uk": "Очі працюють швидше за вуха",
+            "de": "Die Augen arbeiten schneller als die Ohren",
+            "ru": "Глаза работают быстрее ушей"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Clouds hold back the sound",
+            "uk": "Хмари затримують звук",
+            "de": "Wolken halten den Schall zurück",
+            "ru": "Облака задерживают звук"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Thunder starts later",
+            "uk": "Грім починається пізніше",
+            "de": "Der Donner entsteht später",
+            "ru": "Гром начинается позже"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Light is much faster than sound",
+            "uk": "Світло набагато швидше за звук",
+            "de": "Licht ist viel schneller als Schall",
+            "ru": "Свет намного быстрее звука"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Why does ice float?",
+        "uk": "Чому лід плаває?",
+        "de": "Warum schwimmt Eis?",
+        "ru": "Почему лёд плавает?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "It is harder than water",
+            "uk": "Він твердіший за воду",
+            "de": "Es ist härter als Wasser",
+            "ru": "Он твёрже воды"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It is colder than water",
+            "uk": "Він холодніший за воду",
+            "de": "Es ist kälter als Wasser",
+            "ru": "Он холоднее воды"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It contains salt",
+            "uk": "У ньому є сіль",
+            "de": "Es enthält Salz",
+            "ru": "В нём есть соль"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It is less dense than water",
+            "uk": "Його густина менша, ніж у води",
+            "de": "Es hat eine geringere Dichte als Wasser",
+            "ru": "Его плотность меньше, чем у воды"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "At what temperature does water boil high in the mountains?",
+        "uk": "За якої температури закипає вода високо в горах?",
+        "de": "Bei welcher Temperatur kocht Wasser hoch in den Bergen?",
+        "ru": "При какой температуре закипает вода высоко в горах?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Below 100 °C",
+            "uk": "Нижче 100 °C",
+            "de": "Unter 100 °C",
+            "ru": "Ниже 100 °C"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Exactly at 100 °C",
+            "uk": "Рівно за 100 °C",
+            "de": "Genau bei 100 °C",
+            "ru": "Ровно при 100 °C"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Above 100 °C",
+            "uk": "Вище 100 °C",
+            "de": "Über 100 °C",
+            "ru": "Выше 100 °C"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It does not boil there",
+            "uk": "Там вона не кипить",
+            "de": "Dort kocht es nicht",
+            "ru": "Там она не кипит"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A hammer and a feather are dropped on the Moon together. What lands first?",
+        "uk": "На Місяці одночасно відпустили молоток і перо. Що впаде першим?",
+        "de": "Auf dem Mond lässt man Hammer und Feder zugleich fallen. Was landet zuerst?",
+        "ru": "На Луне одновременно отпустили молоток и перо. Что упадёт первым?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "They land together",
+            "uk": "Впадуть разом",
+            "de": "Beide landen gleichzeitig",
+            "ru": "Упадут вместе"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The hammer",
+            "uk": "Молоток",
+            "de": "Der Hammer",
+            "ru": "Молоток"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Neither: they float away",
+            "uk": "Нічого: вони полетять геть",
+            "de": "Keins von beiden: Sie schweben davon",
+            "ru": "Ничего: они улетят"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The feather",
+            "uk": "Перо",
+            "de": "Die Feder",
+            "ru": "Перо"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A metal spoon and a wooden one lie in the same room. Why does the metal one feel colder?",
+        "uk": "Металева й дерев'яна ложки лежать в одній кімнаті. Чому металева здається холоднішою?",
+        "de": "Ein Metall- und ein Holzlöffel liegen im selben Zimmer. Warum fühlt sich der aus Metall kälter an?",
+        "ru": "Металлическая и деревянная ложки лежат в одной комнате. Почему металлическая кажется холоднее?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "It draws heat from the hand faster",
+            "uk": "Вона швидше забирає тепло від руки",
+            "de": "Er leitet die Wärme der Hand schneller ab",
+            "ru": "Она быстрее забирает тепло у руки"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Its temperature is lower",
+            "uk": "Її температура нижча",
+            "de": "Seine Temperatur ist niedriger",
+            "ru": "Её температура ниже"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It is heavier",
+            "uk": "Вона важча",
+            "de": "Er ist schwerer",
+            "ru": "Она тяжелее"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Wood produces heat",
+            "uk": "Дерево виробляє тепло",
+            "de": "Holz erzeugt Wärme",
+            "ru": "Дерево вырабатывает тепло"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is force measured in?",
+        "uk": "У чому вимірюють силу?",
+        "de": "In welcher Einheit misst man Kraft?",
+        "ru": "В чём измеряют силу?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Watts",
+            "uk": "У ватах",
+            "de": "In Watt",
+            "ru": "В ваттах"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Newtons",
+            "uk": "У ньютонах",
+            "de": "In Newton",
+            "ru": "В ньютонах"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Volts",
+            "uk": "У вольтах",
+            "de": "In Volt",
+            "ru": "В вольтах"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Joules",
+            "uk": "У джоулях",
+            "de": "In Joule",
+            "ru": "В джоулях"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "You stand on scales in a lift that starts moving up. What do they show?",
+        "uk": "Ти стоїш на вагах у ліфті, який рушає вгору. Що вони покажуть?",
+        "de": "Du stehst im Aufzug auf einer Waage, und er fährt nach oben an. Was zeigt sie?",
+        "ru": "Ты стоишь на весах в лифте, который трогается вверх. Что они покажут?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Less than usual",
+            "uk": "Менше, ніж зазвичай",
+            "de": "Weniger als sonst",
+            "ru": "Меньше, чем обычно"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Zero",
+            "uk": "Нуль",
+            "de": "Null",
+            "ru": "Ноль"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The same as usual",
+            "uk": "Стільки ж, як завжди",
+            "de": "Genauso viel wie sonst",
+            "ru": "Столько же, как всегда"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "More than usual",
+            "uk": "Більше, ніж зазвичай",
+            "de": "Mehr als sonst",
+            "ru": "Больше, чем обычно"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "An ambulance drives past with its siren on. How does the sound change?",
+        "uk": "Повз тебе їде швидка із сиреною. Як змінюється звук?",
+        "de": "Ein Krankenwagen fährt mit Sirene vorbei. Wie ändert sich der Ton?",
+        "ru": "Мимо проезжает скорая с сиреной. Как меняется звук?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Its pitch stays the same",
+            "uk": "Висота не змінюється",
+            "de": "Die Tonhöhe bleibt gleich",
+            "ru": "Высота не меняется"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It turns into noise without pitch",
+            "uk": "Перетворюється на шум",
+            "de": "Er wird zu bloßem Rauschen",
+            "ru": "Превращается в шум"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It gets lower",
+            "uk": "Стає нижчим",
+            "de": "Er wird tiefer",
+            "ru": "Становится ниже"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "It gets higher",
+            "uk": "Стає вищим",
+            "de": "Er wird höher",
+            "ru": "Становится выше"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which two lights does a screen mix to show yellow?",
+        "uk": "Яке світло змішує екран, щоб показати жовтий?",
+        "de": "Welches Licht mischt ein Bildschirm, um Gelb zu zeigen?",
+        "ru": "Какой свет смешивает экран, чтобы показать жёлтый?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Green",
+            "uk": "Зелене",
+            "de": "Grünes",
+            "ru": "Зелёный"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Blue",
+            "uk": "Синє",
+            "de": "Blaues",
+            "ru": "Синий"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Violet",
+            "uk": "Фіолетове",
+            "de": "Violettes",
+            "ru": "Фиолетовый"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Red",
+            "uk": "Червоне",
+            "de": "Rotes",
+            "ru": "Красный"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Why do astronauts float in the space station?",
+        "uk": "Чому астронавти ширяють на космічній станції?",
+        "de": "Warum schweben Astronauten in der Raumstation?",
+        "ru": "Почему космонавты парят на космической станции?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The Moon pulls them up",
+            "uk": "Їх тягне вгору Місяць",
+            "de": "Der Mond zieht sie nach oben",
+            "ru": "Их тянет вверх Луна"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "There is no air in the station",
+            "uk": "На станції немає повітря",
+            "de": "In der Station gibt es keine Luft",
+            "ru": "На станции нет воздуха"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "They keep falling around the Earth together with it",
+            "uk": "Вони разом із нею весь час падають навколо Землі",
+            "de": "Sie fallen mit ihr ständig um die Erde herum",
+            "ru": "Они вместе с ней всё время падают вокруг Земли"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "There is no gravity at that height",
+            "uk": "На цій висоті немає тяжіння",
+            "de": "In dieser Höhe gibt es keine Schwerkraft",
+            "ru": "На этой высоте нет притяжения"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

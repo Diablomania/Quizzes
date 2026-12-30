@@ -1,0 +1,470 @@
+{
+  "id": "38949655-c7e9-55cf-8d51-c79657789adf",
+  "title": {
+    "en": "Sport: on the couch, in the team or on the podium?",
+    "uk": "Спорт: диван, команда чи п'єдестал?",
+    "de": "Sport: Sofa, Mannschaft oder Siegertreppchen?",
+    "ru": "Спорт: диван, команда или пьедестал?"
+  },
+  "subject": {
+    "en": "Hobbies",
+    "uk": "Захоплення",
+    "de": "Hobbys",
+    "ru": "Увлечения"
+  },
+  "about": {
+    "en": "Rules and numbers from football to swimming.",
+    "uk": "Правила й цифри від футболу до плавання.",
+    "de": "Regeln und Zahlen vom Fußball bis zum Schwimmen.",
+    "ru": "Правила и цифры от футбола до плавания."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Couch supporter",
+        "uk": "Диванний уболівальник",
+        "de": "Sofafan",
+        "ru": "Диванный болельщик"
+      },
+      "text": {
+        "en": "Someone has to cheer, too. Ask a friend to explain the rules during the next match.",
+        "uk": "Хтось має й уболівати. На наступному матчі попроси друга пояснити правила.",
+        "de": "Jemand muss ja auch anfeuern. Lass dir beim nächsten Spiel die Regeln erklären.",
+        "ru": "Кто-то должен и болеть. На следующем матче попроси друга объяснить правила."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Team player",
+        "uk": "Гравець команди",
+        "de": "Teamspieler",
+        "ru": "Игрок команды"
+      },
+      "text": {
+        "en": "You follow the game and argue with the referee for good reason.",
+        "uk": "Ти стежиш за грою і сперечаєшся із суддею не просто так.",
+        "de": "Du verfolgst das Spiel und streitest nicht ohne Grund mit dem Schiri.",
+        "ru": "Ты следишь за игрой и споришь с судьёй не просто так."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Champion",
+        "uk": "Чемпіон",
+        "de": "Champion",
+        "ru": "Чемпион"
+      },
+      "text": {
+        "en": "You know the rules better than some commentators.",
+        "uk": "Ти знаєш правила краще за деяких коментаторів.",
+        "de": "Du kennst die Regeln besser als mancher Kommentator.",
+        "ru": "Ты знаешь правила лучше некоторых комментаторов."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "How many players of one football team start on the pitch?",
+        "uk": "Скільки гравців однієї футбольної команди виходить на поле?",
+        "de": "Wie viele Spieler einer Fußballmannschaft beginnen auf dem Platz?",
+        "ru": "Сколько игроков одной футбольной команды выходит на поле?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "9"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "10"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "11"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many rings are on the Olympic flag?",
+        "uk": "Скільки кілець на олімпійському прапорі?",
+        "de": "Wie viele Ringe hat die olympische Flagge?",
+        "ru": "Сколько колец на олимпийском флаге?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "5"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "6"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "7"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How long is a marathon?",
+        "uk": "Яка довжина марафону?",
+        "de": "Wie lang ist ein Marathon?",
+        "ru": "Какова длина марафона?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "About 50 km",
+            "uk": "Близько 50 км",
+            "de": "Etwa 50 km",
+            "ru": "Около 50 км"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "About 42 km",
+            "uk": "Близько 42 км",
+            "de": "Etwa 42 km",
+            "ru": "Около 42 км"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "About 100 km",
+            "uk": "Близько 100 км",
+            "de": "Etwa 100 km",
+            "ru": "Около 100 км"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "About 21 km",
+            "uk": "Близько 21 км",
+            "de": "Etwa 21 km",
+            "ru": "Около 21 км"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Tennis: 15, 30, and then?",
+        "uk": "Теніс: 15, 30, а далі?",
+        "de": "Tennis: 15, 30 und dann?",
+        "ru": "Теннис: 15, 30, а дальше?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "35"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "40"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "45"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "60"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many points does a basketball shot from behind the arc give?",
+        "uk": "Скільки очок дає кидок у баскетболі з-за дуги?",
+        "de": "Wie viele Punkte bringt im Basketball ein Treffer von außerhalb der Bogenlinie?",
+        "ru": "Сколько очков даёт бросок в баскетболе из-за дуги?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "2"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "3"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these sports are played on ice?",
+        "uk": "У які з цих ігор грають на льоду?",
+        "de": "Welche dieser Sportarten spielt man auf Eis?",
+        "ru": "В какие из этих игр играют на льду?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Lacrosse",
+            "uk": "Лакрос",
+            "de": "Lacrosse",
+            "ru": "Лакросс"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Curling",
+            "uk": "Керлінг",
+            "de": "Curling",
+            "ru": "Кёрлинг"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Bandy",
+            "uk": "Бенді",
+            "de": "Bandy",
+            "ru": "Бенди"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Cricket",
+            "uk": "Крикет",
+            "de": "Cricket",
+            "ru": "Крикет"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many holes are there in a full round of golf?",
+        "uk": "Скільки лунок у повному раунді гольфу?",
+        "de": "Wie viele Löcher hat eine volle Golfrunde?",
+        "ru": "Сколько лунок в полном раунде гольфа?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "9"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "18"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "24"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Who wears the yellow jersey in the Tour de France?",
+        "uk": "Хто носить жовту майку на «Тур де Франс»?",
+        "de": "Wer trägt bei der Tour de France das Gelbe Trikot?",
+        "ru": "Кто носит жёлтую майку на «Тур де Франс»?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The best climber",
+            "uk": "Найкращий гірський гонщик",
+            "de": "Der beste Bergfahrer",
+            "ru": "Лучший горный гонщик"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The youngest rider",
+            "uk": "Наймолодший учасник",
+            "de": "Der jüngste Fahrer",
+            "ru": "Самый молодой участник"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The winner of last year",
+            "uk": "Торішній переможець",
+            "de": "Der Sieger des Vorjahres",
+            "ru": "Прошлогодний победитель"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The overall leader",
+            "uk": "Лідер загального заліку",
+            "de": "Der Führende in der Gesamtwertung",
+            "ru": "Лидер общего зачёта"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which stroke opens the individual medley in swimming?",
+        "uk": "Який стиль перший в індивідуальному комплексному плаванні?",
+        "de": "Mit welcher Schwimmart beginnt das Einzelrennen im Lagenschwimmen?",
+        "ru": "Какой стиль первый в индивидуальном комплексном плавании?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Breaststroke",
+            "uk": "Брас",
+            "de": "Brust",
+            "ru": "Брасс"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Freestyle",
+            "uk": "Вільний стиль",
+            "de": "Freistil",
+            "ru": "Вольный стиль"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Butterfly",
+            "uk": "Батерфляй",
+            "de": "Schmetterling",
+            "ru": "Баттерфляй"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Backstroke",
+            "uk": "На спині",
+            "de": "Rücken",
+            "ru": "На спине"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Football: when is there no offside, even behind all defenders? When the ball comes straight from…",
+        "uk": "Футбол: коли офсайду немає навіть за спинами всіх захисників? Коли м'яч летить одразу після…",
+        "de": "Fußball: Wann gibt es kein Abseits, selbst hinter allen Verteidigern? Wenn der Ball direkt kommt von…",
+        "ru": "Футбол: когда офсайда нет даже за спинами всех защитников? Когда мяч летит сразу после…"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "a header by a teammate",
+            "uk": "удару головою партнера",
+            "de": "einem Kopfball des Mitspielers",
+            "ru": "удара головой партнёра"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "a corner kick",
+            "uk": "кутового удару",
+            "de": "einem Eckstoß",
+            "ru": "углового удара"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "a free kick",
+            "uk": "штрафного удару",
+            "de": "einem Freistoß",
+            "ru": "штрафного удара"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "a throw-in",
+            "uk": "вкидання з-за бічної",
+            "de": "einem Einwurf",
+            "ru": "вбрасывания из-за боковой"
+          },
+          "score": 2
+        }
+      ]
+    }
+  ]
+}

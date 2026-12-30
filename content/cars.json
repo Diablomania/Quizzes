@@ -1,0 +1,530 @@
+{
+  "id": "c42023c8-033d-5dee-9002-7e384dbe6bae",
+  "title": {
+    "en": "Cars: passenger, driver or mechanic?",
+    "uk": "Авто: пасажир, водій чи механік?",
+    "de": "Autos: Beifahrer, Fahrer oder Mechaniker?",
+    "ru": "Авто: пассажир, водитель или механик?"
+  },
+  "subject": {
+    "en": "Hobbies",
+    "uk": "Захоплення",
+    "de": "Hobbys",
+    "ru": "Увлечения"
+  },
+  "about": {
+    "en": "What is under the hood and what the dashboard wants to tell you.",
+    "uk": "Що під капотом і що хоче сказати панель приладів.",
+    "de": "Was unter der Haube steckt und was das Armaturenbrett dir sagen will.",
+    "ru": "Что под капотом и что хочет сказать приборная панель."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Passenger",
+        "uk": "Пасажир",
+        "de": "Beifahrer",
+        "ru": "Пассажир"
+      },
+      "text": {
+        "en": "The best seat for the view. And someone has to choose the music.",
+        "uk": "Найкраще місце, щоб милуватися краєвидом. А ще хтось має обирати музику.",
+        "de": "Der beste Platz für die Aussicht. Und jemand muss ja die Musik aussuchen.",
+        "ru": "Лучшее место, чтобы любоваться видом. А ещё кто-то должен выбирать музыку."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Driver",
+        "uk": "Водій",
+        "de": "Fahrer",
+        "ru": "Водитель"
+      },
+      "text": {
+        "en": "You understand your car and will not be fooled at the garage.",
+        "uk": "Ти розумієш своє авто, і на СТО тебе не обдурять.",
+        "de": "Du verstehst dein Auto, und in der Werkstatt macht dir niemand etwas vor.",
+        "ru": "Ты понимаешь свою машину, и на СТО тебя не обманут."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Mechanic",
+        "uk": "Механік",
+        "de": "Mechaniker",
+        "ru": "Механик"
+      },
+      "text": {
+        "en": "You hear what is wrong before the light comes on.",
+        "uk": "Ти чуєш, що не так, ще до того, як засвітиться лампочка.",
+        "de": "Du hörst, was nicht stimmt, bevor die Lampe angeht.",
+        "ru": "Ты слышишь, что не так, ещё до того, как загорится лампочка."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "The battery light comes on while driving. What does it mean?",
+        "uk": "Під час руху засвітилася лампочка акумулятора. Що це означає?",
+        "de": "Während der Fahrt leuchtet die Batterielampe auf. Was bedeutet das?",
+        "ru": "Во время движения загорелась лампочка аккумулятора. Что это значит?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The battery is fully charged",
+            "uk": "Акумулятор повністю заряджений",
+            "de": "Die Batterie ist voll geladen",
+            "ru": "Аккумулятор полностью заряжен"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The headlights are on",
+            "uk": "Увімкнені фари",
+            "de": "Das Licht ist eingeschaltet",
+            "ru": "Включены фары"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The battery is not being charged",
+            "uk": "Акумулятор не заряджається",
+            "de": "Die Batterie wird nicht geladen",
+            "ru": "Аккумулятор не заряжается"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "It is time to refuel",
+            "uk": "Час заправитися",
+            "de": "Es ist Zeit zu tanken",
+            "ru": "Пора заправиться"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does ABS do?",
+        "uk": "Що робить ABS?",
+        "de": "Was macht ABS?",
+        "ru": "Что делает ABS?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Keeps the distance to the car ahead",
+            "uk": "Тримає дистанцію до авто попереду",
+            "de": "Hält Abstand zum Vordermann",
+            "ru": "Держит дистанцию до машины впереди"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Cleans the exhaust",
+            "uk": "Очищає вихлоп",
+            "de": "Reinigt die Abgase",
+            "ru": "Очищает выхлоп"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Switches gears",
+            "uk": "Перемикає передачі",
+            "de": "Schaltet die Gänge",
+            "ru": "Переключает передачи"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Keeps the wheels from locking when you brake",
+            "uk": "Не дає колесам блокуватися під час гальмування",
+            "de": "Verhindert, dass die Räder beim Bremsen blockieren",
+            "ru": "Не даёт колёсам блокироваться при торможении"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The car floats on a puddle at speed. What should the driver do?",
+        "uk": "На швидкості авто «спливло» на калюжі. Що робити водієві?",
+        "de": "Das Auto schwimmt bei hohem Tempo auf einer Pfütze auf. Was tun?",
+        "ru": "На скорости машина «всплыла» на луже. Что делать водителю?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Ease off the gas and hold the wheel straight",
+            "uk": "Відпустити газ і тримати кермо прямо",
+            "de": "Vom Gas gehen und das Lenkrad gerade halten",
+            "ru": "Отпустить газ и держать руль прямо"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Accelerate",
+            "uk": "Додати газу",
+            "de": "Beschleunigen",
+            "ru": "Прибавить газу"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Pull the handbrake",
+            "uk": "Смикнути ручне гальмо",
+            "de": "Die Handbremse ziehen",
+            "ru": "Дёрнуть ручник"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Turn the wheel sharply",
+            "uk": "Різко повернути кермо",
+            "de": "Das Lenkrad scharf einschlagen",
+            "ru": "Резко повернуть руль"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What ignites the fuel in a diesel engine?",
+        "uk": "Що запалює пальне в дизельному двигуні?",
+        "de": "Was entzündet den Kraftstoff im Dieselmotor?",
+        "ru": "Что поджигает топливо в дизельном двигателе?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Air heated by compression",
+            "uk": "Повітря, розігріте стисненням",
+            "de": "Durch Verdichtung erhitzte Luft",
+            "ru": "Воздух, разогретый сжатием"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The spark of a spark plug",
+            "uk": "Іскра свічки запалювання",
+            "de": "Der Funke der Zündkerze",
+            "ru": "Искра свечи зажигания"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The heat of the exhaust pipe",
+            "uk": "Тепло вихлопної труби",
+            "de": "Die Wärme des Auspuffs",
+            "ru": "Тепло выхлопной трубы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A burning gas flame",
+            "uk": "Газовий пальник",
+            "de": "Eine Gasflamme",
+            "ru": "Газовая горелка"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is the order of strokes in a four-stroke engine?",
+        "uk": "У якому порядку йдуть такти чотиритактного двигуна?",
+        "de": "In welcher Reihenfolge laufen die Takte eines Viertaktmotors ab?",
+        "ru": "В каком порядке идут такты четырёхтактного двигателя?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Compression, intake, exhaust, power",
+            "uk": "Стиснення, впуск, випуск, робочий хід",
+            "de": "Verdichten, Ansaugen, Ausstoßen, Arbeiten",
+            "ru": "Сжатие, впуск, выпуск, рабочий ход"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Intake, power, compression, exhaust",
+            "uk": "Впуск, робочий хід, стиснення, випуск",
+            "de": "Ansaugen, Arbeiten, Verdichten, Ausstoßen",
+            "ru": "Впуск, рабочий ход, сжатие, выпуск"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Exhaust, compression, intake, power",
+            "uk": "Випуск, стиснення, впуск, робочий хід",
+            "de": "Ausstoßen, Verdichten, Ansaugen, Arbeiten",
+            "ru": "Выпуск, сжатие, впуск, рабочий ход"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Intake, compression, power, exhaust",
+            "uk": "Впуск, стиснення, робочий хід, випуск",
+            "de": "Ansaugen, Verdichten, Arbeiten, Ausstoßen",
+            "ru": "Впуск, сжатие, рабочий ход, выпуск"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which parts belong to the brakes?",
+        "uk": "Які деталі належать до гальм?",
+        "de": "Welche Teile gehören zur Bremse?",
+        "ru": "Какие детали относятся к тормозам?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The camshaft",
+            "uk": "Розподільний вал",
+            "de": "Die Nockenwelle",
+            "ru": "Распределительный вал"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "The pads",
+            "uk": "Колодки",
+            "de": "Die Beläge",
+            "ru": "Колодки"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "The radiator",
+            "uk": "Радіатор",
+            "de": "Der Kühler",
+            "ru": "Радиатор"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "The caliper",
+            "uk": "Супорт",
+            "de": "Der Bremssattel",
+            "ru": "Суппорт"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The tyre says 205/55 R16. What is 16?",
+        "uk": "На шині написано 205/55 R16. Що таке 16?",
+        "de": "Auf dem Reifen steht 205/55 R16. Was bedeutet die 16?",
+        "ru": "На шине написано 205/55 R16. Что такое 16?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The rim diameter in inches",
+            "uk": "Діаметр диска в дюймах",
+            "de": "Der Felgendurchmesser in Zoll",
+            "ru": "Диаметр диска в дюймах"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The year of production",
+            "uk": "Рік виготовлення",
+            "de": "Das Baujahr",
+            "ru": "Год выпуска"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The tread depth in millimetres",
+            "uk": "Глибина протектора в міліметрах",
+            "de": "Die Profiltiefe in Millimetern",
+            "ru": "Глубина протектора в миллиметрах"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The width in centimetres",
+            "uk": "Ширина в сантиметрах",
+            "de": "Die Breite in Zentimetern",
+            "ru": "Ширина в сантиметрах"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does the octane rating of petrol show?",
+        "uk": "Що показує октанове число бензину?",
+        "de": "Was gibt die Oktanzahl von Benzin an?",
+        "ru": "Что показывает октановое число бензина?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "How clean it is",
+            "uk": "Наскільки він чистий",
+            "de": "Wie sauber es ist",
+            "ru": "Насколько он чистый"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "How much alcohol it contains",
+            "uk": "Скільки в ньому спирту",
+            "de": "Wie viel Alkohol es enthält",
+            "ru": "Сколько в нём спирта"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "How long it can be stored",
+            "uk": "Скільки його можна зберігати",
+            "de": "Wie lange es haltbar ist",
+            "ru": "Сколько его можно хранить"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "How well it resists knocking",
+            "uk": "Наскільки він стійкий до детонації",
+            "de": "Wie klopffest es ist",
+            "ru": "Насколько он стоек к детонации"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What spins the turbine of a turbocharger?",
+        "uk": "Що крутить турбіну турбокомпресора?",
+        "de": "Was treibt die Turbine eines Turboladers an?",
+        "ru": "Что крутит турбину турбокомпрессора?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The wind while driving",
+            "uk": "Зустрічний вітер",
+            "de": "Der Fahrtwind",
+            "ru": "Встречный ветер"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The cooling water",
+            "uk": "Охолоджувальна рідина",
+            "de": "Das Kühlwasser",
+            "ru": "Охлаждающая жидкость"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The starter",
+            "uk": "Стартер",
+            "de": "Der Anlasser",
+            "ru": "Стартер"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Exhaust gases",
+            "uk": "Вихлопні гази",
+            "de": "Abgase",
+            "ru": "Выхлопные газы"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What happens during recuperation in an electric car?",
+        "uk": "Що відбувається під час рекуперації в електромобілі?",
+        "de": "Was passiert bei der Rekuperation im Elektroauto?",
+        "ru": "Что происходит при рекуперации в электромобиле?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The heating switches off",
+            "uk": "Вимикається обігрів",
+            "de": "Die Heizung schaltet sich ab",
+            "ru": "Отключается обогрев"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The car updates its software",
+            "uk": "Авто оновлює програму",
+            "de": "Das Auto aktualisiert seine Software",
+            "ru": "Машина обновляет программу"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The motor slows the car and charges the battery",
+            "uk": "Мотор сповільнює авто й заряджає батарею",
+            "de": "Der Motor bremst das Auto und lädt die Batterie",
+            "ru": "Мотор замедляет машину и заряжает батарею"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The battery cools down in the car park",
+            "uk": "Батарея охолоджується на парковці",
+            "de": "Die Batterie kühlt auf dem Parkplatz ab",
+            "ru": "Батарея остывает на парковке"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

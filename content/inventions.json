@@ -1,0 +1,518 @@
+{
+  "id": "287cbdaa-eb07-5889-843a-4cf235c29d2f",
+  "title": {
+    "en": "Inventions: what do you know about how things began?",
+    "uk": "Винаходи: чи знаєш ти, з чого все почалося?",
+    "de": "Erfindungen: Weißt du, wie alles anfing?",
+    "ru": "Изобретения: знаешь ли ты, с чего всё началось?"
+  },
+  "subject": {
+    "en": "World and history",
+    "uk": "Світ та історія",
+    "de": "Welt und Geschichte",
+    "ru": "Мир и история"
+  },
+  "about": {
+    "en": "From paper to the web, with a few lucky accidents.",
+    "uk": "Від паперу до вебу, і кілька щасливих випадковостей.",
+    "de": "Vom Papier bis zum Web, mit ein paar glücklichen Zufällen.",
+    "ru": "От бумаги до веба, и несколько счастливых случайностей."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "User",
+        "uk": "Користувач",
+        "de": "Benutzer",
+        "ru": "Пользователь"
+      },
+      "text": {
+        "en": "Things simply work for you. Their stories are even better than the things.",
+        "uk": "Речі для тебе просто працюють. А їхні історії ще цікавіші за самі речі.",
+        "de": "Dinge funktionieren für dich einfach. Ihre Geschichten sind noch spannender.",
+        "ru": "Вещи для тебя просто работают. А их истории ещё интереснее самих вещей."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Tinkerer",
+        "uk": "Майстер",
+        "de": "Tüftler",
+        "ru": "Мастер"
+      },
+      "text": {
+        "en": "You like to know what is inside. The first patent is not far away.",
+        "uk": "Тобі цікаво, що там усередині. До першого патенту недалеко.",
+        "de": "Du willst wissen, was drinsteckt. Bis zum ersten Patent ist es nicht weit.",
+        "ru": "Тебе интересно, что там внутри. До первого патента недалеко."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Inventor",
+        "uk": "Винахідник",
+        "de": "Erfinder",
+        "ru": "Изобретатель"
+      },
+      "text": {
+        "en": "You know who invented what, and probably have an idea of your own.",
+        "uk": "Ти знаєш, хто що винайшов, і, мабуть, маєш власну ідею.",
+        "de": "Du weißt, wer was erfunden hat, und hast bestimmt selbst eine Idee.",
+        "ru": "Ты знаешь, кто что изобрёл, и наверняка имеешь свою идею."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What did Johannes Gutenberg give Europe around 1450?",
+        "uk": "Що Йоганн Гутенберг дав Європі близько 1450 року?",
+        "de": "Was gab Johannes Gutenberg Europa um 1450?",
+        "ru": "Что Иоганн Гутенберг дал Европе около 1450 года?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Printing with movable type",
+            "uk": "Друк рухомими літерами",
+            "de": "Den Druck mit beweglichen Lettern",
+            "ru": "Печать подвижными литерами"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The steam engine",
+            "uk": "Парову машину",
+            "de": "Die Dampfmaschine",
+            "ru": "Паровую машину"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The compass",
+            "uk": "Компас",
+            "de": "Den Kompass",
+            "ru": "Компас"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The telescope",
+            "uk": "Телескоп",
+            "de": "Das Fernrohr",
+            "ru": "Телескоп"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Where was paper invented?",
+        "uk": "Де винайшли папір?",
+        "de": "Wo wurde das Papier erfunden?",
+        "ru": "Где изобрели бумагу?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "In Greece",
+            "uk": "У Греції",
+            "de": "In Griechenland",
+            "ru": "В Греции"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "In England",
+            "uk": "В Англії",
+            "de": "In England",
+            "ru": "В Англии"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "In Mexico",
+            "uk": "У Мексиці",
+            "de": "In Mexiko",
+            "ru": "В Мексике"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "In China",
+            "uk": "У Китаї",
+            "de": "In China",
+            "ru": "В Китае"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these appeared first?",
+        "uk": "Що з цього з'явилося найраніше?",
+        "de": "Was davon gab es zuerst?",
+        "ru": "Что из этого появилось раньше всего?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The electric telegraph",
+            "uk": "Електричний телеграф",
+            "de": "Den elektrischen Telegrafen",
+            "ru": "Электрический телеграф"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The radio",
+            "uk": "Радіо",
+            "de": "Das Radio",
+            "ru": "Радио"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The television",
+            "uk": "Телевізор",
+            "de": "Den Fernseher",
+            "ru": "Телевизор"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The telephone",
+            "uk": "Телефон",
+            "de": "Das Telefon",
+            "ru": "Телефон"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "When did the Wright brothers' powered plane first fly?",
+        "uk": "Коли вперше злетів літак братів Райт із двигуном?",
+        "de": "Wann flog das Motorflugzeug der Brüder Wright zum ersten Mal?",
+        "ru": "Когда впервые взлетел самолёт братьев Райт с двигателем?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1873"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1903"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1923"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1943"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What did Alexander Fleming discover in 1928?",
+        "uk": "Що відкрив Александер Флемінг 1928 року?",
+        "de": "Was entdeckte Alexander Fleming 1928?",
+        "ru": "Что открыл Александр Флеминг в 1928 году?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Vitamin C",
+            "uk": "Вітамін C",
+            "de": "Vitamin C",
+            "ru": "Витамин C"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "X-rays",
+            "uk": "Рентгенівські промені",
+            "de": "Röntgenstrahlen",
+            "ru": "Рентгеновские лучи"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Penicillin",
+            "uk": "Пеніцилін",
+            "de": "Penicillin",
+            "ru": "Пенициллин"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "DNA",
+            "uk": "ДНК",
+            "de": "Die DNA",
+            "ru": "ДНК"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Who invented the World Wide Web?",
+        "uk": "Хто винайшов Всесвітню павутину (WWW)?",
+        "de": "Wer hat das World Wide Web erfunden?",
+        "ru": "Кто изобрёл Всемирную паутину (WWW)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Linus Torvalds",
+            "uk": "Лінус Торвальдс",
+            "de": "Linus Torvalds",
+            "ru": "Линус Торвальдс"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Steve Jobs",
+            "uk": "Стів Джобс",
+            "de": "Steve Jobs",
+            "ru": "Стив Джобс"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Tim Berners-Lee",
+            "uk": "Тім Бернерс-Лі",
+            "de": "Tim Berners-Lee",
+            "ru": "Тим Бернерс-Ли"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Bill Gates",
+            "uk": "Білл Гейтс",
+            "de": "Bill Gates",
+            "ru": "Билл Гейтс"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What gave George de Mestral the idea for hook-and-loop tape?",
+        "uk": "Що підказало Жоржу де Местралю ідею застібки-липучки?",
+        "de": "Was brachte George de Mestral auf die Idee zum Klettverschluss?",
+        "ru": "Что подсказало Жоржу де Местралю идею застёжки-липучки?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Burrs in his dog's fur",
+            "uk": "Реп'яхи в шерсті його собаки",
+            "de": "Kletten im Fell seines Hundes",
+            "ru": "Репейник в шерсти его собаки"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A gecko on the ceiling",
+            "uk": "Гекон на стелі",
+            "de": "Ein Gecko an der Decke",
+            "ru": "Геккон на потолке"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Honey on his fingers",
+            "uk": "Мед на пальцях",
+            "de": "Honig an den Fingern",
+            "ru": "Мёд на пальцах"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A spider's web on the window",
+            "uk": "Павутина на вікні",
+            "de": "Ein Spinnennetz am Fenster",
+            "ru": "Паутина на окне"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What did Carl Benz patent in 1886?",
+        "uk": "Що запатентував Карл Бенц 1886 року?",
+        "de": "Was ließ Carl Benz 1886 patentieren?",
+        "ru": "Что запатентовал Карл Бенц в 1886 году?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A car with a petrol engine",
+            "uk": "Автомобіль із бензиновим двигуном",
+            "de": "Ein Auto mit Benzinmotor",
+            "ru": "Автомобиль с бензиновым двигателем"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The airship",
+            "uk": "Дирижабль",
+            "de": "Das Luftschiff",
+            "ru": "Дирижабль"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The diesel engine",
+            "uk": "Дизельний двигун",
+            "de": "Den Dieselmotor",
+            "ru": "Дизельный двигатель"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The seat belt",
+            "uk": "Пасок безпеки",
+            "de": "Den Sicherheitsgurt",
+            "ru": "Ремень безопасности"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these started with an accident?",
+        "uk": "Що з цього почалося з випадковості?",
+        "de": "Was davon begann mit einem Zufall?",
+        "ru": "Что из этого началось со случайности?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The weak glue on sticky notes",
+            "uk": "Слабкий клей на стікерах",
+            "de": "Der schwache Kleber auf Haftnotizen",
+            "ru": "Слабый клей на стикерах"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "The microwave oven",
+            "uk": "Мікрохвильова піч",
+            "de": "Die Mikrowelle",
+            "ru": "Микроволновая печь"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "The Moon rocket",
+            "uk": "Місячна ракета",
+            "de": "Die Mondrakete",
+            "ru": "Лунная ракета"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "The Eiffel Tower",
+            "uk": "Ейфелева вежа",
+            "de": "Der Eiffelturm",
+            "ru": "Эйфелева башня"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What did transistors replace in radios and computers?",
+        "uk": "Що транзистори замінили в радіо й комп'ютерах?",
+        "de": "Was haben Transistoren in Radios und Computern ersetzt?",
+        "ru": "Что транзисторы заменили в радио и компьютерах?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Batteries",
+            "uk": "Батарейки",
+            "de": "Batterien",
+            "ru": "Батарейки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Copper wires",
+            "uk": "Мідні дроти",
+            "de": "Kupferdrähte",
+            "ru": "Медные провода"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Loudspeakers",
+            "uk": "Динаміки",
+            "de": "Lautsprecher",
+            "ru": "Динамики"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Vacuum tubes",
+            "uk": "Електронні лампи",
+            "de": "Elektronenröhren",
+            "ru": "Электронные лампы"
+          },
+          "score": 3
+        }
+      ]
+    }
+  ]
+}

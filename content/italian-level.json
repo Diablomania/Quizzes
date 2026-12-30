@@ -1,0 +1,708 @@
+{
+  "id": "9ff12bae-1241-5a4f-9f29-e820b6f0c8cb",
+  "title": {
+    "en": "How good is your Italian?",
+    "uk": "Яка в тебе італійська?",
+    "de": "Wie gut ist dein Italienisch?",
+    "ru": "Какой у тебя итальянский?"
+  },
+  "subject": {
+    "en": "Languages",
+    "uk": "Мови",
+    "de": "Sprachen",
+    "ru": "Языки"
+  },
+  "about": {
+    "en": "20 tasks from simple to hard. At the end you get your level from A1 to B2.",
+    "uk": "20 завдань від простих до складних. Наприкінці дізнаєшся свій рівень від A1 до B2.",
+    "de": "20 Aufgaben von leicht bis schwer. Am Ende erfährst du dein Niveau von A1 bis B2.",
+    "ru": "20 заданий от простых до сложных. В конце узнаешь свой уровень от A1 до B2."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Just starting",
+        "uk": "Лише початок",
+        "de": "Ganz am Anfang",
+        "ru": "Самое начало"
+      },
+      "text": {
+        "en": "Start with ciao, grazie and the verbs essere and avere.",
+        "uk": "Почни з ciao, grazie і дієслів essere та avere.",
+        "de": "Fang mit ciao, grazie und den Verben essere und avere an.",
+        "ru": "Начни с ciao, grazie и глаголов essere и avere."
+      }
+    },
+    {
+      "min": 15,
+      "title": {
+        "en": "A1"
+      },
+      "text": {
+        "en": "You can introduce yourself and order an espresso. Next step: the passato prossimo.",
+        "uk": "Ти можеш розповісти про себе й замовити еспресо. Далі: passato prossimo.",
+        "de": "Du kannst dich vorstellen und einen Espresso bestellen. Als Nächstes: das Passato prossimo.",
+        "ru": "Ты можешь рассказать о себе и заказать эспрессо. Дальше: passato prossimo."
+      }
+    },
+    {
+      "min": 38,
+      "title": {
+        "en": "A2"
+      },
+      "text": {
+        "en": "You will not get lost on holiday in Italy. Next step: the imperfetto and the pronouns ne and ci.",
+        "uk": "У відпустці в Італії ти не загубишся. Далі: imperfetto і займенники ne та ci.",
+        "de": "Im Italienurlaub gehst du nicht verloren. Als Nächstes: das Imperfetto und die Pronomen ne und ci.",
+        "ru": "В отпуске в Италии ты не потеряешься. Дальше: imperfetto и местоимения ne и ci."
+      }
+    },
+    {
+      "min": 62,
+      "title": {
+        "en": "B1"
+      },
+      "text": {
+        "en": "You can tell stories and argue a little. Time to understand Italian songs.",
+        "uk": "Ти можеш розповідати історії й навіть трохи сперечатися. Час розуміти італійські пісні.",
+        "de": "Du kannst Geschichten erzählen und sogar ein bisschen streiten. Zeit, italienische Lieder zu verstehen.",
+        "ru": "Ты можешь рассказывать истории и даже немного спорить. Пора понимать итальянские песни."
+      }
+    },
+    {
+      "min": 88,
+      "title": {
+        "en": "B2"
+      },
+      "text": {
+        "en": "The congiuntivo obeys you, and not every Italian can say that. Complimenti!",
+        "uk": "Тобі кориться congiuntivo, а цим похвалиться не кожен італієць. Complimenti!",
+        "de": "Der Congiuntivo gehorcht dir, und das kann nicht jeder Italiener von sich sagen. Complimenti!",
+        "ru": "Тебе подчиняется congiuntivo, а этим похвастается не каждый итальянец. Complimenti!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Io ___ ucraino."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "sono"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "sei"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "è"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ho"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Come ti ___?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "chiamo"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "chiama"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "chiami"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "chiamare"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Questa è ___ casa."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "gli"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "una"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "uno"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "un"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Io ___ venti anni."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "hai"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ho"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "ha"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "sono"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Mi ___ il caffè."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "piacciono"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "piacere"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "piace"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "piaccio"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Ieri io ___ andato al cinema."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "ho"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "sono"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "vado"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "è"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Roma è ___ grande di Pisa."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "più"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "così"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "tanto"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "molto"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Sono malato, vado ___ medico."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "sul"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "nel"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "della"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "dal"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Non c'è ___ a casa."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "nessuno"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "tutti"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ogni"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "chi"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Questo libro è per ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "mi"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "io"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "mio"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "me"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Da bambino ___ a calcio ogni giorno."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "giocavo"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "gioco"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "giocherò"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "giocare"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Vuoi del pane? Sì, ___ voglio un po'."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "gli"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ne"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "ci"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "lo"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Credo che lui ___ ragione."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "ha"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "abbia"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "avendo"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "avere"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "È la città ___ sono nato."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "quale"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "chi"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "che"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "in cui"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Se avrò tempo, ti ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "chiamassi"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "chiamavo"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "chiamerò"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "chiamerei"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Se lo avessi saputo, te lo ___ detto."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "avrei"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "avrò"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "avessi"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ho"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Benché ___ tardi, continuiamo."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "è"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "era"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "sia"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "sarà"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Voglio che tu ___ la verità."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "dire"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "dirai"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "dica"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "dici"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Il libro ___ scritto nel 1950."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "ha avuto"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "è avuto"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ha stato"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "è stato"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Mi ha chiesto se ___ andare con lui."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "volessi"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "volere"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "voglia"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "volendo"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

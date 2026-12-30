@@ -1,0 +1,506 @@
+{
+  "id": "d0dd7843-dc4a-5c7a-a7b5-96606bc15655",
+  "title": {
+    "en": "How well do you know animals?",
+    "uk": "Наскільки добре ти знаєш тварин?",
+    "de": "Wie gut kennst du Tiere?",
+    "ru": "Насколько хорошо ты знаешь животных?"
+  },
+  "subject": {
+    "en": "Science and logic",
+    "uk": "Наука й логіка",
+    "de": "Wissenschaft und Logik",
+    "ru": "Наука и логика"
+  },
+  "about": {
+    "en": "Records, oddities and everyday questions about wildlife.",
+    "uk": "Рекорди, дивовижі й прості питання про дику природу.",
+    "de": "Rekorde, Kurioses und einfache Fragen über Wildtiere.",
+    "ru": "Рекорды, странности и простые вопросы о дикой природе."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "City dweller",
+        "uk": "Містянин",
+        "de": "Stadtmensch",
+        "ru": "Горожанин"
+      },
+      "text": {
+        "en": "Pigeons and cats are a start. A trip to the forest will do the rest.",
+        "uk": "Голуби й коти теж рахуються. Решту зробить похід до лісу.",
+        "de": "Tauben und Katzen zählen auch. Den Rest erledigt ein Ausflug in den Wald.",
+        "ru": "Голуби и коты тоже считаются. Остальное сделает поход в лес."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Naturalist",
+        "uk": "Натураліст",
+        "de": "Naturfreund",
+        "ru": "Натуралист"
+      },
+      "text": {
+        "en": "You notice what others walk past.",
+        "uk": "Ти помічаєш те, повз що інші проходять.",
+        "de": "Du bemerkst, woran andere vorbeigehen.",
+        "ru": "Ты замечаешь то, мимо чего другие проходят."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Zoologist",
+        "uk": "Зоолог",
+        "de": "Zoologe",
+        "ru": "Зоолог"
+      },
+      "text": {
+        "en": "You could tell a platypus from a hoax. In 1799 even scientists had doubts.",
+        "uk": "Качкодзьоб тебе не здивує, а от науковці 1799 року вважали його жартом.",
+        "de": "Ein Schnabeltier überrascht dich nicht. 1799 hielten es selbst Forscher für einen Scherz.",
+        "ru": "Утконос тебя не удивит, а вот учёные в 1799 году приняли его за шутку."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Which animal is the largest on Earth?",
+        "uk": "Яка тварина найбільша на Землі?",
+        "de": "Welches Tier ist das größte der Erde?",
+        "ru": "Какое животное самое большое на Земле?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The blue whale",
+            "uk": "Синій кит",
+            "de": "Der Blauwal",
+            "ru": "Синий кит"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The giraffe",
+            "uk": "Жирафа",
+            "de": "Die Giraffe",
+            "ru": "Жираф"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The African elephant",
+            "uk": "Африканський слон",
+            "de": "Der Afrikanische Elefant",
+            "ru": "Африканский слон"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The whale shark",
+            "uk": "Китова акула",
+            "de": "Der Walhai",
+            "ru": "Китовая акула"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many legs does a spider have?",
+        "uk": "Скільки ніг у павука?",
+        "de": "Wie viele Beine hat eine Spinne?",
+        "ru": "Сколько ног у паука?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "6"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "8"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "10"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these birds cannot fly?",
+        "uk": "Які з цих птахів не літають?",
+        "de": "Welche dieser Vögel können nicht fliegen?",
+        "ru": "Какие из этих птиц не летают?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The penguin",
+            "uk": "Пінгвін",
+            "de": "Der Pinguin",
+            "ru": "Пингвин"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "The ostrich",
+            "uk": "Страус",
+            "de": "Der Strauß",
+            "ru": "Страус"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "The owl",
+            "uk": "Сова",
+            "de": "Die Eule",
+            "ru": "Сова"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "The swan",
+            "uk": "Лебідь",
+            "de": "Der Schwan",
+            "ru": "Лебедь"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Who runs fastest over a short distance?",
+        "uk": "Хто біжить найшвидше на короткій відстані?",
+        "de": "Wer läuft auf kurzer Strecke am schnellsten?",
+        "ru": "Кто бежит быстрее всех на короткой дистанции?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The horse",
+            "uk": "Кінь",
+            "de": "Das Pferd",
+            "ru": "Лошадь"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The cheetah",
+            "uk": "Гепард",
+            "de": "Der Gepard",
+            "ru": "Гепард"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The hare",
+            "uk": "Заєць",
+            "de": "Der Hase",
+            "ru": "Заяц"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The lion",
+            "uk": "Лев",
+            "de": "Der Löwe",
+            "ru": "Лев"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many hearts does an octopus have?",
+        "uk": "Скільки сердець у восьминога?",
+        "de": "Wie viele Herzen hat ein Oktopus?",
+        "ru": "Сколько сердец у осьминога?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "2"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "3"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "8"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which mammal can truly fly, not only glide?",
+        "uk": "Який ссавець справді літає, а не лише планує?",
+        "de": "Welches Säugetier kann wirklich fliegen und nicht nur gleiten?",
+        "ru": "Какое млекопитающее действительно летает, а не только планирует?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The lemur",
+            "uk": "Лемур",
+            "de": "Der Lemur",
+            "ru": "Лемур"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The bat",
+            "uk": "Кажан",
+            "de": "Die Fledermaus",
+            "ru": "Летучая мышь"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The marten",
+            "uk": "Куниця",
+            "de": "Der Marder",
+            "ru": "Куница"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The flying squirrel",
+            "uk": "Летяга",
+            "de": "Das Flughörnchen",
+            "ru": "Летяга"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What do koalas eat almost all the time?",
+        "uk": "Що майже весь час їдять коали?",
+        "de": "Was fressen Koalas fast ausschließlich?",
+        "ru": "Что почти всё время едят коалы?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Ants",
+            "uk": "Мурах",
+            "de": "Ameisen",
+            "ru": "Муравьёв"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Bananas",
+            "uk": "Банани",
+            "de": "Bananen",
+            "ru": "Бананы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Bamboo",
+            "uk": "Бамбук",
+            "de": "Bambus",
+            "ru": "Бамбук"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Eucalyptus leaves",
+            "uk": "Листя евкаліпта",
+            "de": "Eukalyptusblätter",
+            "ru": "Листья эвкалипта"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these animals are mammals?",
+        "uk": "Хто з цих тварин ссавець?",
+        "de": "Welche dieser Tiere sind Säugetiere?",
+        "ru": "Кто из этих животных млекопитающее?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The shark",
+            "uk": "Акула",
+            "de": "Der Hai",
+            "ru": "Акула"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "The tortoise",
+            "uk": "Черепаха",
+            "de": "Die Schildkröte",
+            "ru": "Черепаха"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "The platypus",
+            "uk": "Качкодзьоб",
+            "de": "Das Schnabeltier",
+            "ru": "Утконос"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "The dolphin",
+            "uk": "Дельфін",
+            "de": "Der Delfin",
+            "ru": "Дельфин"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How do most bats hunt insects in the dark?",
+        "uk": "Як більшість кажанів полює на комах у темряві?",
+        "de": "Wie jagen die meisten Fledermäuse im Dunkeln Insekten?",
+        "ru": "Как большинство летучих мышей охотится на насекомых в темноте?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "By touching leaves with their wings",
+            "uk": "Торкаючись листя крилами",
+            "de": "Sie tasten Blätter mit den Flügeln ab",
+            "ru": "Касаясь листьев крыльями"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "By the echo of their own calls",
+            "uk": "За відлунням власних криків",
+            "de": "Mit dem Echo ihrer eigenen Rufe",
+            "ru": "По эху собственных криков"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "With glowing eyes",
+            "uk": "Очима, що світяться",
+            "de": "Mit leuchtenden Augen",
+            "ru": "Светящимися глазами"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "By the light of the stars",
+            "uk": "За світлом зірок",
+            "de": "Mit dem Licht der Sterne",
+            "ru": "По свету звёзд"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What can an axolotl do?",
+        "uk": "Що вміє аксолотль?",
+        "de": "Was kann ein Axolotl?",
+        "ru": "Что умеет аксолотль?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Shoot ink",
+            "uk": "Випускати чорнило",
+            "de": "Tinte ausstoßen",
+            "ru": "Выпускать чернила"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Spin a web",
+            "uk": "Плести павутину",
+            "de": "Ein Netz spinnen",
+            "ru": "Плести паутину"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Glide between trees",
+            "uk": "Планувати між деревами",
+            "de": "Zwischen Bäumen gleiten",
+            "ru": "Планировать между деревьями"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Grow a lost leg again",
+            "uk": "Відростити втрачену лапу",
+            "de": "Ein verlorenes Bein nachwachsen lassen",
+            "ru": "Отрастить потерянную лапу"
+          },
+          "score": 3
+        }
+      ]
+    }
+  ]
+}

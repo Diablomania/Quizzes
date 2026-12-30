@@ -1,0 +1,469 @@
+{
+  "id": "e33e17ab-b84b-5f0f-a846-9ccbf537f7e1",
+  "title": {
+    "en": "Math: fingers, calculator or genius?",
+    "uk": "Математика: пальці, калькулятор чи геній?",
+    "de": "Mathe: Finger, Taschenrechner oder Genie?",
+    "ru": "Математика: пальцы, калькулятор или гений?"
+  },
+  "subject": {
+    "en": "Science and logic",
+    "uk": "Наука й логіка",
+    "de": "Wissenschaft und Logik",
+    "ru": "Наука и логика"
+  },
+  "about": {
+    "en": "12 short tasks to do in your head. Put the calculator away!",
+    "uk": "12 коротких завдань, щоб порахувати в голові. Калькулятор убік!",
+    "de": "12 kurze Aufgaben zum Kopfrechnen. Der Taschenrechner bleibt liegen!",
+    "ru": "12 коротких заданий, чтобы посчитать в уме. Калькулятор в сторону!"
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "On your fingers",
+        "uk": "На пальцях",
+        "de": "Mit den Fingern",
+        "ru": "На пальцах"
+      },
+      "text": {
+        "en": "An honest method: always at hand. A little practice, and you will not need it.",
+        "uk": "Чесний спосіб: завжди під рукою. Трохи практики, і він не знадобиться.",
+        "de": "Eine ehrliche Methode und immer zur Hand. Mit etwas Übung brauchst du sie nicht mehr.",
+        "ru": "Честный способ: всегда под рукой. Немного практики, и он не понадобится."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Living calculator",
+        "uk": "Живий калькулятор",
+        "de": "Lebender Taschenrechner",
+        "ru": "Живой калькулятор"
+      },
+      "text": {
+        "en": "You will never overpay in a shop, and percentages do not scare you.",
+        "uk": "У магазині ти не переплатиш, і відсотки тебе не лякають.",
+        "de": "Im Laden zahlst du nie zu viel, und Prozente machen dir keine Angst.",
+        "ru": "В магазине ты не переплатишь, и проценты тебя не пугают."
+      }
+    },
+    {
+      "min": 80,
+      "title": {
+        "en": "Mathematician",
+        "uk": "Математик",
+        "de": "Mathematiker",
+        "ru": "Математик"
+      },
+      "text": {
+        "en": "Numbers obey you. Even factorials and derivatives.",
+        "uk": "Числа тебе слухаються. Навіть факторіали й похідні.",
+        "de": "Die Zahlen gehorchen dir. Sogar Fakultäten und Ableitungen.",
+        "ru": "Числа тебя слушаются. Даже факториалы и производные."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "7 × 8 = ?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "48"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "54"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "56"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "63"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "2 + 2 × 2 = ?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "6"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "8"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "10"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is 15% of 200?",
+        "uk": "Скільки буде 15 % від 200?",
+        "de": "Wie viel sind 15 % von 200?",
+        "ru": "Сколько будет 15 % от 200?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "15"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "20"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "30"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "35"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many degrees do the angles of a triangle add up to?",
+        "uk": "Скільки градусів у сумі мають кути трикутника?",
+        "de": "Wie viel Grad haben die Winkel eines Dreiecks zusammen?",
+        "ru": "Сколько градусов в сумме составляют углы треугольника?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "90"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "180"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "270"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "360"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "√144 = ?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "14"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "24"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "72"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "3x − 7 = 14, x = ?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "3"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "5"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "7"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "21"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these numbers are prime?",
+        "uk": "Які з цих чисел прості?",
+        "de": "Welche dieser Zahlen sind Primzahlen?",
+        "ru": "Какие из этих чисел простые?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "27"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "29"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "31"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "33"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A price went up by 10% and then down by 10%. What is it now?",
+        "uk": "Ціна зросла на 10 %, а потім упала на 10 %. Яка вона тепер?",
+        "de": "Ein Preis stieg um 10 % und fiel dann um 10 %. Wie hoch ist er jetzt?",
+        "ru": "Цена выросла на 10 %, а потом упала на 10 %. Какая она теперь?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The same as at first",
+            "uk": "Така сама, як спочатку",
+            "de": "So hoch wie am Anfang",
+            "ru": "Такая же, как сначала"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1% higher than at first",
+            "uk": "На 1 % вища, ніж спочатку",
+            "de": "1 % höher als am Anfang",
+            "ru": "На 1 % выше, чем сначала"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "10% lower than at first",
+            "uk": "На 10 % нижча, ніж спочатку",
+            "de": "10 % niedriger als am Anfang",
+            "ru": "На 10 % ниже, чем сначала"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1% lower than at first",
+            "uk": "На 1 % нижча, ніж спочатку",
+            "de": "1 % niedriger als am Anfang",
+            "ru": "На 1 % ниже, чем сначала"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "2¹⁰ = ?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "20"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "512"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1024"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "2048"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In how many ways can 5 people line up?",
+        "uk": "Скількома способами 5 людей можуть стати в ряд?",
+        "de": "Auf wie viele Arten können sich 5 Personen in eine Reihe stellen?",
+        "ru": "Сколькими способами 5 человек могут встать в ряд?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "10"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "25"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "60"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "120"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "log₂ 8 = ?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "2"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "3"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "16"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "f(x) = x², f′(x) = ?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "2"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "x"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "2x"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "x³"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

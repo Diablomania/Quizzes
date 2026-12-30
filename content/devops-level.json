@@ -1,0 +1,574 @@
+{
+  "id": "2cb34954-8014-5605-95e8-1aa0daaa1e7d",
+  "title": {
+    "en": "DevOps: junior, mid or senior?",
+    "uk": "DevOps: джун, мід чи сеньйор?",
+    "de": "DevOps: Junior, Mid oder Senior?",
+    "ru": "DevOps: джун, мид или сеньор?"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "12 questions of growing difficulty: containers, releases, monitoring and incidents.",
+    "uk": "12 питань, що складнішають: контейнери, релізи, моніторинг та інциденти.",
+    "de": "12 Fragen, die immer schwerer werden: Container, Releases, Monitoring und Störungen.",
+    "ru": "12 вопросов по нарастающей: контейнеры, релизы, мониторинг и инциденты."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Trainee",
+        "uk": "Трейні",
+        "de": "Trainee",
+        "ru": "Трейни"
+      },
+      "text": {
+        "en": "Put your first app into a container, and the rest will follow.",
+        "uk": "Запакуй перший застосунок у контейнер, а решта прийде.",
+        "de": "Pack deine erste App in einen Container, der Rest kommt von selbst.",
+        "ru": "Упакуй первое приложение в контейнер, а остальное придёт."
+      }
+    },
+    {
+      "min": 22,
+      "title": {
+        "en": "Junior",
+        "uk": "Джун",
+        "de": "Junior",
+        "ru": "Джун"
+      },
+      "text": {
+        "en": "You know your way around containers. Next: Kubernetes and infrastructure as code.",
+        "uk": "З контейнерами ти на «ти». Далі: Kubernetes та інфраструктура як код.",
+        "de": "Mit Containern kennst du dich aus. Als Nächstes: Kubernetes und Infrastructure as Code.",
+        "ru": "С контейнерами ты на «ты». Дальше: Kubernetes и инфраструктура как код."
+      }
+    },
+    {
+      "min": 52,
+      "title": {
+        "en": "Mid-level",
+        "uk": "Мід",
+        "de": "Mid-Level",
+        "ru": "Мид"
+      },
+      "text": {
+        "en": "You release calmly, even on a Friday. Next: reliability in numbers.",
+        "uk": "Ти спокійно викочуєш релізи навіть у п'ятницю. Далі: надійність у цифрах.",
+        "de": "Du veröffentlichst in Ruhe, sogar am Freitag. Als Nächstes: Zuverlässigkeit in Zahlen.",
+        "ru": "Ты спокойно выкатываешь релизы даже в пятницу. Дальше: надёжность в цифрах."
+      }
+    },
+    {
+      "min": 85,
+      "title": {
+        "en": "Senior",
+        "uk": "Сеньйор",
+        "de": "Senior",
+        "ru": "Сеньор"
+      },
+      "text": {
+        "en": "Everything runs, and nobody notices you. That is the highest praise.",
+        "uk": "Усе працює, і тебе ніхто не помічає. Це найвища похвала.",
+        "de": "Alles läuft, und niemand bemerkt dich. Das ist das höchste Lob.",
+        "ru": "Всё работает, и тебя никто не замечает. Это высшая похвала."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What is a container image?",
+        "uk": "Що таке образ контейнера?",
+        "de": "Was ist ein Container-Image?",
+        "ru": "Что такое образ контейнера?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A diagram of the servers",
+            "uk": "Схема серверів",
+            "de": "Ein Plan der Server",
+            "ru": "Схема серверов"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A backup of the database",
+            "uk": "Резервна копія бази",
+            "de": "Eine Sicherung der Datenbank",
+            "ru": "Резервная копия базы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A picture for the start page",
+            "uk": "Картинка для головної сторінки",
+            "de": "Ein Bild für die Startseite",
+            "ru": "Картинка для главной страницы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A package with the app and everything it needs",
+            "uk": "Пакунок із застосунком і всім, що йому потрібно",
+            "de": "Ein Paket mit der App und allem, was sie braucht",
+            "ru": "Пакет с приложением и всем, что ему нужно"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does continuous integration (CI) do?",
+        "uk": "Що робить безперервна інтеграція (CI)?",
+        "de": "Was macht Continuous Integration (CI)?",
+        "ru": "Что делает непрерывная интеграция (CI)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Buys servers when they run out",
+            "uk": "Докуповує сервери, коли їх бракує",
+            "de": "Kauft Server nach, wenn sie knapp werden",
+            "ru": "Докупает серверы, когда их не хватает"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Builds and tests every change automatically",
+            "uk": "Автоматично збирає й тестує кожну зміну",
+            "de": "Baut und testet jede Änderung automatisch",
+            "ru": "Автоматически собирает и тестирует каждое изменение"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Writes documentation",
+            "uk": "Пише документацію",
+            "de": "Schreibt die Dokumentation",
+            "ru": "Пишет документацию"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Merges all repositories into one",
+            "uk": "Зливає всі репозиторії в один",
+            "de": "Führt alle Repositorys zusammen",
+            "ru": "Сливает все репозитории в один"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which command lists running containers?",
+        "uk": "Яка команда показує запущені контейнери?",
+        "de": "Welcher Befehl zeigt laufende Container?",
+        "ru": "Какая команда показывает запущенные контейнеры?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "docker pull"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "docker build"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "docker run"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "docker ps"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which port does HTTPS use by default?",
+        "uk": "Який порт за замовчуванням використовує HTTPS?",
+        "de": "Welchen Port nutzt HTTPS standardmäßig?",
+        "ru": "Какой порт по умолчанию использует HTTPS?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "22"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "80"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "443"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "3306"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is the smallest unit that Kubernetes deploys?",
+        "uk": "Яку найменшу одиницю розгортає Kubernetes?",
+        "de": "Was ist die kleinste Einheit, die Kubernetes bereitstellt?",
+        "ru": "Какую наименьшую единицу разворачивает Kubernetes?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Cluster"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Namespace"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Node"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Pod"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does infrastructure as code mean?",
+        "uk": "Що означає «інфраструктура як код»?",
+        "de": "Was bedeutet Infrastructure as Code?",
+        "ru": "Что значит «инфраструктура как код»?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Servers and networks are described in files under version control",
+            "uk": "Сервери й мережі описані у файлах під контролем версій",
+            "de": "Server und Netze sind in Dateien mit Versionskontrolle beschrieben",
+            "ru": "Серверы и сети описаны в файлах под контролем версий"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Code is written directly on the server",
+            "uk": "Код пишуть просто на сервері",
+            "de": "Code wird direkt auf dem Server geschrieben",
+            "ru": "Код пишут прямо на сервере"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Every server has a secret code",
+            "uk": "Кожен сервер має секретний код",
+            "de": "Jeder Server hat einen Geheimcode",
+            "ru": "У каждого сервера есть секретный код"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The servers are built by programmers",
+            "uk": "Сервери складають програмісти",
+            "de": "Programmierer bauen die Server zusammen",
+            "ru": "Серверы собирают программисты"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How does a blue-green release work?",
+        "uk": "Як працює реліз «синій-зелений» (blue-green)?",
+        "de": "Wie läuft ein Blue-Green-Release ab?",
+        "ru": "Как работает релиз «сине-зелёный» (blue-green)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The site is switched off at night",
+            "uk": "Сайт вимикають на ніч",
+            "de": "Die Seite wird nachts abgeschaltet",
+            "ru": "Сайт выключают на ночь"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Traffic is switched from the old environment to a ready new one",
+            "uk": "Трафік перемикають зі старого середовища на готове нове",
+            "de": "Der Verkehr wird von der alten auf eine fertige neue Umgebung umgeschaltet",
+            "ru": "Трафик переключают со старой среды на готовую новую"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "First only one percent of users get it",
+            "uk": "Спершу його отримує один відсоток користувачів",
+            "de": "Zuerst bekommt es ein Prozent der Nutzer",
+            "ru": "Сначала его получает один процент пользователей"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Servers are updated one by one",
+            "uk": "Сервери оновлюють по одному",
+            "de": "Die Server werden nacheinander aktualisiert",
+            "ru": "Серверы обновляют по одному"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these tools collect or show metrics?",
+        "uk": "Які з цих інструментів збирають або показують метрики?",
+        "de": "Welche dieser Werkzeuge sammeln oder zeigen Metriken?",
+        "ru": "Какие из этих инструментов собирают или показывают метрики?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Grafana"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Prometheus"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Ansible"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Terraform"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The goal is 99.9% uptime over 30 days. How many minutes of downtime does it allow?",
+        "uk": "Мета: 99,9 % доступності за 30 днів. Скільки хвилин простою це дозволяє?",
+        "de": "Das Ziel sind 99,9 % Verfügbarkeit in 30 Tagen. Wie viele Minuten Ausfall erlaubt das?",
+        "ru": "Цель: 99,9 % доступности за 30 дней. Сколько минут простоя это допускает?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "43"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "120"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "432"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What happens when the readiness probe of a pod fails?",
+        "uk": "Що стається, коли readiness-проба пода не проходить?",
+        "de": "Was passiert, wenn die Readiness-Probe eines Pods fehlschlägt?",
+        "ru": "Что происходит, когда readiness-проба пода не проходит?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The node is switched off",
+            "uk": "Вузол вимикається",
+            "de": "Der Node wird abgeschaltet",
+            "ru": "Узел выключается"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The image is built again",
+            "uk": "Образ збирається заново",
+            "de": "Das Image wird neu gebaut",
+            "ru": "Образ собирается заново"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The pod is restarted",
+            "uk": "Под перезапускається",
+            "de": "Der Pod wird neu gestartet",
+            "ru": "Под перезапускается"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The pod gets no traffic for now",
+            "uk": "Под поки не отримує трафіку",
+            "de": "Der Pod bekommt vorerst keinen Verkehr",
+            "ru": "Под пока не получает трафик"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is a blameless postmortem for?",
+        "uk": "Навіщо потрібен розбір інциденту без пошуку винних?",
+        "de": "Wozu dient ein Postmortem ohne Schuldzuweisung?",
+        "ru": "Зачем нужен разбор инцидента без поиска виноватых?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "To find weak spots in the system and fix them",
+            "uk": "Щоб знайти слабкі місця системи й виправити їх",
+            "de": "Um Schwachstellen im System zu finden und zu beheben",
+            "ru": "Чтобы найти слабые места системы и исправить их"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "To calculate a fine for the team",
+            "uk": "Щоб порахувати штраф для команди",
+            "de": "Um eine Strafe für das Team zu berechnen",
+            "ru": "Чтобы посчитать штраф для команды"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "To hide the incident from customers",
+            "uk": "Щоб приховати інцидент від клієнтів",
+            "de": "Um die Störung vor Kunden zu verbergen",
+            "ru": "Чтобы скрыть инцидент от клиентов"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "To avoid writing anything down",
+            "uk": "Щоб нічого не записувати",
+            "de": "Um nichts aufschreiben zu müssen",
+            "ru": "Чтобы ничего не записывать"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which three signals is observability usually built on?",
+        "uk": "На яких трьох сигналах зазвичай тримається спостережуваність (observability)?",
+        "de": "Auf welchen drei Signalen beruht Observability meistens?",
+        "ru": "На каких трёх сигналах обычно держится наблюдаемость (observability)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Processor, memory, disk",
+            "uk": "Процесор, пам'ять, диск",
+            "de": "Prozessor, Speicher, Festplatte",
+            "ru": "Процессор, память, диск"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Calls, chats, meetings",
+            "uk": "Дзвінки, чати, наради",
+            "de": "Anrufe, Chats, Meetings",
+            "ru": "Звонки, чаты, встречи"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Build, test, deploy",
+            "uk": "Збірка, тест, деплой",
+            "de": "Build, Test, Deployment",
+            "ru": "Сборка, тест, деплой"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Metrics, logs, traces",
+            "uk": "Метрики, логи, трейси",
+            "de": "Metriken, Logs, Traces",
+            "ru": "Метрики, логи, трейсы"
+          },
+          "score": 3
+        }
+      ]
+    }
+  ]
+}

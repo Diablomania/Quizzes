@@ -1,0 +1,610 @@
+{
+  "id": "a6c21767-eeb6-5f3b-abad-c53b419389a4",
+  "title": {
+    "en": "Testing (QA): junior, mid or senior?",
+    "uk": "Тестування (QA): джун, мід чи сеньйор?",
+    "de": "Testing (QA): Junior, Mid oder Senior?",
+    "ru": "Тестирование (QA): джун, мид или сеньор?"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "12 questions of growing difficulty, from bug reports to test strategy.",
+    "uk": "12 питань, що складнішають: від баг-репортів до стратегії тестування.",
+    "de": "12 Fragen, die immer schwerer werden: vom Bugreport bis zur Teststrategie.",
+    "ru": "12 вопросов по нарастающей: от баг-репортов до стратегии тестирования."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Trainee",
+        "uk": "Трейні",
+        "de": "Trainee",
+        "ru": "Трейни"
+      },
+      "text": {
+        "en": "Find three bugs in any app and describe them: that is how the job begins.",
+        "uk": "Знайди три баги в будь-якому застосунку й опиши їх: із цього й починається професія.",
+        "de": "Finde drei Bugs in irgendeiner App und beschreibe sie: So fängt der Beruf an.",
+        "ru": "Найди три бага в любом приложении и опиши их: с этого и начинается профессия."
+      }
+    },
+    {
+      "min": 22,
+      "title": {
+        "en": "Junior",
+        "uk": "Джун",
+        "de": "Junior",
+        "ru": "Джун"
+      },
+      "text": {
+        "en": "You know how to look for bugs. Next: test design techniques and automation.",
+        "uk": "Ти знаєш, як шукати баги. Далі: техніки тест-дизайну й автоматизація.",
+        "de": "Du weißt, wie man Bugs sucht. Als Nächstes: Testdesign und Automatisierung.",
+        "ru": "Ты знаешь, как искать баги. Дальше: техники тест-дизайна и автоматизация."
+      }
+    },
+    {
+      "min": 52,
+      "title": {
+        "en": "Mid-level",
+        "uk": "Мід",
+        "de": "Mid-Level",
+        "ru": "Мид"
+      },
+      "text": {
+        "en": "You choose what to test and why. Next: quality of the whole process.",
+        "uk": "Ти обираєш, що й навіщо тестувати. Далі: якість усього процесу.",
+        "de": "Du entscheidest, was du testest und warum. Als Nächstes: die Qualität des ganzen Prozesses.",
+        "ru": "Ты выбираешь, что и зачем тестировать. Дальше: качество всего процесса."
+      }
+    },
+    {
+      "min": 85,
+      "title": {
+        "en": "Senior",
+        "uk": "Сеньйор",
+        "de": "Senior",
+        "ru": "Сеньор"
+      },
+      "text": {
+        "en": "You prevent bugs instead of catching them. Developers are a little afraid of you.",
+        "uk": "Ти не ловиш баги, а запобігаєш їм. Розробники тебе трохи бояться.",
+        "de": "Du verhinderst Bugs, statt sie zu fangen. Die Entwickler haben ein bisschen Angst vor dir.",
+        "ru": "Ты не ловишь баги, а предотвращаешь их. Разработчики тебя немного побаиваются."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What must every bug report contain?",
+        "uk": "Що має бути в кожному баг-репорті?",
+        "de": "Was gehört in jeden Bugreport?",
+        "ru": "Что должно быть в каждом баг-репорте?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The steps to repeat the bug",
+            "uk": "Кроки, щоб повторити баг",
+            "de": "Die Schritte, um den Fehler zu wiederholen",
+            "ru": "Шаги, чтобы повторить баг"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The name of the guilty developer",
+            "uk": "Ім'я винного розробника",
+            "de": "Der Name des schuldigen Entwicklers",
+            "ru": "Имя виновного разработчика"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The price of the fix",
+            "uk": "Вартість виправлення",
+            "de": "Der Preis der Korrektur",
+            "ru": "Стоимость исправления"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The full source code",
+            "uk": "Повний код програми",
+            "de": "Der komplette Quellcode",
+            "ru": "Полный код программы"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is a smoke test?",
+        "uk": "Що таке smoke-тест?",
+        "de": "Was ist ein Smoke-Test?",
+        "ru": "Что такое smoke-тест?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A quick check that the main things work",
+            "uk": "Швидка перевірка, що головне працює",
+            "de": "Eine schnelle Prüfung, ob das Wichtigste läuft",
+            "ru": "Быстрая проверка, что главное работает"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A load test until the server fails",
+            "uk": "Навантаження, доки сервер не впаде",
+            "de": "Ein Lasttest, bis der Server ausfällt",
+            "ru": "Нагрузка, пока сервер не упадёт"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A check of every single button",
+            "uk": "Перевірка кожної кнопки",
+            "de": "Eine Prüfung jeder einzelnen Taste",
+            "ru": "Проверка каждой кнопки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A test of the server room",
+            "uk": "Перевірка серверної кімнати",
+            "de": "Ein Test des Serverraums",
+            "ru": "Проверка серверной комнаты"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is regression testing for?",
+        "uk": "Навіщо потрібне регресійне тестування?",
+        "de": "Wozu dienen Regressionstests?",
+        "ru": "Зачем нужно регрессионное тестирование?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "To compare the app with competitors",
+            "uk": "Щоб порівняти застосунок із конкурентами",
+            "de": "Um die App mit der Konkurrenz zu vergleichen",
+            "ru": "Чтобы сравнить приложение с конкурентами"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "To return to the previous version",
+            "uk": "Щоб повернутися до попередньої версії",
+            "de": "Um zur vorigen Version zurückzukehren",
+            "ru": "Чтобы вернуться к предыдущей версии"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "To measure the speed of the team",
+            "uk": "Щоб виміряти швидкість команди",
+            "de": "Um das Tempo des Teams zu messen",
+            "ru": "Чтобы измерить скорость команды"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "To see that changes did not break what worked",
+            "uk": "Щоб побачити, що зміни не зламали те, що працювало",
+            "de": "Um zu sehen, dass Änderungen nichts kaputt gemacht haben",
+            "ru": "Чтобы увидеть, что изменения не сломали то, что работало"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A field accepts ages from 18 to 65. Which value must it reject?",
+        "uk": "Поле приймає вік від 18 до 65. Яке значення воно має відхилити?",
+        "de": "Ein Feld akzeptiert das Alter von 18 bis 65. Welchen Wert muss es ablehnen?",
+        "ru": "Поле принимает возраст от 18 до 65. Какое значение оно должно отклонить?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "17"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "18"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "40"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "65"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The same field, 18 to 65. Which set does boundary value analysis give?",
+        "uk": "Те саме поле, 18–65. Який набір дає аналіз граничних значень?",
+        "de": "Dasselbe Feld, 18 bis 65. Welche Werte liefert die Grenzwertanalyse?",
+        "ru": "То же поле, 18–65. Какой набор даёт анализ граничных значений?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "20, 30, 40, 50"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "17, 18, 65, 66"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1, 50, 100, 1000"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "25, 35, 45, 55"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The company name on the home page has a typo. What is this bug usually like?",
+        "uk": "У назві компанії на головній сторінці одруківка. Який це зазвичай баг?",
+        "de": "Im Firmennamen auf der Startseite ist ein Tippfehler. Wie stuft man das meist ein?",
+        "ru": "В названии компании на главной странице опечатка. Какой это обычно баг?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "It is not a bug at all",
+            "uk": "Це взагалі не баг",
+            "de": "Das ist gar kein Bug",
+            "ru": "Это вообще не баг"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "High severity, low priority",
+            "uk": "Висока серйозність, низький пріоритет",
+            "de": "Hoher Schweregrad, geringe Priorität",
+            "ru": "Высокая серьёзность, низкий приоритет"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Low severity, high priority",
+            "uk": "Низька серйозність, високий пріоритет",
+            "de": "Geringer Schweregrad, hohe Priorität",
+            "ru": "Низкая серьёзность, высокий приоритет"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Low severity, low priority",
+            "uk": "Низька серйозність, низький пріоритет",
+            "de": "Geringer Schweregrad, geringe Priorität",
+            "ru": "Низкая серьёзность, низкий приоритет"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which tests form the base of the classic test pyramid?",
+        "uk": "Які тести в основі класичної піраміди тестування?",
+        "de": "Welche Tests bilden die Basis der klassischen Testpyramide?",
+        "ru": "Какие тесты в основании классической пирамиды тестирования?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "End-to-end tests",
+            "uk": "Наскрізні (e2e)",
+            "de": "End-to-End-Tests",
+            "ru": "Сквозные (e2e)"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Manual tests",
+            "uk": "Ручні",
+            "de": "Manuelle Tests",
+            "ru": "Ручные"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Unit tests",
+            "uk": "Модульні (юніт-тести)",
+            "de": "Unit-Tests",
+            "ru": "Модульные (юнит-тесты)"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Load tests",
+            "uk": "Навантажувальні",
+            "de": "Lasttests",
+            "ru": "Нагрузочные"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is a flaky test?",
+        "uk": "Що таке flaky-тест?",
+        "de": "Was ist ein Flaky Test?",
+        "ru": "Что такое flaky-тест?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "It has no description",
+            "uk": "Він не має опису",
+            "de": "Er hat keine Beschreibung",
+            "ru": "У него нет описания"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It always fails",
+            "uk": "Він завжди падає",
+            "de": "Er schlägt immer fehl",
+            "ru": "Он всегда падает"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It passes or fails although nothing changed",
+            "uk": "Він то проходить, то падає, хоча нічого не змінилося",
+            "de": "Er klappt mal und mal nicht, obwohl sich nichts geändert hat",
+            "ru": "Он то проходит, то падает, хотя ничего не менялось"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "It takes more than a minute",
+            "uk": "Він триває понад хвилину",
+            "de": "Er dauert länger als eine Minute",
+            "ru": "Он длится больше минуты"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Line coverage is 100%. What does that prove?",
+        "uk": "Покриття рядків 100 %. Що це доводить?",
+        "de": "Die Zeilenabdeckung liegt bei 100 %. Was beweist das?",
+        "ru": "Покрытие строк 100 %. Что это доказывает?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "All requirements are met",
+            "uk": "Усі вимоги виконано",
+            "de": "Alle Anforderungen sind erfüllt",
+            "ru": "Все требования выполнены"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "There are no bugs left",
+            "uk": "Багів більше немає",
+            "de": "Es gibt keine Bugs mehr",
+            "ru": "Багов больше нет"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Every line ran at least once during the tests",
+            "uk": "Кожен рядок хоч раз виконався під час тестів",
+            "de": "Jede Zeile lief in den Tests mindestens einmal",
+            "ru": "Каждая строка хотя бы раз выполнилась во время тестов"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Every test checks something useful",
+            "uk": "Кожен тест перевіряє щось корисне",
+            "de": "Jeder Test prüft etwas Nützliches",
+            "ru": "Каждый тест проверяет что-то полезное"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does mutation testing check?",
+        "uk": "Що перевіряє мутаційне тестування?",
+        "de": "Was prüft Mutation Testing?",
+        "ru": "Что проверяет мутационное тестирование?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "How the app looks on other screens",
+            "uk": "Який вигляд має застосунок на інших екранах",
+            "de": "Wie die App auf anderen Bildschirmen aussieht",
+            "ru": "Как приложение выглядит на других экранах"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Whether the app survives an update",
+            "uk": "Чи переживе застосунок оновлення",
+            "de": "Ob die App ein Update übersteht",
+            "ru": "Переживёт ли приложение обновление"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Whether the tests notice code broken on purpose",
+            "uk": "Чи помітять тести навмисно зламаний код",
+            "de": "Ob die Tests absichtlich kaputten Code bemerken",
+            "ru": "Заметят ли тесты намеренно сломанный код"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "How data changes in the database",
+            "uk": "Як змінюються дані в базі",
+            "de": "Wie sich Daten in der Datenbank ändern",
+            "ru": "Как меняются данные в базе"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Another company's payment service keeps failing during your tests. What do you do?",
+        "uk": "Чужий платіжний сервіс раз у раз падає під час твоїх тестів. Що робити?",
+        "de": "Der Bezahldienst einer anderen Firma fällt in deinen Tests ständig aus. Was tun?",
+        "ru": "Чужой платёжный сервис то и дело падает во время твоих тестов. Что делать?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Test payments only on real customers",
+            "uk": "Тестувати оплату лише на справжніх клієнтах",
+            "de": "Zahlungen nur an echten Kunden testen",
+            "ru": "Тестировать оплату только на настоящих клиентах"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Replace it with a mock and check the contract separately",
+            "uk": "Замінити його моком, а контракт перевіряти окремо",
+            "de": "Ihn durch einen Mock ersetzen und den Vertrag getrennt prüfen",
+            "ru": "Заменить его моком, а контракт проверять отдельно"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Repeat the test until it is green",
+            "uk": "Повторювати тест, доки не позеленіє",
+            "de": "Den Test wiederholen, bis er grün ist",
+            "ru": "Повторять тест, пока не позеленеет"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Leave payments without tests",
+            "uk": "Лишити оплату без тестів",
+            "de": "Zahlungen gar nicht testen",
+            "ru": "Оставить оплату без тестов"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "When is a mistake in a feature cheapest to fix?",
+        "uk": "Коли помилку в новій функції найдешевше виправити?",
+        "de": "Wann ist ein Fehler in einer Funktion am billigsten zu beheben?",
+        "ru": "Когда ошибку в новой функции дешевле всего исправить?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "After the first complaints",
+            "uk": "Після перших скарг",
+            "de": "Nach den ersten Beschwerden",
+            "ru": "После первых жалоб"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "During the final check before the release",
+            "uk": "Під час останньої перевірки перед релізом",
+            "de": "Bei der letzten Prüfung vor dem Release",
+            "ru": "Во время последней проверки перед релизом"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Right after the code is written",
+            "uk": "Одразу після написання коду",
+            "de": "Gleich nach dem Programmieren",
+            "ru": "Сразу после написания кода"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "While the requirements are being discussed",
+            "uk": "Поки обговорюють вимоги",
+            "de": "Während die Anforderungen besprochen werden",
+            "ru": "Пока обсуждают требования"
+          },
+          "score": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "id": "403daf68-b165-569e-85ea-a0e7f00c06b9",
+  "title": {
+    "en": "UI/UX design: junior, mid or senior?",
+    "uk": "UI/UX-дизайн: джун, мід чи сеньйор?",
+    "de": "UI/UX-Design: Junior, Mid oder Senior?",
+    "ru": "UI/UX-дизайн: джун, мид или сеньор?"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "12 questions of growing difficulty, from colour to research.",
+    "uk": "12 питань, що складнішають: від кольору до досліджень.",
+    "de": "12 Fragen, die immer schwerer werden: von Farben bis Nutzerforschung.",
+    "ru": "12 вопросов по нарастающей: от цвета до исследований."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Trainee",
+        "uk": "Трейні",
+        "de": "Trainee",
+        "ru": "Трейни"
+      },
+      "text": {
+        "en": "Take an app you like and redraw one screen. The questions will come by themselves.",
+        "uk": "Візьми улюблений застосунок і перемалюй один екран. Питання з'являться самі.",
+        "de": "Nimm eine App, die du magst, und zeichne einen Screen nach. Die Fragen kommen von allein.",
+        "ru": "Возьми любимое приложение и перерисуй один экран. Вопросы появятся сами."
+      }
+    },
+    {
+      "min": 22,
+      "title": {
+        "en": "Junior",
+        "uk": "Джун",
+        "de": "Junior",
+        "ru": "Джун"
+      },
+      "text": {
+        "en": "You know the basics of a good screen. Next: accessibility and how people perceive things.",
+        "uk": "Ти знаєш основи гарного екрана. Далі: доступність і те, як люди сприймають речі.",
+        "de": "Du kennst die Grundlagen eines guten Screens. Als Nächstes: Barrierefreiheit und Wahrnehmung.",
+        "ru": "Ты знаешь основы хорошего экрана. Дальше: доступность и то, как люди воспринимают вещи."
+      }
+    },
+    {
+      "min": 52,
+      "title": {
+        "en": "Mid-level",
+        "uk": "Мід",
+        "de": "Mid-Level",
+        "ru": "Мид"
+      },
+      "text": {
+        "en": "You can explain your decisions, not only draw them. Next: data and research.",
+        "uk": "Ти вмієш не лише малювати рішення, а й пояснювати їх. Далі: дані й дослідження.",
+        "de": "Du zeichnest Entscheidungen nicht nur, du begründest sie auch. Als Nächstes: Daten und Forschung.",
+        "ru": "Ты умеешь не только рисовать решения, но и объяснять их. Дальше: данные и исследования."
+      }
+    },
+    {
+      "min": 85,
+      "title": {
+        "en": "Senior",
+        "uk": "Сеньйор",
+        "de": "Senior",
+        "ru": "Сеньор"
+      },
+      "text": {
+        "en": "You solve people's problems, and beauty comes along the way.",
+        "uk": "Ти розв'язуєш проблеми людей, а краса приходить по дорозі.",
+        "de": "Du löst die Probleme von Menschen, und die Schönheit kommt nebenbei.",
+        "ru": "Ты решаешь проблемы людей, а красота приходит по пути."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What is empty space in a layout for?",
+        "uk": "Навіщо в макеті порожнє місце?",
+        "de": "Wozu dient Leerraum im Layout?",
+        "ru": "Зачем в макете пустое место?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "It groups and separates content",
+            "uk": "Воно групує й розділяє вміст",
+            "de": "Er gruppiert und trennt Inhalte",
+            "ru": "Оно группирует и разделяет содержимое"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "It is left for ads",
+            "uk": "Його лишають для реклами",
+            "de": "Er wird für Werbung freigehalten",
+            "ru": "Его оставляют для рекламы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It makes the page load faster",
+            "uk": "З ним сторінка швидше вантажиться",
+            "de": "Damit lädt die Seite schneller",
+            "ru": "С ним страница быстрее грузится"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It shows that the design is not finished",
+            "uk": "Воно показує, що дизайн не завершено",
+            "de": "Er zeigt, dass das Design nicht fertig ist",
+            "ru": "Оно показывает, что дизайн не закончен"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which colour model do screens use?",
+        "uk": "Яку колірну модель використовують екрани?",
+        "de": "Welches Farbmodell nutzen Bildschirme?",
+        "ru": "Какую цветовую модель используют экраны?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Pantone"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "RGB"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "CMYK"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "RAL"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is a wireframe?",
+        "uk": "Що таке вайрфрейм?",
+        "de": "Was ist ein Wireframe?",
+        "ru": "Что такое вайрфрейм?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A simple outline of a screen without styling",
+            "uk": "Простий каркас екрана без оформлення",
+            "de": "Ein einfaches Gerüst eines Screens ohne Gestaltung",
+            "ru": "Простой каркас экрана без оформления"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A list of fonts",
+            "uk": "Перелік шрифтів",
+            "de": "Eine Liste der Schriften",
+            "ru": "Список шрифтов"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The final picture for developers",
+            "uk": "Фінальна картинка для розробників",
+            "de": "Das fertige Bild für die Entwickler",
+            "ru": "Финальная картинка для разработчиков"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "An animated logo",
+            "uk": "Анімований логотип",
+            "de": "Ein animiertes Logo",
+            "ru": "Анимированный логотип"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Whom does a persona describe?",
+        "uk": "Кого описує персона?",
+        "de": "Wen beschreibt eine Persona?",
+        "ru": "Кого описывает персона?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "An actor in the commercial",
+            "uk": "Актора з реклами",
+            "de": "Einen Schauspieler aus der Werbung",
+            "ru": "Актёра из рекламы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A typical user of the product",
+            "uk": "Типового користувача продукту",
+            "de": "Einen typischen Nutzer des Produkts",
+            "ru": "Типичного пользователя продукта"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The owner of the company",
+            "uk": "Власника компанії",
+            "de": "Den Besitzer der Firma",
+            "ru": "Владельца компании"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The designer of the project",
+            "uk": "Дизайнера проєкту",
+            "de": "Den Designer des Projekts",
+            "ru": "Дизайнера проекта"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which contrast does WCAG level AA require for normal text?",
+        "uk": "Якого контрасту вимагає WCAG рівня AA для звичайного тексту?",
+        "de": "Welchen Kontrast verlangt WCAG Stufe AA für normalen Text?",
+        "ru": "Какого контраста требует WCAG уровня AA для обычного текста?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "12:1"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "3:1"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "4.5:1",
+            "uk": "4,5:1",
+            "de": "4,5:1",
+            "ru": "4,5:1"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1.5:1",
+            "uk": "1,5:1",
+            "de": "1,5:1",
+            "ru": "1,5:1"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "When is a button easier to hit, according to Fitts's law?",
+        "uk": "Коли в кнопку легше влучити за законом Фіттса?",
+        "de": "Wann trifft man einen Button laut Fitts' Gesetz leichter?",
+        "ru": "Когда в кнопку легче попасть по закону Фиттса?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "When it is brighter",
+            "uk": "Коли вона яскравіша",
+            "de": "Wenn er heller ist",
+            "ru": "Когда она ярче"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "When it is larger and closer",
+            "uk": "Коли вона більша й ближча",
+            "de": "Wenn er größer und näher ist",
+            "ru": "Когда она больше и ближе"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "When its text is shorter",
+            "uk": "Коли на ній коротший текст",
+            "de": "Wenn sein Text kürzer ist",
+            "ru": "Когда на ней текст короче"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "When it has a shadow",
+            "uk": "Коли вона має тінь",
+            "de": "Wenn er einen Schatten hat",
+            "ru": "Когда у неё есть тень"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Things that stand close together seem to belong together. Which Gestalt principle is this?",
+        "uk": "Те, що стоїть поруч, здається пов'язаним. Який це принцип гештальту?",
+        "de": "Was nah beieinandersteht, wirkt zusammengehörig. Welches Gestaltprinzip ist das?",
+        "ru": "То, что стоит рядом, кажется связанным. Какой это принцип гештальта?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Closure",
+            "uk": "Замкненість",
+            "de": "Geschlossenheit",
+            "ru": "Замкнутость"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Similarity",
+            "uk": "Подібність",
+            "de": "Ähnlichkeit",
+            "ru": "Сходство"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Symmetry",
+            "uk": "Симетрія",
+            "de": "Symmetrie",
+            "ru": "Симметрия"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Proximity",
+            "uk": "Близькість",
+            "de": "Nähe",
+            "ru": "Близость"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many people did Jakob Nielsen consider enough for one round of a usability test?",
+        "uk": "Скількох людей Якоб Нільсен вважав достатньо для одного раунду юзабіліті-тесту?",
+        "de": "Wie viele Personen reichen laut Jakob Nielsen für eine Runde Usability-Test?",
+        "ru": "Скольких людей Якоб Нильсен считал достаточно для одного раунда юзабилити-теста?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "5"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "50"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "500"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Half of the users give up on a form. What do you do first?",
+        "uk": "Половина користувачів кидає форму на півдорозі. Що зробити спочатку?",
+        "de": "Die Hälfte der Nutzer bricht ein Formular ab. Was machst du zuerst?",
+        "ru": "Половина пользователей бросает форму на полпути. Что сделать сначала?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Redesign the whole site",
+            "uk": "Переробити весь сайт",
+            "de": "Die ganze Seite neu gestalten",
+            "ru": "Переделать весь сайт"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Find out where and why they stop",
+            "uk": "З'ясувати, де й чому вони зупиняються",
+            "de": "Herausfinden, wo und warum sie aufhören",
+            "ru": "Выяснить, где и почему они останавливаются"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Add a pop-up window",
+            "uk": "Додати спливне вікно",
+            "de": "Ein Pop-up einbauen",
+            "ru": "Добавить всплывающее окно"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Repaint the button",
+            "uk": "Перефарбувати кнопку",
+            "de": "Den Button umfärben",
+            "ru": "Перекрасить кнопку"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "After one day and 40 visitors, version B of an A/B test is ahead. What now?",
+        "uk": "За день і 40 відвідувачів варіант B в A/B-тесті попереду. Що далі?",
+        "de": "Nach einem Tag und 40 Besuchern liegt Variante B im A/B-Test vorn. Was nun?",
+        "ru": "За день и 40 посетителей вариант B в A/B-тесте впереди. Что дальше?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Switch everyone to B",
+            "uk": "Перевести всіх на B",
+            "de": "Alle auf B umstellen",
+            "ru": "Перевести всех на B"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Keep testing: this is too little data",
+            "uk": "Тестувати далі: даних замало",
+            "de": "Weiter testen: Das sind zu wenig Daten",
+            "ru": "Тестировать дальше: данных мало"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Go back to version A for good",
+            "uk": "Назавжди повернутися до A",
+            "de": "Endgültig zu A zurückkehren",
+            "ru": "Навсегда вернуться к A"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Show B only in the mornings",
+            "uk": "Показувати B лише вранці",
+            "de": "B nur morgens zeigen",
+            "ru": "Показывать B только по утрам"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What do design tokens store?",
+        "uk": "Що зберігають дизайн-токени?",
+        "de": "Was speichern Design-Tokens?",
+        "ru": "Что хранят дизайн-токены?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Coins for paying designers",
+            "uk": "Монети для оплати дизайнерам",
+            "de": "Münzen zur Bezahlung von Designern",
+            "ru": "Монеты для оплаты дизайнерам"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Named values: colours, spacing, sizes",
+            "uk": "Іменовані значення: кольори, відступи, розміри",
+            "de": "Benannte Werte: Farben, Abstände, Größen",
+            "ru": "Именованные значения: цвета, отступы, размеры"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Passwords for design programs",
+            "uk": "Паролі до дизайнерських програм",
+            "de": "Passwörter für Designprogramme",
+            "ru": "Пароли к дизайнерским программам"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Finished screens in PNG",
+            "uk": "Готові екрани в PNG",
+            "de": "Fertige Screens als PNG",
+            "ru": "Готовые экраны в PNG"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these are dark patterns?",
+        "uk": "Що з цього належить до темних патернів?",
+        "de": "Was davon sind Dark Patterns?",
+        "ru": "Что из этого относится к тёмным паттернам?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A paid extra that is ticked in advance",
+            "uk": "Платна послуга з уже поставленою галочкою",
+            "de": "Ein kostenpflichtiges Extra, das schon angehakt ist",
+            "ru": "Платная услуга с уже поставленной галочкой"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "A hidden unsubscribe link",
+            "uk": "Заховане посилання для відписки",
+            "de": "Ein versteckter Link zum Abbestellen",
+            "ru": "Спрятанная ссылка для отписки"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "A dark theme for the evening",
+            "uk": "Темна тема для вечора",
+            "de": "Ein dunkles Design für den Abend",
+            "ru": "Тёмная тема для вечера"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "A question before deleting a file",
+            "uk": "Запитання перед видаленням файлу",
+            "de": "Eine Rückfrage vor dem Löschen einer Datei",
+            "ru": "Вопрос перед удалением файла"
+          },
+          "score": -2
+        }
+      ]
+    }
+  ]
+}

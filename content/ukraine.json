@@ -1,0 +1,506 @@
+{
+  "id": "6ea0fa62-b2e4-56aa-a10a-94ea028e9787",
+  "title": {
+    "en": "How well do you know Ukraine?",
+    "uk": "Наскільки добре ти знаєш Україну?",
+    "de": "Wie gut kennst du die Ukraine?",
+    "ru": "Насколько хорошо ты знаешь Украину?"
+  },
+  "subject": {
+    "en": "World and history",
+    "uk": "Світ та історія",
+    "de": "Welt und Geschichte",
+    "ru": "Мир и история"
+  },
+  "about": {
+    "en": "Mountains, cities, food and culture in 10 questions.",
+    "uk": "Гори, міста, кухня й культура в 10 питаннях.",
+    "de": "Berge, Städte, Küche und Kultur in 10 Fragen.",
+    "ru": "Горы, города, кухня и культура в 10 вопросах."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Guest",
+        "uk": "Гість",
+        "de": "Gast",
+        "ru": "Гость"
+      },
+      "text": {
+        "en": "Start with a plate of borscht, the rest will follow.",
+        "uk": "Почни з тарілки борщу, а решта прийде.",
+        "de": "Fang mit einem Teller Borschtsch an, der Rest kommt von allein.",
+        "ru": "Начни с тарелки борща, а остальное придёт."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Traveller",
+        "uk": "Мандрівник",
+        "de": "Reisender",
+        "ru": "Путешественник"
+      },
+      "text": {
+        "en": "You know the main places. The most interesting ones are off the beaten track.",
+        "uk": "Головні місця ти знаєш. Найцікавіше ховається осторонь туристичних маршрутів.",
+        "de": "Die wichtigsten Orte kennst du. Die spannendsten liegen abseits der Touristenwege.",
+        "ru": "Главные места ты знаешь. Самое интересное прячется в стороне от туристических маршрутов."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Expert",
+        "uk": "Знавець",
+        "de": "Kenner",
+        "ru": "Знаток"
+      },
+      "text": {
+        "en": "You could show the country to others, from the Carpathians to the sea.",
+        "uk": "Ти можеш показувати країну іншим, від Карпат до моря.",
+        "de": "Du könntest anderen das Land zeigen, von den Karpaten bis zum Meer.",
+        "ru": "Ты можешь показывать страну другим, от Карпат до моря."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What is the highest mountain in Ukraine?",
+        "uk": "Яка гора в Україні найвища?",
+        "de": "Wie heißt der höchste Berg der Ukraine?",
+        "ru": "Какая гора в Украине самая высокая?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Makivka",
+            "uk": "Маківка",
+            "de": "Makiwka",
+            "ru": "Макивка"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Hoverla",
+            "uk": "Говерла",
+            "de": "Howerla",
+            "ru": "Говерла"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Petros",
+            "uk": "Петрос",
+            "de": "Petros",
+            "ru": "Петрос"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Ai-Petri",
+            "uk": "Ай-Петрі",
+            "de": "Ai-Petri",
+            "ru": "Ай-Петри"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which river does Kyiv stand on?",
+        "uk": "На якій річці стоїть Київ?",
+        "de": "An welchem Fluss liegt Kyjiw?",
+        "ru": "На какой реке стоит Киев?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Dnipro",
+            "uk": "Дніпро",
+            "de": "Dnipro",
+            "ru": "Днепр"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Southern Bug",
+            "uk": "Південний Буг",
+            "de": "Südlicher Bug",
+            "ru": "Южный Буг"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Danube",
+            "uk": "Дунай",
+            "de": "Donau",
+            "ru": "Дунай"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Dniester",
+            "uk": "Дністер",
+            "de": "Dnister",
+            "ru": "Днестр"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In which city are the Potemkin Stairs?",
+        "uk": "У якому місті Потьомкінські сходи?",
+        "de": "In welcher Stadt ist die Potemkinsche Treppe?",
+        "ru": "В каком городе Потёмкинская лестница?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Lviv",
+            "uk": "Львів",
+            "de": "Lwiw",
+            "ru": "Львов"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Poltava",
+            "uk": "Полтава",
+            "de": "Poltawa",
+            "ru": "Полтава"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Kharkiv",
+            "uk": "Харків",
+            "de": "Charkiw",
+            "ru": "Харьков"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Odesa",
+            "uk": "Одеса",
+            "de": "Odesa",
+            "ru": "Одесса"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which dish did UNESCO add to its heritage list in 2022 as part of Ukrainian culture?",
+        "uk": "Яку страву ЮНЕСКО внесла до списку спадщини 2022 року як частину української культури?",
+        "de": "Welches Gericht nahm die UNESCO 2022 als Teil der ukrainischen Kultur in ihre Liste auf?",
+        "ru": "Какое блюдо ЮНЕСКО внесла в список наследия в 2022 году как часть украинской культуры?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Varenyky",
+            "uk": "Вареники",
+            "de": "Warenyky",
+            "ru": "Вареники"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Potato pancakes",
+            "uk": "Деруни",
+            "de": "Kartoffelpuffer",
+            "ru": "Деруны"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Borscht",
+            "uk": "Борщ",
+            "de": "Borschtsch",
+            "ru": "Борщ"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Honey cake",
+            "uk": "Медівник",
+            "de": "Honigkuchen",
+            "ru": "Медовик"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is on the small coat of arms of Ukraine?",
+        "uk": "Що зображено на малому гербі України?",
+        "de": "Was zeigt das kleine Wappen der Ukraine?",
+        "ru": "Что изображено на малом гербе Украины?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "An eagle",
+            "uk": "Орел",
+            "de": "Ein Adler",
+            "ru": "Орёл"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A sunflower",
+            "uk": "Соняшник",
+            "de": "Eine Sonnenblume",
+            "ru": "Подсолнух"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A trident",
+            "uk": "Тризуб",
+            "de": "Ein Dreizack",
+            "ru": "Трезубец"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A lion",
+            "uk": "Лев",
+            "de": "Ein Löwe",
+            "ru": "Лев"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In which year did the parliament in Kyiv adopt the Act of Independence, celebrated on August 24?",
+        "uk": "Якого року парламент у Києві ухвалив Акт незалежності, який святкують 24 серпня?",
+        "de": "In welchem Jahr nahm das Parlament in Kyjiw die Unabhängigkeitserklärung an, die am 24. August gefeiert wird?",
+        "ru": "В каком году парламент в Киеве принял Акт независимости, который празднуют 24 августа?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1986"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1991"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1996"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "2004"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Who wrote the poetry book \"Kobzar\"?",
+        "uk": "Хто написав збірку «Кобзар»?",
+        "de": "Wer schrieb den Gedichtband „Kobsar“?",
+        "ru": "Кто написал сборник «Кобзарь»?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Ivan Franko",
+            "uk": "Іван Франко",
+            "de": "Iwan Franko",
+            "ru": "Иван Франко"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Mykola Gogol",
+            "uk": "Микола Гоголь",
+            "de": "Mykola Hohol",
+            "ru": "Николай Гоголь"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Lesya Ukrainka",
+            "uk": "Леся Українка",
+            "de": "Lessja Ukrajinka",
+            "ru": "Леся Украинка"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Taras Shevchenko",
+            "uk": "Тарас Шевченко",
+            "de": "Taras Schewtschenko",
+            "ru": "Тарас Шевченко"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these are Ukrainian folk instruments?",
+        "uk": "Що з цього українські народні інструменти?",
+        "de": "Welche davon sind ukrainische Volksinstrumente?",
+        "ru": "Что из этого украинские народные инструменты?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Bandura",
+            "uk": "Бандура",
+            "de": "Bandura",
+            "ru": "Бандура"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Trembita",
+            "uk": "Трембіта",
+            "de": "Trembita",
+            "ru": "Трембита"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Banjo",
+            "uk": "Банджо",
+            "de": "Banjo",
+            "ru": "Банджо"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Sitar",
+            "uk": "Ситар",
+            "de": "Sitar",
+            "ru": "Ситар"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is Petrykivka near Dnipro famous for?",
+        "uk": "Чим відома Петриківка на Дніпропетровщині?",
+        "de": "Wofür ist Petrykiwka bei Dnipro bekannt?",
+        "ru": "Чем известна Петриковка под Днепром?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Ski slopes",
+            "uk": "Гірськолижними трасами",
+            "de": "Für Skipisten",
+            "ru": "Горнолыжными трассами"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Decorative painting",
+            "uk": "Декоративним розписом",
+            "de": "Für seine dekorative Malerei",
+            "ru": "Декоративной росписью"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Sparkling wine",
+            "uk": "Ігристим вином",
+            "de": "Für Sekt",
+            "ru": "Игристым вином"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Salt mines",
+            "uk": "Соляними шахтами",
+            "de": "Für Salzbergwerke",
+            "ru": "Соляными шахтами"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many oblasts does Ukraine have?",
+        "uk": "Скільки в Україні областей?",
+        "de": "Wie viele Oblaste hat die Ukraine?",
+        "ru": "Сколько в Украине областей?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "16"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "24"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "32"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "40"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

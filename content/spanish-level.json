@@ -1,0 +1,708 @@
+{
+  "id": "bdbe4726-9588-57dd-a530-e3fa7ab13b97",
+  "title": {
+    "en": "How good is your Spanish?",
+    "uk": "Яка в тебе іспанська?",
+    "de": "Wie gut ist dein Spanisch?",
+    "ru": "Какой у тебя испанский?"
+  },
+  "subject": {
+    "en": "Languages",
+    "uk": "Мови",
+    "de": "Sprachen",
+    "ru": "Языки"
+  },
+  "about": {
+    "en": "20 tasks from simple to hard. At the end you get your level from A1 to B2.",
+    "uk": "20 завдань від простих до складних. Наприкінці дізнаєшся свій рівень від A1 до B2.",
+    "de": "20 Aufgaben von leicht bis schwer. Am Ende erfährst du dein Niveau von A1 bis B2.",
+    "ru": "20 заданий от простых до сложных. В конце узнаешь свой уровень от A1 до B2."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Just starting",
+        "uk": "Лише початок",
+        "de": "Ganz am Anfang",
+        "ru": "Самое начало"
+      },
+      "text": {
+        "en": "Start with hola, gracias and the verbs ser and estar.",
+        "uk": "Почни з hola, gracias і дієслів ser та estar.",
+        "de": "Fang mit hola, gracias und den Verben ser und estar an.",
+        "ru": "Начни с hola, gracias и глаголов ser и estar."
+      }
+    },
+    {
+      "min": 15,
+      "title": {
+        "en": "A1"
+      },
+      "text": {
+        "en": "You can introduce yourself and order a coffee. Next step: the past tenses.",
+        "uk": "Ти можеш розповісти про себе й замовити каву. Далі: минулі часи.",
+        "de": "Du kannst dich vorstellen und einen Kaffee bestellen. Als Nächstes: die Vergangenheit.",
+        "ru": "Ты можешь рассказать о себе и заказать кофе. Дальше: прошедшие времена."
+      }
+    },
+    {
+      "min": 38,
+      "title": {
+        "en": "A2"
+      },
+      "text": {
+        "en": "You will not get lost on holiday in Spain. Next step: the subjunctive.",
+        "uk": "У відпустці в Іспанії ти не загубишся. Далі: суб'юнтив.",
+        "de": "Im Spanienurlaub gehst du nicht verloren. Als Nächstes: der Subjuntivo.",
+        "ru": "В отпуске в Испании ты не потеряешься. Дальше: субхунтив."
+      }
+    },
+    {
+      "min": 62,
+      "title": {
+        "en": "B1"
+      },
+      "text": {
+        "en": "You can tell stories and share plans. Time for books and series in the original.",
+        "uk": "Ти можеш розповідати історії й ділитися планами. Час для книжок і серіалів в оригіналі.",
+        "de": "Du kannst Geschichten erzählen und über Pläne sprechen. Zeit für Bücher und Serien im Original.",
+        "ru": "Ты можешь рассказывать истории и делиться планами. Пора читать и смотреть сериалы в оригинале."
+      }
+    },
+    {
+      "min": 88,
+      "title": {
+        "en": "B2"
+      },
+      "text": {
+        "en": "Even the subjunctive does not scare you. ¡Enhorabuena!",
+        "uk": "Тебе не лякає навіть суб'юнтив. ¡Enhorabuena!",
+        "de": "Nicht einmal der Subjuntivo macht dir Angst. ¡Enhorabuena!",
+        "ru": "Тебя не пугает даже субхунтив. ¡Enhorabuena!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Yo ___ de Ucrania."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "estoy"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "es"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "eres"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "soy"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "¿Cómo te ___?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "llamar"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "llamo"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "llama"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "llamas"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "___ casa es grande."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Los"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "El"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "La"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Un"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Tengo veinte ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "año"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "edad"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "viejo"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "años"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Me ___ el café."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "gustas"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "gustan"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "gusta"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "gusto"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Ayer ___ al cine."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "iré"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ir"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "voy"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "fui"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Madrid es ___ grande que Toledo."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "muy"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "más"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "mucho"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "tan"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Estoy ___ un libro."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "leído"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "leer"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "leyendo"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "leo"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "No hay ___ en la calle."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "cada"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ningún"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "alguien"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "nadie"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Este regalo es para ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "mí"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "mi"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "yo"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "me"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Cuando era niño, ___ al fútbol todos los días."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "jugar"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "juego"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "jugaba"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "jugaré"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Espero que ___ pronto."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "vienes"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "viniste"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "venir"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "vengas"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Si tengo tiempo, te ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "llamaría"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "llamaré"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "llamara"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "llamaba"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Llevo dos años ___ español."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "estudiando"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "estudio"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "estudiar"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "estudiado"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Gracias ___ tu ayuda."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "de"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "a"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "para"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "por"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Si lo hubiera sabido, te lo ___ dicho."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "habría"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "había"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "haya"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "habré"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Busco un piso que ___ terraza, pero todavía no lo encuentro."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "tenga"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "tiene"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "tener"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "tendrá"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Te lo digo para que lo ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "sabes"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "sepas"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "sabrás"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "saber"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "El puente ___ construido en 1920."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "tuvo"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "estuvo"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "fue"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "hizo"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Dudo que Ana lo ___ hecho."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "había"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "haya"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "ha"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "habrá"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}
