@@ -1,0 +1,458 @@
+{
+  "id": "5c4f803c-4a07-5bcf-9c01-4239398febac",
+  "title": {
+    "en": "Music: listener, musician or virtuoso?",
+    "uk": "Музика: слухач, музикант чи віртуоз?",
+    "de": "Musik: Hörer, Musiker oder Virtuose?",
+    "ru": "Музыка: слушатель, музыкант или виртуоз?"
+  },
+  "subject": {
+    "en": "Hobbies",
+    "uk": "Захоплення",
+    "de": "Hobbys",
+    "ru": "Увлечения"
+  },
+  "about": {
+    "en": "Strings, chords and rhythm. No instrument needed.",
+    "uk": "Струни, акорди й ритм. Інструмент не знадобиться.",
+    "de": "Saiten, Akkorde und Rhythmus. Ein Instrument brauchst du nicht.",
+    "ru": "Струны, аккорды и ритм. Инструмент не понадобится."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Listener",
+        "uk": "Слухач",
+        "de": "Hörer",
+        "ru": "Слушатель"
+      },
+      "text": {
+        "en": "You love music with your heart, and that is what it is for.",
+        "uk": "Ти любиш музику серцем, а для цього вона й існує.",
+        "de": "Du liebst Musik mit dem Herzen, und genau dafür ist sie da.",
+        "ru": "Ты любишь музыку сердцем, а для этого она и существует."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Musician",
+        "uk": "Музикант",
+        "de": "Musiker",
+        "ru": "Музыкант"
+      },
+      "text": {
+        "en": "You know your way around notes and could play in a band.",
+        "uk": "Ти орієнтуєшся в нотах, тебе б узяли в гурт.",
+        "de": "Du kennst dich mit Noten aus und könntest in einer Band spielen.",
+        "ru": "Ты ориентируешься в нотах, тебя бы взяли в группу."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Virtuoso",
+        "uk": "Віртуоз",
+        "de": "Virtuose",
+        "ru": "Виртуоз"
+      },
+      "text": {
+        "en": "Theory holds no secrets for you. When is the concert?",
+        "uk": "Теорія не має від тебе таємниць. Коли концерт?",
+        "de": "Die Theorie hat keine Geheimnisse vor dir. Wann ist das Konzert?",
+        "ru": "У теории нет от тебя тайн. Когда концерт?"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "How many strings does a standard guitar have?",
+        "uk": "Скільки струн у звичайної гітари?",
+        "de": "Wie viele Saiten hat eine normale Gitarre?",
+        "ru": "Сколько струн у обычной гитары?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "5"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "6"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "8"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does the tempo tell you?",
+        "uk": "Що показує темп?",
+        "de": "Was gibt das Tempo an?",
+        "ru": "Что показывает темп?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "How loud to play",
+            "uk": "Як голосно грати",
+            "de": "Wie laut gespielt wird",
+            "ru": "Как громко играть"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "How fast to play",
+            "uk": "Як швидко грати",
+            "de": "Wie schnell gespielt wird",
+            "ru": "Как быстро играть"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Which key to play in",
+            "uk": "У якій тональності грати",
+            "de": "In welcher Tonart gespielt wird",
+            "ru": "В какой тональности играть"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "How many players are needed",
+            "uk": "Скільки потрібно виконавців",
+            "de": "Wie viele Musiker nötig sind",
+            "ru": "Сколько нужно исполнителей"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does forte mean in the notes?",
+        "uk": "Що означає forte в нотах?",
+        "de": "Was bedeutet forte in den Noten?",
+        "ru": "Что означает forte в нотах?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Loud",
+            "uk": "Голосно",
+            "de": "Laut",
+            "ru": "Громко"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Quiet",
+            "uk": "Тихо",
+            "de": "Leise",
+            "ru": "Тихо"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Slow",
+            "uk": "Повільно",
+            "de": "Langsam",
+            "ru": "Медленно"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Fast",
+            "uk": "Швидко",
+            "de": "Schnell",
+            "ru": "Быстро"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these people were composers?",
+        "uk": "Хто з них був композитором?",
+        "de": "Wer von ihnen war Komponist?",
+        "ru": "Кто из них был композитором?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Mozart",
+            "uk": "Моцарт",
+            "de": "Mozart",
+            "ru": "Моцарт"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Rembrandt",
+            "uk": "Рембрандт",
+            "de": "Rembrandt",
+            "ru": "Рембрандт"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Beethoven",
+            "uk": "Бетховен",
+            "de": "Beethoven",
+            "ru": "Бетховен"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Goethe",
+            "uk": "Гете",
+            "de": "Goethe",
+            "ru": "Гёте"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The saxophone is made of brass. Which family does it belong to?",
+        "uk": "Саксофон роблять із латуні. До якої групи він належить?",
+        "de": "Das Saxofon ist aus Messing. Zu welcher Gruppe gehört es?",
+        "ru": "Саксофон делают из латуни. К какой группе он относится?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Woodwinds",
+            "uk": "Дерев'яні духові",
+            "de": "Holzblasinstrumente",
+            "ru": "Деревянные духовые"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Strings",
+            "uk": "Струнні",
+            "de": "Streichinstrumente",
+            "ru": "Струнные"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Percussion",
+            "uk": "Ударні",
+            "de": "Schlaginstrumente",
+            "ru": "Ударные"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Brass",
+            "uk": "Мідні духові",
+            "de": "Blechblasinstrumente",
+            "ru": "Медные духовые"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many beats are there in one second at 120 BPM?",
+        "uk": "Скільки ударів за секунду при 120 BPM?",
+        "de": "Wie viele Schläge pro Sekunde sind es bei 120 BPM?",
+        "ru": "Сколько ударов в секунду при 120 BPM?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "2"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which note is the lowest string of a guitar tuned to?",
+        "uk": "На яку ноту зазвичай настроєна найнижча струна гітари?",
+        "de": "Auf welchen Ton ist die tiefste Gitarrensaite normalerweise gestimmt?",
+        "ru": "На какую ноту обычно настроена самая низкая струна гитары?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "D"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "G"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "E"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many semitones are there in an octave?",
+        "uk": "Скільки півтонів в октаві?",
+        "de": "Wie viele Halbtöne hat eine Oktave?",
+        "ru": "Сколько полутонов в октаве?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "7"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "8"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "10"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which notes make up a C major chord?",
+        "uk": "З яких нот складається акорд C-dur (до мажор)?",
+        "de": "Aus welchen Tönen besteht der C-Dur-Akkord?",
+        "ru": "Из каких нот состоит аккорд C-dur (до мажор)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "C, F, G"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "C, D, E"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "C, F, A"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "C, E, G"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many sharps are there in the key of D major?",
+        "uk": "Скільки дієзів у тональності D-dur (ре мажор)?",
+        "de": "Wie viele Kreuze hat D-Dur?",
+        "ru": "Сколько диезов в тональности D-dur (ре мажор)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "2"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "3"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

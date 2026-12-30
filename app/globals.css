@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 /*
  * The look comes from machine-read answer sheets: violet form ink on white
  * paper, and dark pencil marks for what the player has filled in.
@@ -10,10 +12,13 @@
 
   --color-ink: #1f1433;
   --color-muted: #65577d;
-  --color-violet: #5b08a7;
+  --color-violet: #5b08a7; /* links, outlines */
   --color-violet-deep: #43047d;
+  --color-brand: #5b08a7; /* filled buttons, always with white text */
+  --color-brand-deep: #43047d;
   --color-line: #d5c4ea;
-  --color-wash: #f4effa;
+  --color-wash: #f4effa; /* behind the paper */
+  --color-paper: #ffffff;
   --color-pencil: #2b2b31;
   --color-pass: #00704a;
   --color-danger: #b01f2e;
@@ -23,6 +28,21 @@
   html {
     color-scheme: light;
     overflow-y: scroll;
+  }
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --color-ink: #ece7f5;
+    --color-muted: #ada3c2;
+    --color-violet: #c9a5ff;
+    --color-violet-deep: #dfcaff;
+    --color-brand: #7629c9;
+    --color-brand-deep: #8a3fe0;
+    --color-line: #41365c;
+    --color-wash: #15101f;
+    --color-paper: #1f182e;
+    --color-pencil: #ece7f5;
+    --color-pass: #62d6a6;
+    --color-danger: #ff8d96;
   }
   html:has(.night) {
     color-scheme: dark;
@@ -47,10 +67,10 @@
 
 @layer components {
   .btn {
-    @apply inline-flex min-h-11 items-center justify-center rounded-md px-4 font-semibold whitespace-nowrap transition-colors disabled:cursor-default disabled:opacity-50;
+    @apply inline-flex min-h-11 items-center justify-center rounded-md px-4 text-center font-semibold transition-colors disabled:cursor-default disabled:opacity-50;
   }
   .btn-primary {
-    @apply bg-violet text-white not-disabled:hover:bg-violet-deep;
+    @apply bg-brand text-white not-disabled:hover:bg-brand-deep;
   }
   .btn-outline {
     @apply border border-violet text-violet not-disabled:hover:bg-wash;
@@ -59,34 +79,43 @@
     @apply px-3 text-violet not-disabled:hover:bg-wash;
   }
   .btn-danger {
-    @apply bg-danger text-white not-disabled:hover:brightness-90;
+    @apply bg-danger text-paper not-disabled:hover:brightness-90;
   }
   .field {
-    @apply min-h-11 w-full rounded-md border border-line bg-white px-3 py-2 text-ink placeholder:text-muted/70 focus:border-violet;
+    @apply min-h-11 w-full rounded-md border border-line bg-paper px-3 py-2 text-ink placeholder:text-muted/70 focus:border-violet;
   }
   .link {
     @apply font-semibold text-violet underline underline-offset-4 hover:text-violet-deep;
   }
-  /* Guest pages: the same parts on a dark background. */
+  /* A sheet of paper. Rows inside are separated by printed form lines. */
+  .sheet {
+    @apply border-y border-line bg-paper sm:border-x;
+  }
+
+  /* Guest pages: always dark, with white fields and messages. */
   .night {
     --color-ink: #e5e7eb;
     --color-muted: #b3b9c6;
     --color-violet: #ffffff;
     --color-violet-deep: #d1d5db;
+    --color-brand: #1d4ed8;
+    --color-brand-deep: #1e40af;
+    --color-pass: #00704a;
+    --color-danger: #b01f2e;
     --font-sans: "Figtree", "Fira Sans", system-ui, sans-serif;
     --font-condensed: var(--font-sans);
     @apply font-sans text-ink;
   }
-  .night .btn-primary {
-    @apply bg-[#1d4ed8] not-disabled:hover:bg-[#1e40af];
+  .night-menu {
+    --color-paper: #374151;
+    --color-line: #4b5563;
   }
   .night .field,
   .night [role="status"],
   .night [role="alert"] {
-    @apply bg-white text-[#1f2937];
-  }
-  /* A sheet of paper. Rows inside are separated by printed form lines. */
-  .sheet {
-    @apply border-y border-line bg-white sm:border-x;
+    --color-paper: #ffffff;
+    --color-line: #d5c4ea;
+    color-scheme: light;
+    @apply text-[#1f2937];
   }
 }

@@ -1,0 +1,443 @@
+{
+  "id": "bb936a7b-2a31-527e-86c0-7f6cd6df2254",
+  "title": {
+    "en": "JavaScript essentials",
+    "uk": "Основи JavaScript",
+    "de": "JavaScript-Grundlagen",
+    "ru": "Основы JavaScript"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "Types, arrays, equality and async. Read the code carefully: some lines are sneaky.",
+    "uk": "Типи, масиви, порівняння й асинхронність. Читай код уважно: деякі рядки підступні.",
+    "de": "Typen, Arrays, Vergleiche und Asynchrones. Lies den Code genau: Manche Zeilen sind tückisch.",
+    "ru": "Типы, массивы, сравнение и асинхронность. Читай код внимательно: некоторые строки коварны."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Beginner",
+        "uk": "Новачок",
+        "de": "Einsteiger",
+        "ru": "Новичок"
+      },
+      "text": {
+        "en": "A good start: now you know what to read about next.",
+        "uk": "Гарний початок: тепер відомо, про що читати далі.",
+        "de": "Ein guter Anfang: Jetzt weißt du, worüber du als Nächstes lesen kannst.",
+        "ru": "Хорошее начало: теперь понятно, о чём читать дальше."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Confident",
+        "uk": "Впевнений рівень",
+        "de": "Sicher",
+        "ru": "Уверенный уровень"
+      },
+      "text": {
+        "en": "You know the basics. A few gaps are left, and they are easy to close.",
+        "uk": "Основи ти знаєш. Лишилося кілька прогалин, і їх легко закрити.",
+        "de": "Die Grundlagen sitzen. Ein paar Lücken sind noch da, und die sind schnell geschlossen.",
+        "ru": "Основы ты знаешь. Осталось несколько пробелов, и их легко закрыть."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Pro",
+        "uk": "Профі",
+        "de": "Profi",
+        "ru": "Профи"
+      },
+      "text": {
+        "en": "You could explain this topic to others.",
+        "uk": "Ти можеш пояснювати цю тему іншим.",
+        "de": "Du kannst dieses Thema anderen erklären.",
+        "ru": "Ты можешь объяснять эту тему другим."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What does typeof [] return?",
+        "uk": "Що поверне typeof []?",
+        "de": "Was gibt typeof [] zurück?",
+        "ru": "Что вернёт typeof []?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "\"list\""
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "\"array\""
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "\"undefined\""
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "\"object\""
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which keywords declare a variable that lives only inside its block?",
+        "uk": "Які ключові слова оголошують змінну, що існує лише у своєму блоці?",
+        "de": "Mit welchen Schlüsselwörtern lebt eine Variable nur in ihrem Block?",
+        "ru": "Какие ключевые слова объявляют переменную, которая живёт только в своём блоке?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "let"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "const"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "global"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "var"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does [1, 2, 3].map(n => n * 2) return?",
+        "uk": "Що поверне [1, 2, 3].map(n => n * 2)?",
+        "de": "Was gibt [1, 2, 3].map(n => n * 2) zurück?",
+        "ru": "Что вернёт [1, 2, 3].map(n => n * 2)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "[1, 2, 3, 1, 2, 3]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "[2, 4, 6]"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "undefined"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is \"5\" + 3?",
+        "uk": "Скільки буде \"5\" + 3?",
+        "de": "Was ergibt \"5\" + 3?",
+        "ru": "Сколько будет \"5\" + 3?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "NaN"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "\"53\""
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "\"8\""
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "8"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is \"5\" - 3?",
+        "uk": "Скільки буде \"5\" - 3?",
+        "de": "Was ergibt \"5\" - 3?",
+        "ru": "Сколько будет \"5\" - 3?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "NaN"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "2"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "\"2\""
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "\"53\""
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which values are falsy?",
+        "uk": "Які значення хибні (falsy)?",
+        "de": "Welche Werte sind falsy?",
+        "ru": "Какие значения ложные (falsy)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "[]"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "\"\""
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "0"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "\"0\""
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How does === differ from ==?",
+        "uk": "Чим === відрізняється від ==?",
+        "de": "Worin unterscheidet sich === von ==?",
+        "ru": "Чем === отличается от ==?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "It never converts types before comparing",
+            "uk": "Ніколи не перетворює типи перед порівнянням",
+            "de": "Es wandelt vor dem Vergleich nie Typen um",
+            "ru": "Никогда не преобразует типы перед сравнением"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "It works only with numbers",
+            "uk": "Працює лише з числами",
+            "de": "Es funktioniert nur mit Zahlen",
+            "ru": "Работает только с числами"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It also compares the names of the variables",
+            "uk": "Порівнює ще й назви змінних",
+            "de": "Es vergleicht auch die Namen der Variablen",
+            "ru": "Сравнивает ещё и имена переменных"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It assigns the value if they differ",
+            "uk": "Присвоює значення, якщо вони різні",
+            "de": "Es weist den Wert zu, wenn sie verschieden sind",
+            "ru": "Присваивает значение, если они разные"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does await do inside an async function?",
+        "uk": "Що робить await в асинхронній функції?",
+        "de": "Was macht await in einer async-Funktion?",
+        "ru": "Что делает await в асинхронной функции?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Repeats the call until it succeeds",
+            "uk": "Повторює виклик, доки він не вдасться",
+            "de": "Es wiederholt den Aufruf, bis er klappt",
+            "ru": "Повторяет вызов, пока он не удастся"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Stops every script on the page for a moment",
+            "uk": "На мить зупиняє всі скрипти сторінки",
+            "de": "Es stoppt kurz alle Skripte der Seite",
+            "ru": "На миг останавливает все скрипты страницы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Pauses that function until the promise settles",
+            "uk": "Призупиняє цю функцію, доки проміс не завершиться",
+            "de": "Es hält diese Funktion an, bis das Promise fertig ist",
+            "ru": "Приостанавливает эту функцию, пока промис не завершится"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Runs the next line in a new thread",
+            "uk": "Виконує наступний рядок у новому потоці",
+            "de": "Es führt die nächste Zeile in einem neuen Thread aus",
+            "ru": "Выполняет следующую строку в новом потоке"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "const user = { name: \"Ann\" }; user.name = \"Kim\"; What happens?",
+        "uk": "const user = { name: \"Ann\" }; user.name = \"Kim\"; Що станеться?",
+        "de": "const user = { name: \"Ann\" }; user.name = \"Kim\"; Was passiert?",
+        "ru": "const user = { name: \"Ann\" }; user.name = \"Kim\"; Что произойдёт?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "user.name becomes \"Kim\"",
+            "uk": "user.name стане \"Kim\"",
+            "de": "user.name wird \"Kim\"",
+            "ru": "user.name станет \"Kim\""
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A TypeError is thrown",
+            "uk": "Виникне TypeError",
+            "de": "Es gibt einen TypeError",
+            "ru": "Возникнет TypeError"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "user.name stays \"Ann\"",
+            "uk": "user.name залишиться \"Ann\"",
+            "de": "user.name bleibt \"Ann\"",
+            "ru": "user.name останется \"Ann\""
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "user becomes undefined",
+            "uk": "user стане undefined",
+            "de": "user wird undefined",
+            "ru": "user станет undefined"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does [10, 9, 1].sort() return?",
+        "uk": "Що поверне [10, 9, 1].sort()?",
+        "de": "Was gibt [10, 9, 1].sort() zurück?",
+        "ru": "Что вернёт [10, 9, 1].sort()?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "[1, 10, 9]"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "[1, 9, 10]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "[10, 9, 1]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "[9, 1, 10]"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

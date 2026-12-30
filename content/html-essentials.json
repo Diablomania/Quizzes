@@ -1,0 +1,419 @@
+{
+  "id": "85339dbc-53cf-5a55-ba66-99f5091c44f4",
+  "title": {
+    "en": "HTML essentials",
+    "uk": "Основи HTML",
+    "de": "HTML-Grundlagen",
+    "ru": "Основы HTML"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "Headings, links, forms and the meaning behind the tags.",
+    "uk": "Заголовки, посилання, форми та зміст, що стоїть за тегами.",
+    "de": "Überschriften, Links, Formulare und die Bedeutung hinter den Tags.",
+    "ru": "Заголовки, ссылки, формы и смысл, который стоит за тегами."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Beginner",
+        "uk": "Новачок",
+        "de": "Einsteiger",
+        "ru": "Новичок"
+      },
+      "text": {
+        "en": "A good start: now you know what to read about next.",
+        "uk": "Гарний початок: тепер відомо, про що читати далі.",
+        "de": "Ein guter Anfang: Jetzt weißt du, worüber du als Nächstes lesen kannst.",
+        "ru": "Хорошее начало: теперь понятно, о чём читать дальше."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Confident",
+        "uk": "Впевнений рівень",
+        "de": "Sicher",
+        "ru": "Уверенный уровень"
+      },
+      "text": {
+        "en": "You know the basics. A few gaps are left, and they are easy to close.",
+        "uk": "Основи ти знаєш. Лишилося кілька прогалин, і їх легко закрити.",
+        "de": "Die Grundlagen sitzen. Ein paar Lücken sind noch da, und die sind schnell geschlossen.",
+        "ru": "Основы ты знаешь. Осталось несколько пробелов, и их легко закрыть."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Pro",
+        "uk": "Профі",
+        "de": "Profi",
+        "ru": "Профи"
+      },
+      "text": {
+        "en": "You could explain this topic to others.",
+        "uk": "Ти можеш пояснювати цю тему іншим.",
+        "de": "Du kannst dieses Thema anderen erklären.",
+        "ru": "Ты можешь объяснять эту тему другим."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Which element is the main heading of a page?",
+        "uk": "Який елемент є головним заголовком сторінки?",
+        "de": "Welches Element ist die Hauptüberschrift einer Seite?",
+        "ru": "Какой элемент является главным заголовком страницы?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "<h6>"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "<h1>"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "<head>"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "<title>"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which attribute describes an image for screen readers?",
+        "uk": "Який атрибут описує зображення для програм зчитування з екрана?",
+        "de": "Welches Attribut beschreibt ein Bild für Screenreader?",
+        "ru": "Какой атрибут описывает изображение для программ чтения с экрана?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "alt"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "label"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "caption"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "src"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these elements say what their content means?",
+        "uk": "Які з цих елементів говорять, що означає їхній вміст?",
+        "de": "Welche dieser Elemente sagen, was ihr Inhalt bedeutet?",
+        "ru": "Какие из этих элементов говорят, что означает их содержимое?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "<article>"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "<nav>"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "<div>"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "<span>"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which field lets the browser check that the text looks like an email address?",
+        "uk": "Яке поле дає браузеру перевірити, що текст схожий на адресу пошти?",
+        "de": "Bei welchem Feld prüft der Browser, ob der Text wie eine E-Mail-Adresse aussieht?",
+        "ru": "Какое поле позволяет браузеру проверить, что текст похож на адрес почты?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "<input type=\"text\">"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "<input type=\"mail\">"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "<input type=\"email\">"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "<input type=\"address\">"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How do you connect a label to a field with id=\"city\"?",
+        "uk": "Як пов'язати підпис із полем, у якого id=\"city\"?",
+        "de": "Wie verbindest du eine Beschriftung mit einem Feld mit id=\"city\"?",
+        "ru": "Как связать подпись с полем, у которого id=\"city\"?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "<label id=\"city\">"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "<label href=\"city\">"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "<label for=\"city\">"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "<label name=\"city\">"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which elements never have a closing tag?",
+        "uk": "Які елементи ніколи не мають закривального тегу?",
+        "de": "Welche Elemente haben nie ein schließendes Tag?",
+        "ru": "У каких элементов никогда нет закрывающего тега?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "<a>"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "<button>"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "<br>"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "<img>"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does <!DOCTYPE html> do?",
+        "uk": "Що робить <!DOCTYPE html>?",
+        "de": "Was macht <!DOCTYPE html>?",
+        "ru": "Что делает <!DOCTYPE html>?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Switches the browser to standards mode",
+            "uk": "Перемикає браузер у стандартний режим",
+            "de": "Es schaltet den Browser in den Standardmodus",
+            "ru": "Переключает браузер в стандартный режим"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Adds a comment for other developers",
+            "uk": "Додає коментар для інших розробників",
+            "de": "Es fügt einen Kommentar für andere Entwickler ein",
+            "ru": "Добавляет комментарий для других разработчиков"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Sets the language of the page",
+            "uk": "Задає мову сторінки",
+            "de": "Es legt die Sprache der Seite fest",
+            "ru": "Задаёт язык страницы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Loads the HTML library from the internet",
+            "uk": "Завантажує бібліотеку HTML з інтернету",
+            "de": "Es lädt die HTML-Bibliothek aus dem Internet",
+            "ru": "Загружает библиотеку HTML из интернета"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How do you make a link open in a new tab?",
+        "uk": "Як відкрити посилання в новій вкладці?",
+        "de": "Wie öffnet sich ein Link in einem neuen Tab?",
+        "ru": "Как открыть ссылку в новой вкладке?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "target=\"_blank\""
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "open=\"tab\""
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "href=\"_blank\""
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "rel=\"new\""
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which element is a list where the order matters?",
+        "uk": "Який елемент створює список, де порядок важливий?",
+        "de": "Welches Element ist eine Liste, bei der die Reihenfolge zählt?",
+        "ru": "Какой элемент создаёт список, где важен порядок?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "<dl>"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "<ol>"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "<list>"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "<ul>"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which attributes keep an external <script> from blocking the page while it downloads?",
+        "uk": "З якими атрибутами зовнішній <script> не блокує сторінку, поки завантажується?",
+        "de": "Mit welchen Attributen blockiert ein externes <script> die Seite beim Herunterladen nicht?",
+        "ru": "С какими атрибутами внешний <script> не блокирует страницу, пока загружается?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "async"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "defer"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "lazy"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "wait"
+          },
+          "score": -2
+        }
+      ]
+    }
+  ]
+}

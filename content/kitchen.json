@@ -1,0 +1,518 @@
+{
+  "id": "6bc07c56-cc69-5d7a-9031-9c3f163bdee4",
+  "title": {
+    "en": "Who are you in the kitchen?",
+    "uk": "Хто ти на кухні?",
+    "de": "Wer bist du in der Küche?",
+    "ru": "Кто ты на кухне?"
+  },
+  "subject": {
+    "en": "Hobbies",
+    "uk": "Захоплення",
+    "de": "Hobbys",
+    "ru": "Увлечения"
+  },
+  "about": {
+    "en": "From boiling water to roux. Find out whether you are ready to open a restaurant.",
+    "uk": "Від окропу до ру. Дізнайся, чи пора відкривати ресторан.",
+    "de": "Vom kochenden Wasser bis zur Mehlschwitze. Finde heraus, ob du ein Restaurant eröffnen kannst.",
+    "ru": "От кипятка до ру. Узнай, не пора ли открывать ресторан."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Instant noodle fan",
+        "uk": "Любитель локшини швидкого приготування",
+        "de": "Fan von Instantnudeln",
+        "ru": "Любитель лапши быстрого приготовления"
+      },
+      "text": {
+        "en": "The kettle is your best friend. Try an omelette, it forgives almost everything.",
+        "uk": "Чайник твій найкращий друг. Спробуй омлет, він пробачає майже все.",
+        "de": "Der Wasserkocher ist dein bester Freund. Versuch es mit Omelett, das verzeiht fast alles.",
+        "ru": "Чайник твой лучший друг. Попробуй омлет, он прощает почти всё."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Home cook",
+        "uk": "Домашній кухар",
+        "de": "Hobbykoch",
+        "ru": "Домашний повар"
+      },
+      "text": {
+        "en": "People are glad to come to you for dinner, and they ask for the recipe.",
+        "uk": "До тебе із задоволенням приходять на вечерю і просять рецепт.",
+        "de": "Zu dir kommt man gern zum Abendessen und fragt nach dem Rezept.",
+        "ru": "К тебе с удовольствием приходят на ужин и просят рецепт."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Chef",
+        "uk": "Шеф-кухар",
+        "de": "Küchenchef",
+        "ru": "Шеф-повар"
+      },
+      "text": {
+        "en": "You understand not only how, but why. The restaurant awaits.",
+        "uk": "Ти розумієш не лише як, а й чому. Ресторан чекає.",
+        "de": "Du weißt nicht nur wie, sondern auch warum. Das Restaurant wartet.",
+        "ru": "Ты понимаешь не только как, но и почему. Ресторан ждёт."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "At what temperature does water boil at sea level?",
+        "uk": "За якої температури кипить вода на рівні моря?",
+        "de": "Bei welcher Temperatur kocht Wasser auf Meereshöhe?",
+        "ru": "При какой температуре кипит вода на уровне моря?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "90 °C"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "80 °C"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "100 °C"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "120 °C"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is pasta like when it is cooked al dente?",
+        "uk": "Яка паста, зварена al dente?",
+        "de": "Wie ist Pasta, die al dente gekocht ist?",
+        "ru": "Какая паста, сваренная al dente?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Served cold",
+            "uk": "Подана холодною",
+            "de": "Kalt serviert",
+            "ru": "Поданная холодной"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Slightly firm to the bite",
+            "uk": "Трохи пружна на зуб",
+            "de": "Noch leicht bissfest",
+            "ru": "Слегка упругая на зуб"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Very soft",
+            "uk": "Дуже м'яка",
+            "de": "Sehr weich",
+            "ru": "Очень мягкая"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Fried in oil",
+            "uk": "Обсмажена в олії",
+            "de": "In Öl gebraten",
+            "ru": "Обжаренная в масле"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What makes yeast dough rise?",
+        "uk": "Що піднімає дріжджове тісто?",
+        "de": "Was lässt Hefeteig aufgehen?",
+        "ru": "Что поднимает дрожжевое тесто?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Air from the oven",
+            "uk": "Повітря з духовки",
+            "de": "Luft aus dem Ofen",
+            "ru": "Воздух из духовки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Fat in the butter",
+            "uk": "Жир у маслі",
+            "de": "Fett in der Butter",
+            "ru": "Жир в масле"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Steam from the salt",
+            "uk": "Пара від солі",
+            "de": "Dampf aus dem Salz",
+            "ru": "Пар от соли"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Gas that the yeast produces",
+            "uk": "Газ, який виділяють дріжджі",
+            "de": "Gas, das die Hefe erzeugt",
+            "ru": "Газ, который выделяют дрожжи"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is classic mayonnaise made from?",
+        "uk": "З чого роблять класичний майонез?",
+        "de": "Woraus besteht klassische Mayonnaise?",
+        "ru": "Из чего делают классический майонез?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Cream",
+            "uk": "Вершки",
+            "de": "Sahne",
+            "ru": "Сливки"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Egg yolk",
+            "uk": "Яєчний жовток",
+            "de": "Eigelb",
+            "ru": "Яичный желток"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Oil",
+            "uk": "Олія",
+            "de": "Öl",
+            "ru": "Растительное масло"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Flour",
+            "uk": "Борошно",
+            "de": "Mehl",
+            "ru": "Мука"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "You have just cut raw chicken. What should you do with the board?",
+        "uk": "На дошці щойно різали сиру курку. Що з нею зробити?",
+        "de": "Du hast gerade rohes Hähnchen geschnitten. Was machst du mit dem Brett?",
+        "ru": "На доске только что резали сырую курицу. Что с ней сделать?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Rinse it with cold water",
+            "uk": "Сполоснути холодною водою",
+            "de": "Kurz mit kaltem Wasser abspülen",
+            "ru": "Сполоснуть холодной водой"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Turn it over and cut the salad",
+            "uk": "Перевернути й нарізати салат",
+            "de": "Umdrehen und den Salat schneiden",
+            "ru": "Перевернуть и нарезать салат"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Wipe it with a dry towel",
+            "uk": "Витерти сухим рушником",
+            "de": "Mit einem trockenen Tuch abwischen",
+            "ru": "Вытереть сухим полотенцем"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Wash it with hot water and soap",
+            "uk": "Вимити гарячою водою з милом",
+            "de": "Mit heißem Wasser und Spülmittel abwaschen",
+            "ru": "Вымыть горячей водой с мылом"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What keeps a cut avocado from turning brown?",
+        "uk": "Що не дає розрізаному авокадо потемніти?",
+        "de": "Was verhindert, dass eine aufgeschnittene Avocado braun wird?",
+        "ru": "Что не даёт разрезанному авокадо потемнеть?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Sugar",
+            "uk": "Цукор",
+            "de": "Zucker",
+            "ru": "Сахар"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Lemon juice",
+            "uk": "Лимонний сік",
+            "de": "Zitronensaft",
+            "ru": "Лимонный сок"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Warm air",
+            "uk": "Тепле повітря",
+            "de": "Warme Luft",
+            "ru": "Тёплый воздух"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Milk",
+            "uk": "Молоко",
+            "de": "Milch",
+            "ru": "Молоко"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does it mean to blanch vegetables?",
+        "uk": "Що означає бланшувати овочі?",
+        "de": "Was heißt Gemüse blanchieren?",
+        "ru": "Что значит бланшировать овощи?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Marinate them overnight",
+            "uk": "Маринувати всю ніч",
+            "de": "Über Nacht marinieren",
+            "ru": "Мариновать всю ночь"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Boil them briefly, then cool them in icy water",
+            "uk": "Коротко проварити й охолодити в крижаній воді",
+            "de": "Kurz kochen und dann in Eiswasser abkühlen",
+            "ru": "Коротко проварить и охладить в ледяной воде"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Fry them until dark",
+            "uk": "Смажити до темного кольору",
+            "de": "Dunkel braten",
+            "ru": "Жарить до тёмного цвета"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Bake them for an hour",
+            "uk": "Запікати годину",
+            "de": "Eine Stunde backen",
+            "ru": "Запекать час"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Why let a steak rest for a few minutes after frying?",
+        "uk": "Навіщо дати стейку полежати кілька хвилин після смаження?",
+        "de": "Warum lässt man ein Steak nach dem Braten ein paar Minuten ruhen?",
+        "ru": "Зачем дать стейку полежать несколько минут после жарки?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The bones become soft",
+            "uk": "Кістки стануть м'якими",
+            "de": "Die Knochen werden weich",
+            "ru": "Кости станут мягкими"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It loses less juice when you cut it",
+            "uk": "Він втратить менше соку, коли його розріжуть",
+            "de": "Beim Anschneiden läuft weniger Saft aus",
+            "ru": "Он потеряет меньше сока, когда его разрежут"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "It becomes sweeter",
+            "uk": "Він стане солодшим",
+            "de": "Es wird süßer",
+            "ru": "Он станет слаще"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The salt evaporates",
+            "uk": "Сіль випарується",
+            "de": "Das Salz verdampft",
+            "ru": "Соль испарится"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which food is known for a strong umami taste?",
+        "uk": "Який продукт славиться яскравим смаком умамі?",
+        "de": "Welches Lebensmittel ist für seinen starken Umami-Geschmack bekannt?",
+        "ru": "Какой продукт славится ярким вкусом умами?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Parmesan",
+            "uk": "Пармезан",
+            "de": "Parmesan",
+            "ru": "Пармезан"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Lemon",
+            "uk": "Лимон",
+            "de": "Zitrone",
+            "ru": "Лимон"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Cucumber",
+            "uk": "Огірок",
+            "de": "Gurke",
+            "ru": "Огурец"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "White sugar",
+            "uk": "Білий цукор",
+            "de": "Weißer Zucker",
+            "ru": "Белый сахар"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is a roux?",
+        "uk": "Що таке ру?",
+        "de": "Was ist eine Mehlschwitze?",
+        "ru": "Что такое ру?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Flour cooked in fat to thicken a sauce",
+            "uk": "Борошно, прогріте в жирі, щоб загустити соус",
+            "de": "In Fett angeschwitztes Mehl zum Binden von Soßen",
+            "ru": "Мука, прогретая в жире, чтобы загустить соус"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A cake without baking",
+            "uk": "Торт без випікання",
+            "de": "Ein Kuchen ohne Backen",
+            "ru": "Торт без выпечки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A sharp French cheese",
+            "uk": "Гострий французький сир",
+            "de": "Ein würziger französischer Käse",
+            "ru": "Острый французский сыр"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A knife for filleting fish",
+            "uk": "Ніж для філе риби",
+            "de": "Ein Messer zum Filetieren von Fisch",
+            "ru": "Нож для филе рыбы"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

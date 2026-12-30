@@ -1,16 +1,19 @@
-import type { Metadata } from "next";
 import { Suspense } from "react";
+import { T } from "@/components/i18n";
 import { QuizEditor } from "@/components/quiz-editor";
 import { RowsSkeleton } from "@/components/skeleton";
 import { requireAdmin } from "@/lib/auth";
+import { pageTitle } from "@/lib/i18n/server";
 import type { QuizDraft } from "@/lib/types";
 
-export const metadata: Metadata = { title: "New quiz" };
+export const generateMetadata = pageTitle("edit.newTitle");
 
 export default function NewQuizPage() {
   return (
     <>
-      <h1 className="mb-6 text-4xl">New quiz</h1>
+      <h1 className="mb-6 text-4xl">
+        <T k="edit.newTitle" />
+      </h1>
       <Suspense fallback={<RowsSkeleton />}>
         <Editor />
       </Suspense>
@@ -23,16 +26,17 @@ async function Editor() {
   const id = () => crypto.randomUUID();
   const quiz: QuizDraft = {
     id: id(),
-    title: "",
-    subject: "",
-    about: "",
+    title: {},
+    subject: {},
+    about: {},
+    levels: [],
     questions: [
       {
         id: id(),
-        text: "",
+        text: {},
         answers: [
-          { id: id(), text: "", score: 1 },
-          { id: id(), text: "", score: 0 },
+          { id: id(), text: {}, score: 1 },
+          { id: id(), text: {}, score: -1 },
         ],
       },
     ],

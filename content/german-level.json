@@ -1,0 +1,875 @@
+{
+  "id": "5e3ffb9b-6143-52d8-ac4d-16ad00bf970e",
+  "title": {
+    "en": "How good is your German?",
+    "uk": "Яка в тебе німецька?",
+    "de": "Wie gut ist dein Deutsch?",
+    "ru": "Какой у тебя немецкий?"
+  },
+  "subject": {
+    "en": "Languages",
+    "uk": "Мови",
+    "de": "Sprachen",
+    "ru": "Языки"
+  },
+  "about": {
+    "en": "25 tasks from simple to hard. At the end you get your level from A1 to C1.",
+    "uk": "25 завдань від простих до складних. Наприкінці дізнаєшся свій рівень від A1 до C1.",
+    "de": "25 Aufgaben von leicht bis schwer. Am Ende erfährst du dein Niveau von A1 bis C1.",
+    "ru": "25 заданий от простых до сложных. В конце узнаешь свой уровень от A1 до C1."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Just starting",
+        "uk": "Лише початок",
+        "de": "Ganz am Anfang",
+        "ru": "Самое начало"
+      },
+      "text": {
+        "en": "The first words are still ahead. Start with greetings, numbers and der, die, das.",
+        "uk": "Перші слова ще попереду. Почни з привітань, чисел і der, die, das.",
+        "de": "Die ersten Wörter kommen noch. Fang mit Begrüßungen, Zahlen und der, die, das an.",
+        "ru": "Первые слова ещё впереди. Начни с приветствий, чисел и der, die, das."
+      }
+    },
+    {
+      "min": 12,
+      "title": {
+        "en": "A1"
+      },
+      "text": {
+        "en": "You can introduce yourself and understand simple phrases. Next step: the past tense and the dative.",
+        "uk": "Ти можеш розповісти про себе й розумієш прості фрази. Далі: минулий час і давальний відмінок.",
+        "de": "Du kannst dich vorstellen und verstehst einfache Sätze. Als Nächstes: Perfekt und Dativ.",
+        "ru": "Ты можешь рассказать о себе и понимаешь простые фразы. Дальше: прошедшее время и дательный падеж."
+      }
+    },
+    {
+      "min": 30,
+      "title": {
+        "en": "A2"
+      },
+      "text": {
+        "en": "You manage everyday situations: shops, trains, short talks. Next step: subordinate clauses.",
+        "uk": "Ти даєш раду в побуті: магазин, потяг, коротка розмова. Далі: підрядні речення.",
+        "de": "Du kommst im Alltag zurecht: Einkauf, Bahn, kurze Gespräche. Als Nächstes: Nebensätze.",
+        "ru": "Ты справляешься в быту: магазин, поезд, короткий разговор. Дальше: придаточные предложения."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "en": "B1"
+      },
+      "text": {
+        "en": "You speak freely about familiar things and can explain your opinion. A solid base for life in Germany.",
+        "uk": "Ти вільно говориш про знайоме й можеш пояснити свою думку. Міцна основа для життя в Німеччині.",
+        "de": "Du sprichst frei über vertraute Themen und kannst deine Meinung erklären. Eine solide Basis für das Leben in Deutschland.",
+        "ru": "Ты свободно говоришь о знакомом и можешь объяснить своё мнение. Крепкая основа для жизни в Германии."
+      }
+    },
+    {
+      "min": 70,
+      "title": {
+        "en": "B2"
+      },
+      "text": {
+        "en": "You follow discussions and work texts without much effort. Many employers ask for exactly this level.",
+        "uk": "Ти без особливих зусиль стежиш за дискусіями й робочими текстами. Саме цей рівень просять багато роботодавців.",
+        "de": "Du folgst Diskussionen und Fachtexten ohne große Mühe. Genau dieses Niveau verlangen viele Arbeitgeber.",
+        "ru": "Ты без особых усилий следишь за дискуссиями и рабочими текстами. Именно этот уровень просят многие работодатели."
+      }
+    },
+    {
+      "min": 90,
+      "title": {
+        "en": "C1"
+      },
+      "text": {
+        "en": "You feel the fine points of the language: set phrases, style, the subjunctive. Impressive!",
+        "uk": "Ти відчуваєш тонкощі мови: сталі вирази, стиль, кон'юнктив. Вражає!",
+        "de": "Du hast ein Gefühl für die Feinheiten: feste Wendungen, Stil, Konjunktiv. Beeindruckend!",
+        "ru": "Ты чувствуешь тонкости языка: устойчивые выражения, стиль, конъюнктив. Впечатляет!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Ich ___ aus der Ukraine."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "kommt"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "kommen"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "kommst"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "komme"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Das ist ___ Haus."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "einen"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "eine"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ein"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "einer"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Wie ___ du?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "heißt"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "heiß"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "heiße"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "heißen"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Am Morgen trinke ich ___ Kaffee."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "eine"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "einem"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ein"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "einen"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Wir ___ heute keine Zeit."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "hat"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "haben"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "habe"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "habt"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Gestern ___ ich ins Kino gegangen."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "werde"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "hat"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "habe"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "bin"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Der Film war ___ als das Buch."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "mehr gut"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "am besten"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "gut"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "besser"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Ich fahre mit ___ Bus zur Arbeit."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "das"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "den"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "der"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "dem"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Ich lerne Deutsch, ___ ich in Berlin arbeiten möchte."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "weil"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "denn"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "trotzdem"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "deshalb"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Kannst du mir bitte ___?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "geholfen"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "hilfst"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "helfen"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "zu helfen"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Das ist der Mann, ___ ich gestern gesehen habe."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "dessen"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "der"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "den"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "dem"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Ich interessiere mich ___ Geschichte."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "auf"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "für"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "an"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "über"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Wenn ich mehr Zeit ___, würde ich öfter kochen."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "gehabt"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "hatte"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "habe"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "hätte"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Sie spart Geld, ___ ein Auto zu kaufen."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "um"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "damit"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "für"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "zum"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Das Haus ___ 1950 gebaut."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "hat"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "hatte"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "wurde"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "werde"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "___ des schlechten Wetters fand das Konzert statt."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Obwohl"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Weil"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Trotz"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Dennoch"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Je mehr man übt, ___ besser wird man."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "so"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "desto"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "als"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "dann"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Er tut so, als ob er alles ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "wissend"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "wüsste"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "zu wissen"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "gewusst"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Der Vertrag muss bis Freitag ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "unterschrieben"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "unterschrieben werden"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "unterschreiben"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "unterschreiben werden"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Sie hat sich ___ entschieden, die Stelle anzunehmen."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "darauf"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "dafür"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "damit"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "darüber"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Das neue Gesetz tritt am 1. Januar in ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Betrieb"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Kraft"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Macht"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Gang"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "___ ich früher davon gewusst, hätte ich dir geholfen."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Würde"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Wäre"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Hätte"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Wenn"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Er behauptet, nichts davon ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "wusste"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "gewusst haben"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "gewusst zu haben"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "zu gewusst haben"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Das Projekt scheiterte ___ mangelnder Finanzierung."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "um"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "für"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "an"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "auf"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Ich habe mir die Sache noch einmal durch den ___ gehen lassen."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Verstand"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Kopf"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Geist"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Sinn"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

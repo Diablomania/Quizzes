@@ -1,7 +1,5 @@
-import type { Metadata } from "next";
 import Link from "next/link";
-
-export const metadata: Metadata = { title: { absolute: "IT Quizzes" } };
+import { T } from "@/components/i18n";
 
 export default function WelcomePage() {
   return (
@@ -9,10 +7,10 @@ export default function WelcomePage() {
       <h1 className="text-center text-6xl">Quizzes</h1>
       <div className="mt-6 flex flex-wrap justify-center gap-4">
         <Link href="/login" className="btn btn-primary">
-          Log in
+          <T k="auth.login" />
         </Link>
         <Link href="/signup" className="btn btn-primary">
-          Create an account
+          <T k="auth.signup" />
         </Link>
       </div>
     </>

@@ -1,0 +1,467 @@
+{
+  "id": "cb131cee-97bb-5991-b456-fe49d57f611f",
+  "title": {
+    "en": "SQL fundamentals",
+    "uk": "Основи SQL",
+    "de": "SQL-Grundlagen",
+    "ru": "Основы SQL"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "Filtering, joining, grouping and keeping data safe.",
+    "uk": "Фільтри, з'єднання, групування й безпека даних.",
+    "de": "Filtern, verbinden, gruppieren und Daten schützen.",
+    "ru": "Фильтры, соединения, группировка и безопасность данных."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Beginner",
+        "uk": "Новачок",
+        "de": "Einsteiger",
+        "ru": "Новичок"
+      },
+      "text": {
+        "en": "A good start: now you know what to read about next.",
+        "uk": "Гарний початок: тепер відомо, про що читати далі.",
+        "de": "Ein guter Anfang: Jetzt weißt du, worüber du als Nächstes lesen kannst.",
+        "ru": "Хорошее начало: теперь понятно, о чём читать дальше."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Confident",
+        "uk": "Впевнений рівень",
+        "de": "Sicher",
+        "ru": "Уверенный уровень"
+      },
+      "text": {
+        "en": "You know the basics. A few gaps are left, and they are easy to close.",
+        "uk": "Основи ти знаєш. Лишилося кілька прогалин, і їх легко закрити.",
+        "de": "Die Grundlagen sitzen. Ein paar Lücken sind noch da, und die sind schnell geschlossen.",
+        "ru": "Основы ты знаешь. Осталось несколько пробелов, и их легко закрыть."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Pro",
+        "uk": "Профі",
+        "de": "Profi",
+        "ru": "Профи"
+      },
+      "text": {
+        "en": "You could explain this topic to others.",
+        "uk": "Ти можеш пояснювати цю тему іншим.",
+        "de": "Du kannst dieses Thema anderen erklären.",
+        "ru": "Ты можешь объяснять эту тему другим."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Which clause filters rows before they are grouped?",
+        "uk": "Яка умова відбирає рядки до групування?",
+        "de": "Welche Klausel filtert Zeilen vor dem Gruppieren?",
+        "ru": "Какое условие отбирает строки до группировки?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "HAVING"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "LIMIT"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "WHERE"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "ORDER BY"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which clause filters the groups made by GROUP BY?",
+        "uk": "Яка умова відбирає групи, створені GROUP BY?",
+        "de": "Welche Klausel filtert die Gruppen von GROUP BY?",
+        "ru": "Какое условие отбирает группы, созданные GROUP BY?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "DISTINCT"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "WHERE"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "ORDER BY"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "HAVING"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which join keeps every row of the left table, even without a match?",
+        "uk": "Яке з'єднання залишає всі рядки лівої таблиці, навіть без пари?",
+        "de": "Welcher Join behält alle Zeilen der linken Tabelle, auch ohne Treffer?",
+        "ru": "Какое соединение оставляет все строки левой таблицы, даже без пары?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "LEFT JOIN"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "INNER JOIN"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "CROSS JOIN"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "RIGHT JOIN"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does COUNT(*) count?",
+        "uk": "Що рахує COUNT(*)?",
+        "de": "Was zählt COUNT(*)?",
+        "ru": "Что считает COUNT(*)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "All rows",
+            "uk": "Усі рядки",
+            "de": "Alle Zeilen",
+            "ru": "Все строки"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Only different rows",
+            "uk": "Лише різні рядки",
+            "de": "Nur unterschiedliche Zeilen",
+            "ru": "Только разные строки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Only rows without NULL",
+            "uk": "Лише рядки без NULL",
+            "de": "Nur Zeilen ohne NULL",
+            "ru": "Только строки без NULL"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The columns of the table",
+            "uk": "Стовпці таблиці",
+            "de": "Die Spalten der Tabelle",
+            "ru": "Столбцы таблицы"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How do you find rows where phone has no value?",
+        "uk": "Як знайти рядки, де phone не має значення?",
+        "de": "Wie findest du Zeilen, in denen phone keinen Wert hat?",
+        "ru": "Как найти строки, где у phone нет значения?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "WHERE phone LIKE NULL"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "WHERE phone = NULL"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "WHERE phone = 0"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "WHERE phone IS NULL"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is true for a primary key?",
+        "uk": "Що правда про первинний ключ?",
+        "de": "Was stimmt für einen Primärschlüssel?",
+        "ru": "Что верно о первичном ключе?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "It cannot be NULL",
+            "uk": "Він не може бути NULL",
+            "de": "Er kann nicht NULL sein",
+            "ru": "Он не может быть NULL"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "A table can have several of them",
+            "uk": "Їх у таблиці може бути кілька",
+            "de": "Eine Tabelle kann mehrere davon haben",
+            "ru": "Их в таблице может быть несколько"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "It has to be a number",
+            "uk": "Він має бути числом",
+            "de": "Er muss eine Zahl sein",
+            "ru": "Он должен быть числом"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Its values are unique",
+            "uk": "Його значення унікальні",
+            "de": "Seine Werte sind eindeutig",
+            "ru": "Его значения уникальны"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which statements change the rows of a table?",
+        "uk": "Які команди змінюють рядки таблиці?",
+        "de": "Welche Befehle verändern die Zeilen einer Tabelle?",
+        "ru": "Какие команды изменяют строки таблицы?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "UPDATE"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "DELETE"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "SELECT"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "GRANT"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What protects best against SQL injection?",
+        "uk": "Що найкраще захищає від SQL-ін'єкцій?",
+        "de": "Was schützt am besten vor SQL-Injection?",
+        "ru": "Что лучше всего защищает от SQL-инъекций?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Long table names",
+            "uk": "Довгі назви таблиць",
+            "de": "Lange Tabellennamen",
+            "ru": "Длинные имена таблиц"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Hidden error messages",
+            "uk": "Приховані повідомлення про помилки",
+            "de": "Versteckte Fehlermeldungen",
+            "ru": "Скрытые сообщения об ошибках"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Parameterised queries",
+            "uk": "Параметризовані запити",
+            "de": "Parametrisierte Abfragen",
+            "ru": "Параметризованные запросы"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "An HTTPS connection",
+            "uk": "З'єднання через HTTPS",
+            "de": "Eine HTTPS-Verbindung",
+            "ru": "Соединение по HTTPS"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does SELECT DISTINCT city FROM users return?",
+        "uk": "Що поверне SELECT DISTINCT city FROM users?",
+        "de": "Was liefert SELECT DISTINCT city FROM users?",
+        "ru": "Что вернёт SELECT DISTINCT city FROM users?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The first city in the table",
+            "uk": "Перше місто в таблиці",
+            "de": "Die erste Stadt in der Tabelle",
+            "ru": "Первый город в таблице"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Each city once",
+            "uk": "Кожне місто один раз",
+            "de": "Jede Stadt einmal",
+            "ru": "Каждый город один раз"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Cities that only one user has",
+            "uk": "Міста, які є лише в одного користувача",
+            "de": "Städte, die nur ein Nutzer hat",
+            "ru": "Города, которые есть только у одного пользователя"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The number of different cities",
+            "uk": "Кількість різних міст",
+            "de": "Die Anzahl der verschiedenen Städte",
+            "ru": "Количество разных городов"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is the price of adding an index?",
+        "uk": "Чим доводиться платити за новий індекс?",
+        "de": "Was kostet dich ein neuer Index?",
+        "ru": "Чем приходится платить за новый индекс?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The table can no longer grow",
+            "uk": "Таблиця більше не зможе рости",
+            "de": "Die Tabelle kann nicht mehr wachsen",
+            "ru": "Таблица больше не сможет расти"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Writes get a little slower",
+            "uk": "Запис стає трохи повільнішим",
+            "de": "Schreiben wird etwas langsamer",
+            "ru": "Запись становится немного медленнее"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Reads always get slower",
+            "uk": "Читання завжди сповільнюється",
+            "de": "Lesen wird immer langsamer",
+            "ru": "Чтение всегда замедляется"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Other users cannot read the table",
+            "uk": "Інші не зможуть читати таблицю",
+            "de": "Andere können die Tabelle nicht mehr lesen",
+            "ru": "Другие не смогут читать таблицу"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

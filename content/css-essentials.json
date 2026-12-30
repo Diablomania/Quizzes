@@ -1,0 +1,443 @@
+{
+  "id": "499a65d1-e5e7-5737-8c25-e59a7a1cf4e4",
+  "title": {
+    "en": "CSS essentials",
+    "uk": "Основи CSS",
+    "de": "CSS-Grundlagen",
+    "ru": "Основы CSS"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "Selectors, the box model, flexbox and grid.",
+    "uk": "Селектори, блокова модель, flexbox і grid.",
+    "de": "Selektoren, Boxmodell, Flexbox und Grid.",
+    "ru": "Селекторы, блочная модель, flexbox и grid."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Beginner",
+        "uk": "Новачок",
+        "de": "Einsteiger",
+        "ru": "Новичок"
+      },
+      "text": {
+        "en": "A good start: now you know what to read about next.",
+        "uk": "Гарний початок: тепер відомо, про що читати далі.",
+        "de": "Ein guter Anfang: Jetzt weißt du, worüber du als Nächstes lesen kannst.",
+        "ru": "Хорошее начало: теперь понятно, о чём читать дальше."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Confident",
+        "uk": "Впевнений рівень",
+        "de": "Sicher",
+        "ru": "Уверенный уровень"
+      },
+      "text": {
+        "en": "You know the basics. A few gaps are left, and they are easy to close.",
+        "uk": "Основи ти знаєш. Лишилося кілька прогалин, і їх легко закрити.",
+        "de": "Die Grundlagen sitzen. Ein paar Lücken sind noch da, und die sind schnell geschlossen.",
+        "ru": "Основы ты знаешь. Осталось несколько пробелов, и их легко закрыть."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Pro",
+        "uk": "Профі",
+        "de": "Profi",
+        "ru": "Профи"
+      },
+      "text": {
+        "en": "You could explain this topic to others.",
+        "uk": "Ти можеш пояснювати цю тему іншим.",
+        "de": "Du kannst dieses Thema anderen erklären.",
+        "ru": "Ты можешь объяснять эту тему другим."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Which property adds space between the content and the border?",
+        "uk": "Яка властивість додає відступ між вмістом і рамкою?",
+        "de": "Welche Eigenschaft schafft Abstand zwischen Inhalt und Rahmen?",
+        "ru": "Какое свойство добавляет отступ между содержимым и рамкой?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "padding"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "gap"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "outline"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "margin"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which selector matches elements with class=\"card\"?",
+        "uk": "Який селектор вибирає елементи з class=\"card\"?",
+        "de": "Welcher Selektor trifft Elemente mit class=\"card\"?",
+        "ru": "Какой селектор выбирает элементы с class=\"card\"?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": ".card"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "#card"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "@card"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "card"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which selector is the most specific?",
+        "uk": "Який селектор має найвищу специфічність?",
+        "de": "Welcher Selektor hat die höchste Spezifität?",
+        "ru": "У какого селектора самая высокая специфичность?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "ul li a"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "#menu"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "[type=\"text\"]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": ".menu .item"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which property moves flex items along the main axis?",
+        "uk": "Яка властивість розподіляє flex-елементи вздовж головної осі?",
+        "de": "Welche Eigenschaft verteilt Flex-Elemente entlang der Hauptachse?",
+        "ru": "Какое свойство распределяет flex-элементы вдоль главной оси?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "flex-wrap"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "vertical-align"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "align-items"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "justify-content"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which units depend on a font size?",
+        "uk": "Які одиниці залежать від розміру шрифту?",
+        "de": "Welche Einheiten hängen von der Schriftgröße ab?",
+        "ru": "Какие единицы зависят от размера шрифта?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "em"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "px"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "vw"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "rem"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does box-sizing: border-box change?",
+        "uk": "Що змінює box-sizing: border-box?",
+        "de": "Was ändert box-sizing: border-box?",
+        "ru": "Что меняет box-sizing: border-box?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The element always becomes a square",
+            "uk": "Елемент завжди стає квадратним",
+            "de": "Das Element wird immer quadratisch",
+            "ru": "Элемент всегда становится квадратным"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Every element gets a visible border",
+            "uk": "Кожен елемент отримує видиму рамку",
+            "de": "Jedes Element bekommt einen sichtbaren Rahmen",
+            "ru": "Каждый элемент получает видимую рамку"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Width now includes padding and border",
+            "uk": "Ширина тепер включає внутрішні відступи й рамку",
+            "de": "Die Breite enthält jetzt Innenabstand und Rahmen",
+            "ru": "Ширина теперь включает внутренние отступы и рамку"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Margins are removed from the element",
+            "uk": "Елемент втрачає зовнішні відступи",
+            "de": "Das Element verliert seine Außenabstände",
+            "ru": "Элемент теряет внешние отступы"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is an element with position: absolute placed relative to?",
+        "uk": "Відносно чого розміщується елемент із position: absolute?",
+        "de": "Woran richtet sich ein Element mit position: absolute aus?",
+        "ru": "Относительно чего размещается элемент с position: absolute?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The element right before it",
+            "uk": "Елемента перед ним",
+            "de": "Am Element direkt davor",
+            "ru": "Элемента перед ним"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Always the browser window",
+            "uk": "Завжди вікна браузера",
+            "de": "Immer am Browserfenster",
+            "ru": "Всегда окна браузера"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Its nearest positioned ancestor",
+            "uk": "Найближчого позиціонованого предка",
+            "de": "Am nächsten positionierten Vorfahren",
+            "ru": "Ближайшего позиционированного предка"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The place where it would normally be",
+            "uk": "Свого звичайного місця",
+            "de": "An seinem normalen Platz",
+            "ru": "Своего обычного места"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A grid is 600px wide, has no gaps and grid-template-columns: 1fr 2fr. How wide is the first column?",
+        "uk": "Сітка має ширину 600px без проміжків і grid-template-columns: 1fr 2fr. Яка ширина першої колонки?",
+        "de": "Ein Grid ist 600px breit, ohne Lücken, mit grid-template-columns: 1fr 2fr. Wie breit ist die erste Spalte?",
+        "ru": "Сетка шириной 600px без промежутков и grid-template-columns: 1fr 2fr. Какова ширина первой колонки?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "200px"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "300px"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "400px"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "100px"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which rule hides an element and also frees the space it took?",
+        "uk": "Яке правило ховає елемент і водночас звільняє його місце?",
+        "de": "Welche Regel blendet ein Element aus und gibt auch seinen Platz frei?",
+        "ru": "Какое правило прячет элемент и заодно освобождает его место?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "transform: scale(0)"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "opacity: 0"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "visibility: hidden"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "display: none"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is --accent in the line --accent: #5b08a7;?",
+        "uk": "Що таке --accent у рядку --accent: #5b08a7;?",
+        "de": "Was ist --accent in der Zeile --accent: #5b08a7;?",
+        "ru": "Что такое --accent в строке --accent: #5b08a7;?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A custom property, also called a CSS variable",
+            "uk": "Власна властивість, або CSS-змінна",
+            "de": "Eine eigene Eigenschaft, auch CSS-Variable genannt",
+            "ru": "Пользовательское свойство, или CSS-переменная"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A trick that works only in old browsers",
+            "uk": "Трюк, що діє лише в старих браузерах",
+            "de": "Ein Trick, der nur in alten Browsern wirkt",
+            "ru": "Трюк, который работает только в старых браузерах"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A comment that browsers skip",
+            "uk": "Коментар, який браузер пропускає",
+            "de": "Ein Kommentar, den der Browser überspringt",
+            "ru": "Комментарий, который браузер пропускает"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A mistake: names cannot start with dashes",
+            "uk": "Помилка: назва не може починатися з дефісів",
+            "de": "Ein Fehler: Namen dürfen nicht mit Strichen beginnen",
+            "ru": "Ошибка: имя не может начинаться с дефисов"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

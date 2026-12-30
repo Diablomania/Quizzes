@@ -1,0 +1,479 @@
+{
+  "id": "31cfedcc-7109-5696-baef-e91eb8fa3cd0",
+  "title": {
+    "en": "Computer basics",
+    "uk": "Основи комп'ютера",
+    "de": "Computer-Grundlagen",
+    "ru": "Основы компьютера"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "What is inside the box and what each part does. A good first quiz, no experience needed.",
+    "uk": "Що всередині корпусу і за що відповідає кожна деталь. Гарний перший тест, досвід не потрібен.",
+    "de": "Was im Gehäuse steckt und was jedes Teil macht. Ein guter Einstieg, ganz ohne Vorwissen.",
+    "ru": "Что внутри корпуса и за что отвечает каждая деталь. Хороший первый тест, опыт не нужен."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Beginner",
+        "uk": "Новачок",
+        "de": "Einsteiger",
+        "ru": "Новичок"
+      },
+      "text": {
+        "en": "A good start: now you know what to read about next.",
+        "uk": "Гарний початок: тепер відомо, про що читати далі.",
+        "de": "Ein guter Anfang: Jetzt weißt du, worüber du als Nächstes lesen kannst.",
+        "ru": "Хорошее начало: теперь понятно, о чём читать дальше."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Confident",
+        "uk": "Впевнений рівень",
+        "de": "Sicher",
+        "ru": "Уверенный уровень"
+      },
+      "text": {
+        "en": "You know the basics. A few gaps are left, and they are easy to close.",
+        "uk": "Основи ти знаєш. Лишилося кілька прогалин, і їх легко закрити.",
+        "de": "Die Grundlagen sitzen. Ein paar Lücken sind noch da, und die sind schnell geschlossen.",
+        "ru": "Основы ты знаешь. Осталось несколько пробелов, и их легко закрыть."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Pro",
+        "uk": "Профі",
+        "de": "Profi",
+        "ru": "Профи"
+      },
+      "text": {
+        "en": "You could explain this topic to others.",
+        "uk": "Ти можеш пояснювати цю тему іншим.",
+        "de": "Du kannst dieses Thema anderen erklären.",
+        "ru": "Ты можешь объяснять эту тему другим."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What does RAM do?",
+        "uk": "Що робить оперативна пам'ять (RAM)?",
+        "de": "Was macht der Arbeitsspeicher (RAM)?",
+        "ru": "Что делает оперативная память (RAM)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Stores files permanently, even without power",
+            "uk": "Зберігає файли назавжди, навіть без живлення",
+            "de": "Er speichert Dateien dauerhaft, auch ohne Strom",
+            "ru": "Хранит файлы постоянно, даже без питания"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Draws the picture on the screen",
+            "uk": "Малює зображення на екрані",
+            "de": "Er zeichnet das Bild auf dem Bildschirm",
+            "ru": "Рисует изображение на экране"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Holds the data that running programs are using",
+            "uk": "Тримає дані, з якими працюють програми",
+            "de": "Er hält die Daten, mit denen Programme gerade arbeiten",
+            "ru": "Держит данные, с которыми работают программы"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Cools the processor",
+            "uk": "Охолоджує процесор",
+            "de": "Er kühlt den Prozessor",
+            "ru": "Охлаждает процессор"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many bits are in one byte?",
+        "uk": "Скільки бітів в одному байті?",
+        "de": "Wie viele Bits hat ein Byte?",
+        "ru": "Сколько битов в одном байте?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "8"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "10"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "16"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these are input devices?",
+        "uk": "Що з цього є пристроями введення?",
+        "de": "Was davon sind Eingabegeräte?",
+        "ru": "Что из этого устройства ввода?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Printer",
+            "uk": "Принтер",
+            "de": "Drucker",
+            "ru": "Принтер"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Monitor",
+            "uk": "Монітор",
+            "de": "Monitor",
+            "ru": "Монитор"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Keyboard",
+            "uk": "Клавіатура",
+            "de": "Tastatur",
+            "ru": "Клавиатура"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Microphone",
+            "uk": "Мікрофон",
+            "de": "Mikrofon",
+            "ru": "Микрофон"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Why is an SSD usually faster than a hard disk drive?",
+        "uk": "Чому SSD зазвичай швидший за жорсткий диск?",
+        "de": "Warum ist eine SSD meist schneller als eine Festplatte?",
+        "ru": "Почему SSD обычно быстрее жёсткого диска?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "It has no moving parts",
+            "uk": "У ньому немає рухомих частин",
+            "de": "Sie hat keine beweglichen Teile",
+            "ru": "В нём нет движущихся частей"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "It stores only small files",
+            "uk": "Він зберігає лише малі файли",
+            "de": "Sie speichert nur kleine Dateien",
+            "ru": "Он хранит только маленькие файлы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It spins the disk faster",
+            "uk": "Він швидше обертає диск",
+            "de": "Sie dreht die Scheibe schneller",
+            "ru": "Он быстрее вращает диск"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It keeps all data in RAM",
+            "uk": "Він тримає всі дані в RAM",
+            "de": "Sie hält alle Daten im RAM",
+            "ru": "Он держит все данные в RAM"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is binary 1010 in decimal?",
+        "uk": "Скільки буде двійкове 1010 у десятковій системі?",
+        "de": "Was ist die Binärzahl 1010 im Dezimalsystem?",
+        "ru": "Чему равно двоичное 1010 в десятичной системе?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "5"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "10"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "20"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these are operating systems?",
+        "uk": "Що з цього є операційними системами?",
+        "de": "Was davon sind Betriebssysteme?",
+        "ru": "Что из этого операционные системы?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Linux"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Android"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Microsoft Excel"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Google Chrome"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does UEFI (or BIOS) do?",
+        "uk": "Що робить UEFI (або BIOS)?",
+        "de": "Was macht UEFI (oder das BIOS)?",
+        "ru": "Что делает UEFI (или BIOS)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Protects the computer from viruses while you work",
+            "uk": "Захищає комп'ютер від вірусів під час роботи",
+            "de": "Es schützt den Computer bei der Arbeit vor Viren",
+            "ru": "Защищает компьютер от вирусов во время работы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Starts the hardware and loads the operating system",
+            "uk": "Запускає обладнання й завантажує операційну систему",
+            "de": "Es startet die Hardware und lädt das Betriebssystem",
+            "ru": "Запускает оборудование и загружает операционную систему"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Connects the computer to the internet",
+            "uk": "Під'єднує комп'ютер до інтернету",
+            "de": "Es verbindet den Computer mit dem Internet",
+            "ru": "Подключает компьютер к интернету"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Compresses files to save space",
+            "uk": "Стискає файли, щоб заощадити місце",
+            "de": "Es komprimiert Dateien, um Platz zu sparen",
+            "ru": "Сжимает файлы, чтобы сэкономить место"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does GPU stand for?",
+        "uk": "Як розшифровується GPU?",
+        "de": "Wofür steht GPU?",
+        "ru": "Как расшифровывается GPU?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "General program utility"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Graphical printing unit"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Graphics processing unit"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Global power unit"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which unit is the largest?",
+        "uk": "Яка одиниця найбільша?",
+        "de": "Welche Einheit ist die größte?",
+        "ru": "Какая единица самая большая?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Megabyte",
+            "uk": "Мегабайт",
+            "de": "Megabyte",
+            "ru": "Мегабайт"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Terabyte",
+            "uk": "Терабайт",
+            "de": "Terabyte",
+            "ru": "Терабайт"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Gigabyte",
+            "uk": "Гігабайт",
+            "de": "Gigabyte",
+            "ru": "Гигабайт"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Kilobyte",
+            "uk": "Кілобайт",
+            "de": "Kilobyte",
+            "ru": "Килобайт"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "You typed a text but did not save it, and the power went out. What happened to the data in RAM?",
+        "uk": "Текст набрано, але не збережено, і зникло світло. Що сталося з даними в RAM?",
+        "de": "Du hast einen Text getippt, nicht gespeichert, und der Strom fiel aus. Was ist mit den Daten im RAM passiert?",
+        "ru": "Текст набран, но не сохранён, и пропал свет. Что случилось с данными в RAM?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "It moved to the disk by itself",
+            "uk": "Самі перейшли на диск",
+            "de": "Sie wurden von selbst auf die Platte verschoben",
+            "ru": "Сами перешли на диск"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It was lost",
+            "uk": "Вони зникли",
+            "de": "Sie sind weg",
+            "ru": "Они пропали"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "It was sent to the cloud",
+            "uk": "Відправилися в хмару",
+            "de": "Sie wurden in die Cloud geschickt",
+            "ru": "Отправились в облако"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It waits in RAM until the next start",
+            "uk": "Чекають у RAM до наступного запуску",
+            "de": "Sie warten im RAM bis zum nächsten Start",
+            "ru": "Ждут в RAM до следующего запуска"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

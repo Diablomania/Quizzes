@@ -1,10 +1,10 @@
-import type { Metadata } from "next";
 import { Suspense } from "react";
 import { QuizPlayer } from "@/components/quiz-player";
 import { RowsSkeleton } from "@/components/skeleton";
 import { getQuiz } from "@/lib/data";
+import { pageTitle } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Quiz" };
+export const generateMetadata = pageTitle("nav.quizzes");
 
 export default function QuizPage({ params }: PageProps<"/quizzes/[id]">) {
   return (

@@ -1,0 +1,875 @@
+{
+  "id": "4fe94f2f-a664-5b2a-ad54-3952aa4b3924",
+  "title": {
+    "en": "How good is your English?",
+    "uk": "Яка в тебе англійська?",
+    "de": "Wie gut ist dein Englisch?",
+    "ru": "Какой у тебя английский?"
+  },
+  "subject": {
+    "en": "Languages",
+    "uk": "Мови",
+    "de": "Sprachen",
+    "ru": "Языки"
+  },
+  "about": {
+    "en": "25 tasks from simple to hard. At the end you get your level from A1 to C1.",
+    "uk": "25 завдань від простих до складних. Наприкінці дізнаєшся свій рівень від A1 до C1.",
+    "de": "25 Aufgaben von leicht bis schwer. Am Ende erfährst du dein Niveau von A1 bis C1.",
+    "ru": "25 заданий от простых до сложных. В конце узнаешь свой уровень от A1 до C1."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Just starting",
+        "uk": "Лише початок",
+        "de": "Ganz am Anfang",
+        "ru": "Самое начало"
+      },
+      "text": {
+        "en": "The first words are still ahead. Songs and short videos are a good way in.",
+        "uk": "Перші слова ще попереду. Гарний старт: пісні й короткі відео.",
+        "de": "Die ersten Wörter kommen noch. Lieder und kurze Videos sind ein guter Einstieg.",
+        "ru": "Первые слова ещё впереди. Хороший старт: песни и короткие видео."
+      }
+    },
+    {
+      "min": 12,
+      "title": {
+        "en": "A1"
+      },
+      "text": {
+        "en": "You understand simple phrases and can talk about yourself. Next step: the past simple.",
+        "uk": "Ти розумієш прості фрази й можеш розповісти про себе. Далі: Past Simple.",
+        "de": "Du verstehst einfache Sätze und kannst über dich sprechen. Als Nächstes: Past Simple.",
+        "ru": "Ты понимаешь простые фразы и можешь рассказать о себе. Дальше: Past Simple."
+      }
+    },
+    {
+      "min": 30,
+      "title": {
+        "en": "A2"
+      },
+      "text": {
+        "en": "You manage on a trip and in a short talk. Next step: conditionals and the passive.",
+        "uk": "Ти впораєшся в подорожі та в короткій розмові. Далі: умовні речення й пасив.",
+        "de": "Du kommst auf Reisen und in kurzen Gesprächen zurecht. Als Nächstes: Bedingungssätze und Passiv.",
+        "ru": "Ты справишься в поездке и в коротком разговоре. Дальше: условные предложения и пассив."
+      }
+    },
+    {
+      "min": 50,
+      "title": {
+        "en": "B1"
+      },
+      "text": {
+        "en": "You can hold a conversation and follow the main points of a film. Time to read in English.",
+        "uk": "Ти підтримаєш розмову й зрозумієш головне у фільмі. Час читати англійською.",
+        "de": "Du kannst ein Gespräch führen und verstehst das Wichtigste in einem Film. Zeit, auf Englisch zu lesen.",
+        "ru": "Ты поддержишь разговор и поймёшь главное в фильме. Пора читать на английском."
+      }
+    },
+    {
+      "min": 70,
+      "title": {
+        "en": "B2"
+      },
+      "text": {
+        "en": "You work, argue and joke in English. Series without subtitles are no problem.",
+        "uk": "Ти працюєш, сперечаєшся й жартуєш англійською. Серіали без субтитрів не проблема.",
+        "de": "Du arbeitest, diskutierst und scherzt auf Englisch. Serien ohne Untertitel sind kein Problem.",
+        "ru": "Ты работаешь, споришь и шутишь на английском. Сериалы без субтитров не проблема."
+      }
+    },
+    {
+      "min": 90,
+      "title": {
+        "en": "C1"
+      },
+      "text": {
+        "en": "You notice nuances that many native speakers miss. Excellent!",
+        "uk": "Ти помічаєш нюанси, які пропускає багато носіїв мови. Чудово!",
+        "de": "Du bemerkst Nuancen, die vielen Muttersprachlern entgehen. Ausgezeichnet!",
+        "ru": "Ты замечаешь нюансы, которые упускают многие носители языка. Отлично!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "She ___ from Canada."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "be"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "am"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "are"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "is"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "I ___ coffee every morning."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "drink"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "drinking"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "am drink"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "drinks"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "There are ___ apples on the table."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "an"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "some"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "any"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "a"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "___ you like music?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Do"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Are"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Is"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Does"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "This is my brother. ___ name is Tom."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "His"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Him"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "He"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Her"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "We ___ to the cinema yesterday."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "went"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "gone"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "go"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "have gone"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "This book is ___ than that one."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "interestinger"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "the more interesting"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "more interesting"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "most interesting"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "I have lived here ___ 2015."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "for"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "since"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "during"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "from"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Look! It ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "rains"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "is raining"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "raining"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "rain"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "You ___ smoke here. It is not allowed."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "don't have to"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "might not"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "mustn't"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "needn't"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "If it rains, we ___ at home."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "had stayed"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "stayed"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "would stay"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "will stay"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The bridge ___ in 1932."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "has been built"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "was built"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "built"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "is built"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "He told me that he ___ tired."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "be"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "being"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "was"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "been"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "I'm looking forward to ___ you."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "seen"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "saw"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "seeing"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "see"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "She is the woman ___ car was stolen."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "who"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "which"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "whose"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "who's"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "By the time we arrived, the film ___."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "had started"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "starts"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "has started"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "would start"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "I wish I ___ more time yesterday."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "had had"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "have had"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "have"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "would have"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "He is not used to ___ up so early."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "get"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "have got"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "getting"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "got"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Hardly ___ the door when the phone rang."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "did I opened"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "I opened"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "I had opened"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "had I opened"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The meeting was put ___ until Friday."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "up"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "off"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "out"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "down"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Not only ___ late, but he also forgot the documents."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "was he"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "he is"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "did he"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "he was"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "It's high time we ___ a decision."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "make"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "have made"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "made"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "will make"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "She insisted that he ___ immediately."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "be told"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "being told"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "told"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "to be told"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The new rules will come into ___ next month."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "effort"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "affect"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "effect"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "result"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "I'd rather you ___ anyone about this."
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "didn't tell"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "won't tell"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "don't tell"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "not tell"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

@@ -3,6 +3,7 @@
 import { useState, useTransition } from "react";
 import { deleteUser, updateUser } from "@/actions/users";
 import { DeleteButton } from "./delete-button";
+import { useT } from "./i18n";
 import { LocalDate } from "./local-date";
 import { useToast } from "./toast";
 import type { UserRow } from "@/lib/types";
@@ -12,6 +13,7 @@ export function UserRowForm({ user, isMe }: { user: UserRow; isMe: boolean }) {
   const [role, setRole] = useState(user.role);
   const [pending, startTransition] = useTransition();
   const toast = useToast();
+  const t = useT();
   const changed = name.trim() !== user.name || role !== user.role;
 
   function save(event: React.SubmitEvent<HTMLFormElement>) {
@@ -19,9 +21,9 @@ export function UserRowForm({ user, isMe }: { user: UserRow; isMe: boolean }) {
     startTransition(async () => {
       try {
         const result = await updateUser(user.id, name, role);
-        toast(result.ok ? "User saved" : result.error, !result.ok);
+        toast(t(result.ok ? "users.saved" : result.error), !result.ok);
       } catch {
-        toast("No connection. The change was not saved.", true);
+        toast(t("error.offline"), true);
       }
     });
   }
@@ -31,7 +33,7 @@ export function UserRowForm({ user, isMe }: { user: UserRow; isMe: boolean }) {
       <form onSubmit={save} className="flex flex-wrap items-center gap-2">
         <input
           className="field flex-1 basis-44"
-          aria-label={`Name of ${user.email}`}
+          aria-label={t("users.name.label", { email: user.email })}
           required
           maxLength={55}
           value={name}
@@ -39,31 +41,31 @@ export function UserRowForm({ user, isMe }: { user: UserRow; isMe: boolean }) {
         />
         <select
           className="field w-auto"
-          aria-label={`Role of ${user.email}`}
+          aria-label={t("users.role.label", { email: user.email })}
           value={role}
           disabled={isMe}
           onChange={(event) => setRole(event.target.value as UserRow["role"])}
         >
-          <option value="user">Player</option>
-          <option value="admin">Admin</option>
+          <option value="user">{t("users.player")}</option>
+          <option value="admin">{t("users.admin")}</option>
         </select>
         <button className="btn btn-primary" disabled={!changed || pending}>
-          {pending ? "Saving…" : "Save"}
+          {t(pending ? "users.saving" : "users.save")}
         </button>
         {isMe ? (
-          <span className="btn text-muted">You</span>
+          <span className="btn text-muted">{t("users.you")}</span>
         ) : (
           <DeleteButton
-            label={`Delete ${user.email}`}
-            question={`Delete ${user.name}?`}
-            consequence={`${user.email} will lose access, and their results will be deleted. This cannot be undone.`}
-            done="User deleted"
+            label={t("list.delete.label", { title: user.email })}
+            question={t("users.delete.question", { name: user.name })}
+            consequence={t("users.delete.text", { email: user.email })}
+            done={t("users.deleted")}
             action={() => deleteUser(user.id)}
           />
         )}
       </form>
       <p className="mt-1 text-muted wrap-break-word">
-        {user.email}, joined <LocalDate value={user.created_at} />
+        {t("users.joined", { email: user.email })} <LocalDate value={user.created_at} />
       </p>
     </li>
   );

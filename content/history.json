@@ -1,0 +1,506 @@
+{
+  "id": "966f8632-a64b-53fe-b1f1-5a3ab02cc6d9",
+  "title": {
+    "en": "Is history your thing?",
+    "uk": "Чи дружиш ти з історією?",
+    "de": "Bist du ein Geschichtsprofi?",
+    "ru": "Дружишь ли ты с историей?"
+  },
+  "subject": {
+    "en": "World and history",
+    "uk": "Світ та історія",
+    "de": "Welt und Geschichte",
+    "ru": "Мир и история"
+  },
+  "about": {
+    "en": "From the pyramids to the Berlin Wall in ten questions.",
+    "uk": "Від пірамід до Берлінського муру за десять питань.",
+    "de": "Von den Pyramiden bis zur Berliner Mauer in zehn Fragen.",
+    "ru": "От пирамид до Берлинской стены за десять вопросов."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Time tourist",
+        "uk": "Турист у часі",
+        "de": "Zeittourist",
+        "ru": "Турист во времени"
+      },
+      "text": {
+        "en": "You have only just stepped into the time machine. A good documentary is the best next stop.",
+        "uk": "Твоя машина часу щойно рушила. Найкраща наступна зупинка: гарний документальний фільм.",
+        "de": "Du bist gerade erst in die Zeitmaschine gestiegen. Der beste nächste Halt: eine gute Doku.",
+        "ru": "Твоя машина времени только тронулась. Лучшая следующая остановка: хороший документальный фильм."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Explorer",
+        "uk": "Дослідник",
+        "de": "Entdecker",
+        "ru": "Исследователь"
+      },
+      "text": {
+        "en": "You know the main dates and people. Now look for the links between them.",
+        "uk": "Ти знаєш головні дати й постаті. Тепер шукай зв'язки між ними.",
+        "de": "Du kennst die wichtigsten Daten und Personen. Such jetzt nach den Zusammenhängen.",
+        "ru": "Ты знаешь главные даты и фигуры. Теперь ищи связи между ними."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Chronicler",
+        "uk": "Літописець",
+        "de": "Chronist",
+        "ru": "Летописец"
+      },
+      "text": {
+        "en": "You could lead tours through the centuries.",
+        "uk": "Тобі можна довірити екскурсії крізь століття.",
+        "de": "Du könntest Führungen durch die Jahrhunderte geben.",
+        "ru": "Тебе можно доверить экскурсии сквозь века."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Who built the pyramids of Giza?",
+        "uk": "Хто збудував піраміди в Гізі?",
+        "de": "Wer baute die Pyramiden von Gizeh?",
+        "ru": "Кто построил пирамиды в Гизе?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The ancient Egyptians",
+            "uk": "Давні єгиптяни",
+            "de": "Die alten Ägypter",
+            "ru": "Древние египтяне"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The Romans",
+            "uk": "Римляни",
+            "de": "Die Römer",
+            "ru": "Римляне"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The ancient Greeks",
+            "uk": "Давні греки",
+            "de": "Die alten Griechen",
+            "ru": "Древние греки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The Aztecs",
+            "uk": "Ацтеки",
+            "de": "Die Azteken",
+            "ru": "Ацтеки"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In which year did the Berlin Wall fall?",
+        "uk": "У якому році впав Берлінський мур?",
+        "de": "In welchem Jahr fiel die Berliner Mauer?",
+        "ru": "В каком году пала Берлинская стена?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1985"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1989"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1991"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1993"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which city did Vesuvius bury in the year 79?",
+        "uk": "Яке місто поховав Везувій 79 року?",
+        "de": "Welche Stadt begrub der Vesuv im Jahr 79?",
+        "ru": "Какой город похоронил Везувий в 79 году?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Pompeii",
+            "uk": "Помпеї",
+            "de": "Pompeji",
+            "ru": "Помпеи"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Carthage",
+            "uk": "Карфаген",
+            "de": "Karthago",
+            "ru": "Карфаген"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Troy",
+            "uk": "Троя",
+            "de": "Troja",
+            "ru": "Троя"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Sparta",
+            "uk": "Спарта",
+            "de": "Sparta",
+            "ru": "Спарта"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Who started printing books with movable metal type in Europe around 1450?",
+        "uk": "Хто близько 1450 року почав друкувати книжки в Європі рухомими металевими літерами?",
+        "de": "Wer begann um 1450 in Europa, Bücher mit beweglichen Metalllettern zu drucken?",
+        "ru": "Кто около 1450 года начал печатать книги в Европе подвижными металлическими литерами?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Isaac Newton",
+            "uk": "Ісаак Ньютон",
+            "de": "Isaac Newton",
+            "ru": "Исаак Ньютон"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Galileo Galilei",
+            "uk": "Галілео Галілей",
+            "de": "Galileo Galilei",
+            "ru": "Галилео Галилей"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Johannes Gutenberg",
+            "uk": "Йоганн Гутенберг",
+            "de": "Johannes Gutenberg",
+            "ru": "Иоганн Гутенберг"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Leonardo da Vinci",
+            "uk": "Леонардо да Вінчі",
+            "de": "Leonardo da Vinci",
+            "ru": "Леонардо да Винчи"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In which year did the Second World War end?",
+        "uk": "У якому році закінчилася Друга світова війна?",
+        "de": "In welchem Jahr endete der Zweite Weltkrieg?",
+        "ru": "В каком году закончилась Вторая мировая война?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1939"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1943"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1945"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1950"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these men were Roman emperors?",
+        "uk": "Хто з них був римським імператором?",
+        "de": "Wer von ihnen war römischer Kaiser?",
+        "ru": "Кто из них был римским императором?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Augustus",
+            "uk": "Август",
+            "de": "Augustus",
+            "ru": "Август"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Alexander the Great",
+            "uk": "Александр Македонський",
+            "de": "Alexander der Große",
+            "ru": "Александр Македонский"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Nero",
+            "uk": "Нерон",
+            "de": "Nero",
+            "ru": "Нерон"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Pericles",
+            "uk": "Перікл",
+            "de": "Perikles",
+            "ru": "Перикл"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In which country did the Renaissance begin?",
+        "uk": "У якій країні почався Ренесанс?",
+        "de": "In welchem Land begann die Renaissance?",
+        "ru": "В какой стране начался Ренессанс?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Poland",
+            "uk": "Польща",
+            "de": "Polen",
+            "ru": "Польша"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "England",
+            "uk": "Англія",
+            "de": "England",
+            "ru": "Англия"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Italy",
+            "uk": "Італія",
+            "de": "Italien",
+            "ru": "Италия"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Spain",
+            "uk": "Іспанія",
+            "de": "Spanien",
+            "ru": "Испания"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which famous ship sank in 1912?",
+        "uk": "Який відомий корабель затонув 1912 року?",
+        "de": "Welches berühmte Schiff sank 1912?",
+        "ru": "Какой знаменитый корабль затонул в 1912 году?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Bismarck",
+            "uk": "«Бісмарк»",
+            "de": "Bismarck",
+            "ru": "«Бисмарк»"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Titanic",
+            "uk": "«Титанік»",
+            "de": "Titanic",
+            "ru": "«Титаник»"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Lusitania",
+            "uk": "«Лузитанія»",
+            "de": "Lusitania",
+            "ru": "«Лузитания»"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Santa Maria",
+            "uk": "«Санта-Марія»",
+            "de": "Santa Maria",
+            "ru": "«Санта-Мария»"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Where were the first modern Olympic Games held in 1896?",
+        "uk": "Де відбулися перші сучасні Олімпійські ігри 1896 року?",
+        "de": "Wo fanden 1896 die ersten Olympischen Spiele der Neuzeit statt?",
+        "ru": "Где прошли первые современные Олимпийские игры 1896 года?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Paris",
+            "uk": "Париж",
+            "de": "Paris",
+            "ru": "Париж"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Rome",
+            "uk": "Рим",
+            "de": "Rom",
+            "ru": "Рим"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Athens",
+            "uk": "Афіни",
+            "de": "Athen",
+            "ru": "Афины"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "London",
+            "uk": "Лондон",
+            "de": "London",
+            "ru": "Лондон"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What did the Vikings use to cross the seas?",
+        "uk": "На чому вікінги перетинали моря?",
+        "de": "Womit überquerten die Wikinger die Meere?",
+        "ru": "На чём викинги пересекали моря?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Galleons",
+            "uk": "На галеонах",
+            "de": "Mit Galeonen",
+            "ru": "На галеонах"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Rafts",
+            "uk": "На плотах",
+            "de": "Mit Flößen",
+            "ru": "На плотах"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Longships",
+            "uk": "На драккарах",
+            "de": "Mit Langschiffen",
+            "ru": "На драккарах"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Steamships",
+            "uk": "На пароплавах",
+            "de": "Mit Dampfschiffen",
+            "ru": "На пароходах"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

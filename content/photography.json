@@ -1,0 +1,494 @@
+{
+  "id": "c8eff2ba-03ff-5c43-9d82-ccb5d4608775",
+  "title": {
+    "en": "Photography: auto mode or pro?",
+    "uk": "Фотографія: автоматичний режим чи профі?",
+    "de": "Fotografie: Automatik oder Profi?",
+    "ru": "Фотография: автоматический режим или профи?"
+  },
+  "subject": {
+    "en": "Hobbies",
+    "uk": "Захоплення",
+    "de": "Hobbys",
+    "ru": "Увлечения"
+  },
+  "about": {
+    "en": "Aperture, shutter speed, ISO and light.",
+    "uk": "Діафрагма, витримка, ISO та світло.",
+    "de": "Blende, Belichtungszeit, ISO und Licht.",
+    "ru": "Диафрагма, выдержка, ISO и свет."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Auto mode",
+        "uk": "Автоматичний режим",
+        "de": "Automatikmodus",
+        "ru": "Автоматический режим"
+      },
+      "text": {
+        "en": "You press the button, the camera does the rest. Try changing just the aperture.",
+        "uk": "Ти натискаєш кнопку, решту робить камера. Спробуй змінити хоча б діафрагму.",
+        "de": "Du drückst ab, den Rest macht die Kamera. Verändere doch mal nur die Blende.",
+        "ru": "Ты нажимаешь кнопку, остальное делает камера. Попробуй поменять хотя бы диафрагму."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Enthusiast",
+        "uk": "Фотолюбитель",
+        "de": "Ambitionierter Hobbyfotograf",
+        "ru": "Фотолюбитель"
+      },
+      "text": {
+        "en": "You know what the settings do and choose them on purpose.",
+        "uk": "Ти знаєш, що роблять налаштування, і обираєш їх свідомо.",
+        "de": "Du weißt, was die Einstellungen bewirken, und wählst sie bewusst.",
+        "ru": "Ты знаешь, что делают настройки, и выбираешь их осознанно."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Pro",
+        "uk": "Профі",
+        "de": "Profi",
+        "ru": "Профи"
+      },
+      "text": {
+        "en": "You see the light before you raise the camera.",
+        "uk": "Ти бачиш світло раніше, ніж піднімаєш камеру.",
+        "de": "Du siehst das Licht, bevor du die Kamera hebst.",
+        "ru": "Ты видишь свет раньше, чем поднимаешь камеру."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Which aperture lets in the most light?",
+        "uk": "За якої діафрагми світла потрапляє найбільше?",
+        "de": "Bei welcher Blende fällt am meisten Licht ein?",
+        "ru": "При какой диафрагме света попадает больше всего?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "f/4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "f/8"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "f/16"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "f/1.8"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which shutter speed freezes a fast movement?",
+        "uk": "Яка витримка заморозить швидкий рух?",
+        "de": "Welche Belichtungszeit friert eine schnelle Bewegung ein?",
+        "ru": "Какая выдержка заморозит быстрое движение?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1/10 s"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1 s"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1/1000 s"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1/30 s"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What do you get when the ISO is very high?",
+        "uk": "Що дає дуже високе ISO?",
+        "de": "Was bekommst du bei sehr hohem ISO?",
+        "ru": "Что даёт очень высокое ISO?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A smaller picture",
+            "uk": "Менше зображення",
+            "de": "Ein kleineres Bild",
+            "ru": "Изображение меньшего размера"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "More noise",
+            "uk": "Більше шуму",
+            "de": "Mehr Rauschen",
+            "ru": "Больше шума"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Black and white photos",
+            "uk": "Чорно-білі фото",
+            "de": "Schwarz-Weiß-Fotos",
+            "ru": "Чёрно-белые фото"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A wider view",
+            "uk": "Ширший кут огляду",
+            "de": "Einen größeren Bildwinkel",
+            "ru": "Более широкий угол обзора"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How do you blur the background behind a portrait?",
+        "uk": "Як розмити тло за портретом?",
+        "de": "Wie bekommst du bei einem Porträt einen unscharfen Hintergrund?",
+        "ru": "Как размыть фон за портретом?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Raise the ISO",
+            "uk": "Підняти ISO",
+            "de": "ISO erhöhen",
+            "ru": "Поднять ISO"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Open the aperture wide",
+            "uk": "Широко відкрити діафрагму",
+            "de": "Blende weit öffnen",
+            "ru": "Широко открыть диафрагму"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Turn on the flash",
+            "uk": "Увімкнути спалах",
+            "de": "Blitz einschalten",
+            "ru": "Включить вспышку"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Close the aperture",
+            "uk": "Закрити діафрагму",
+            "de": "Blende schließen",
+            "ru": "Закрыть диафрагму"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "When is the golden hour?",
+        "uk": "Коли буває золота година?",
+        "de": "Wann ist die goldene Stunde?",
+        "ru": "Когда бывает золотой час?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "At midnight",
+            "uk": "Опівночі",
+            "de": "Um Mitternacht",
+            "ru": "В полночь"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "At noon",
+            "uk": "Опівдні",
+            "de": "Mittags",
+            "ru": "В полдень"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Right after the rain",
+            "uk": "Одразу після дощу",
+            "de": "Direkt nach dem Regen",
+            "ru": "Сразу после дождя"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Just after sunrise and just before sunset",
+            "uk": "Одразу після сходу і перед заходом сонця",
+            "de": "Kurz nach Sonnenaufgang und kurz vor Sonnenuntergang",
+            "ru": "Сразу после восхода и перед закатом солнца"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does the rule of thirds advise?",
+        "uk": "Що радить правило третин?",
+        "de": "Was rät die Drittelregel?",
+        "ru": "Что советует правило третей?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Stand three metres away",
+            "uk": "Стояти за три метри",
+            "de": "Drei Meter Abstand halten",
+            "ru": "Стоять в трёх метрах"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Use only three colours",
+            "uk": "Використовувати лише три кольори",
+            "de": "Nur drei Farben verwenden",
+            "ru": "Использовать только три цвета"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Take three photos of everything",
+            "uk": "Робити три знімки всього",
+            "de": "Von allem drei Fotos machen",
+            "ru": "Делать три снимка всего"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Place the subject off the centre",
+            "uk": "Розмістити об'єкт не в центрі",
+            "de": "Das Motiv neben die Mitte setzen",
+            "ru": "Разместить объект не в центре"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is true about RAW compared with JPEG?",
+        "uk": "Що правда про RAW порівняно з JPEG?",
+        "de": "Was stimmt für RAW im Vergleich zu JPEG?",
+        "ru": "Что верно о RAW по сравнению с JPEG?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The photos are always sharper",
+            "uk": "Фото завжди різкіші",
+            "de": "Die Fotos sind immer schärfer",
+            "ru": "Фото всегда резче"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "The files are larger",
+            "uk": "Файли більші",
+            "de": "Die Dateien sind größer",
+            "ru": "Файлы больше"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "It opens in any app without conversion",
+            "uk": "Відкривається всюди без конвертації",
+            "de": "Es öffnet sich überall ohne Konvertierung",
+            "ru": "Открывается везде без конвертации"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "It keeps more data for editing",
+            "uk": "Зберігає більше даних для обробки",
+            "de": "Es behält mehr Daten für die Bearbeitung",
+            "ru": "Сохраняет больше данных для обработки"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does white balance correct?",
+        "uk": "Що виправляє баланс білого?",
+        "de": "Was korrigiert der Weißabgleich?",
+        "ru": "Что исправляет баланс белого?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A tilted horizon",
+            "uk": "Завалений горизонт",
+            "de": "Einen schiefen Horizont",
+            "ru": "Заваленный горизонт"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A colour tint from the light",
+            "uk": "Кольоровий відтінок від освітлення",
+            "de": "Einen Farbstich durch das Licht",
+            "ru": "Цветной оттенок от освещения"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Blur from a shaky hand",
+            "uk": "Змаз від тремтіння рук",
+            "de": "Verwacklungen",
+            "ru": "Смаз от дрожания рук"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Red eyes from the flash",
+            "uk": "Червоні очі від спалаху",
+            "de": "Rote Augen durch den Blitz",
+            "ru": "Красные глаза от вспышки"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which lens has the widest view on the same camera?",
+        "uk": "Який об'єктив на тій самій камері охопить найширший простір?",
+        "de": "Welches Objektiv hat an derselben Kamera den größten Bildwinkel?",
+        "ru": "Какой объектив на той же камере охватит самое широкое пространство?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "85 mm"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "16 mm"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "50 mm"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "200 mm"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "You open the aperture by one stop. What keeps the exposure the same?",
+        "uk": "Ти відкриваєш діафрагму на одну ступінь. Що збереже ту саму експозицію?",
+        "de": "Du öffnest die Blende um eine Stufe. Womit bleibt die Belichtung gleich?",
+        "ru": "Ты открываешь диафрагму на одну ступень. Что сохранит ту же экспозицию?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A shutter speed twice as fast",
+            "uk": "Удвічі коротша витримка",
+            "de": "Eine halb so lange Belichtungszeit",
+            "ru": "Вдвое более короткая выдержка"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A longer lens",
+            "uk": "Довший об'єктив",
+            "de": "Ein längeres Objektiv",
+            "ru": "Более длинный объектив"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Doubling the ISO",
+            "uk": "Удвічі більше ISO",
+            "de": "Ein doppelt so hoher ISO-Wert",
+            "ru": "Вдвое большее ISO"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A shutter speed twice as slow",
+            "uk": "Удвічі довша витримка",
+            "de": "Eine doppelt so lange Belichtungszeit",
+            "ru": "Вдвое более длинная выдержка"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

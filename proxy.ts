@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
+import { detectLang, isLang, LANG_COOKIE } from "@/lib/i18n/config";
 import { SUPABASE_KEY, SUPABASE_URL } from "@/lib/env";
 
 const GUEST_PAGES = ["/welcome", "/login", "/signup", "/forgot"];
@@ -12,6 +13,12 @@ export async function proxy(request: NextRequest) {
         "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY, then redeploy. See README.md.",
       { status: 503 },
     );
+  }
+
+  // First visit: take the language from the browser settings.
+  const isNewVisitor = !isLang(request.cookies.get(LANG_COOKIE)?.value);
+  if (isNewVisitor) {
+    request.cookies.set(LANG_COOKIE, detectLang(request.headers.get("accept-language")));
   }
 
   let response = NextResponse.next({ request });
@@ -30,6 +37,12 @@ export async function proxy(request: NextRequest) {
 
   const { data } = await supabase.auth.getClaims();
   const signedIn = Boolean(data?.claims);
+  if (isNewVisitor) {
+    response.cookies.set(LANG_COOKIE, request.cookies.get(LANG_COOKIE)!.value, {
+      maxAge: 60 * 60 * 24 * 365,
+      sameSite: "lax",
+    });
+  }
 
   // Form submissions check access themselves, only page views are redirected.
   if (request.method !== "GET") return response;

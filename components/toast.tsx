@@ -28,7 +28,7 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
         {toast && (
           <p
             key={toast.id}
-            className={`rounded-md px-4 py-3 font-semibold text-white ${toast.failed ? "bg-danger" : "bg-pass"}`}
+            className={`rounded-md px-4 py-3 font-semibold text-paper ${toast.failed ? "bg-danger" : "bg-pass"}`}
           >
             {toast.text}
           </p>

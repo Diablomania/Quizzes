@@ -1,0 +1,652 @@
+{
+  "id": "5c284e10-be78-5582-873f-be8adbf528c1",
+  "title": {
+    "en": "Frontend: junior, mid or senior?",
+    "uk": "Фронтенд: джун, мід чи сеньйор?",
+    "de": "Frontend: Junior, Mid oder Senior?",
+    "ru": "Фронтенд: джун, мид или сеньор?"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "15 questions of growing difficulty: markup, JavaScript, performance and security.",
+    "uk": "15 питань, що складнішають: верстка, JavaScript, швидкість і безпека.",
+    "de": "15 Fragen, die immer schwerer werden: Markup, JavaScript, Performance und Sicherheit.",
+    "ru": "15 вопросов по нарастающей: вёрстка, JavaScript, скорость и безопасность."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Trainee",
+        "uk": "Трейні",
+        "de": "Trainee",
+        "ru": "Трейни"
+      },
+      "text": {
+        "en": "A great time to build your first page. Everyone started here.",
+        "uk": "Саме час зверстати першу сторінку. Усі починали звідси.",
+        "de": "Die beste Zeit, um deine erste Seite zu bauen. Hier haben alle angefangen.",
+        "ru": "Самое время сверстать первую страницу. Все начинали отсюда."
+      }
+    },
+    {
+      "min": 22,
+      "title": {
+        "en": "Junior",
+        "uk": "Джун",
+        "de": "Junior",
+        "ru": "Джун"
+      },
+      "text": {
+        "en": "You know the basics and can finish a clear task. Dig deeper into how JavaScript works.",
+        "uk": "Ти знаєш основи й виконаєш зрозуміле завдання. Копай глибше, як працює JavaScript.",
+        "de": "Du kennst die Grundlagen und löst klare Aufgaben. Schau dir genauer an, wie JavaScript funktioniert.",
+        "ru": "Ты знаешь основы и выполнишь понятную задачу. Копай глубже, как работает JavaScript."
+      }
+    },
+    {
+      "min": 52,
+      "title": {
+        "en": "Mid-level",
+        "uk": "Мід",
+        "de": "Mid-Level",
+        "ru": "Мид"
+      },
+      "text": {
+        "en": "You build features on your own and understand why the code works. Next: performance and security.",
+        "uk": "Ти самостійно робиш фічі й розумієш, чому код працює. Далі: швидкість і безпека.",
+        "de": "Du baust Features selbstständig und verstehst, warum der Code funktioniert. Als Nächstes: Performance und Sicherheit.",
+        "ru": "Ты самостоятельно делаешь фичи и понимаешь, почему код работает. Дальше: скорость и безопасность."
+      }
+    },
+    {
+      "min": 82,
+      "title": {
+        "en": "Senior",
+        "uk": "Сеньйор",
+        "de": "Senior",
+        "ru": "Сеньор"
+      },
+      "text": {
+        "en": "You see the whole picture: users, speed, risks. Time to teach others.",
+        "uk": "Ти бачиш усю картину: користувачів, швидкість, ризики. Час навчати інших.",
+        "de": "Du siehst das Ganze: Nutzer, Tempo, Risiken. Zeit, andere anzuleiten.",
+        "ru": "Ты видишь всю картину: пользователей, скорость, риски. Пора учить других."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Which tag connects a CSS file to a page?",
+        "uk": "Який тег підключає CSS-файл до сторінки?",
+        "de": "Welches Tag bindet eine CSS-Datei ein?",
+        "ru": "Какой тег подключает CSS-файл к странице?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "<css file=\"a.css\">"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "<script href=\"a.css\">"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "<style src=\"a.css\">"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "<link rel=\"stylesheet\" href=\"a.css\">"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What stops the browser from reloading the page when a form is submitted?",
+        "uk": "Що не дає браузеру перезавантажити сторінку під час надсилання форми?",
+        "de": "Was verhindert, dass der Browser beim Absenden eines Formulars die Seite neu lädt?",
+        "ru": "Что не даёт браузеру перезагрузить страницу при отправке формы?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "event.stopPropagation()"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "event.preventDefault()"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "window.stop()"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "form.reset()"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which array method returns a new array with only the matching items?",
+        "uk": "Який метод масиву повертає новий масив лише з потрібними елементами?",
+        "de": "Welche Array-Methode gibt ein neues Array nur mit den passenden Elementen zurück?",
+        "ru": "Какой метод массива возвращает новый массив только с подходящими элементами?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "find()"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "forEach()"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "push()"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "filter()"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does display: flex on a container do by default?",
+        "uk": "Що за замовчуванням робить display: flex на контейнері?",
+        "de": "Was macht display: flex auf einem Container standardmäßig?",
+        "ru": "Что по умолчанию делает display: flex на контейнере?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Puts its children in a row",
+            "uk": "Ставить дочірні елементи в ряд",
+            "de": "Ordnet die Kinder in einer Reihe an",
+            "ru": "Ставит дочерние элементы в ряд"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Puts its children in a column",
+            "uk": "Ставить дочірні елементи в колонку",
+            "de": "Ordnet die Kinder in einer Spalte an",
+            "ru": "Ставит дочерние элементы в колонку"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Hides what does not fit",
+            "uk": "Ховає те, що не вміщається",
+            "de": "Blendet aus, was nicht hineinpasst",
+            "ru": "Прячет то, что не помещается"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Stretches the text to full width",
+            "uk": "Розтягує текст на всю ширину",
+            "de": "Streckt den Text auf die volle Breite",
+            "ru": "Растягивает текст на всю ширину"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which status code means that the request succeeded?",
+        "uk": "Який код відповіді означає, що запит успішний?",
+        "de": "Welcher Statuscode bedeutet, dass die Anfrage erfolgreich war?",
+        "ru": "Какой код ответа означает, что запрос успешен?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "200"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "301"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "404"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "500"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does Promise.all do when one of the promises rejects?",
+        "uk": "Що зробить Promise.all, якщо один із промісів відхилено?",
+        "de": "Was macht Promise.all, wenn eines der Promises fehlschlägt?",
+        "ru": "Что сделает Promise.all, если один из промисов отклонён?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Rejects at once",
+            "uk": "Одразу відхиляється",
+            "de": "Schlägt sofort fehl",
+            "ru": "Сразу отклоняется"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Waits for all and returns null for it",
+            "uk": "Дочекається всіх і поверне для нього null",
+            "de": "Wartet auf alle und liefert dafür null",
+            "ru": "Дождётся всех и вернёт для него null"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Ignores the error",
+            "uk": "Проігнорує помилку",
+            "de": "Ignoriert den Fehler",
+            "ru": "Проигнорирует ошибку"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Starts the failed one again",
+            "uk": "Запустить невдалий ще раз",
+            "de": "Startet das fehlgeschlagene neu",
+            "ru": "Запустит неудачный ещё раз"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In what order are the numbers printed?\nconsole.log(1);\nsetTimeout(() => console.log(2));\nPromise.resolve().then(() => console.log(3));\nconsole.log(4);",
+        "uk": "У якому порядку виведуться числа?\nconsole.log(1);\nsetTimeout(() => console.log(2));\nPromise.resolve().then(() => console.log(3));\nconsole.log(4);",
+        "de": "In welcher Reihenfolge werden die Zahlen ausgegeben?\nconsole.log(1);\nsetTimeout(() => console.log(2));\nPromise.resolve().then(() => console.log(3));\nconsole.log(4);",
+        "ru": "В каком порядке выведутся числа?\nconsole.log(1);\nsetTimeout(() => console.log(2));\nPromise.resolve().then(() => console.log(3));\nconsole.log(4);"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1, 4, 3, 2"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1, 4, 2, 3"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1, 2, 3, 4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1, 3, 4, 2"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is a closure?",
+        "uk": "Що таке замикання?",
+        "de": "Was ist eine Closure?",
+        "ru": "Что такое замыкание?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A function that can be called only once",
+            "uk": "Функція, яку можна викликати лише раз",
+            "de": "Eine Funktion, die man nur einmal aufrufen kann",
+            "ru": "Функция, которую можно вызвать лишь раз"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A function that remembers the variables around it",
+            "uk": "Функція, що пам'ятає змінні навколо себе",
+            "de": "Eine Funktion, die sich die Variablen um sich herum merkt",
+            "ru": "Функция, которая помнит переменные вокруг себя"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The end of a block of code",
+            "uk": "Кінець блоку коду",
+            "de": "Das Ende eines Codeblocks",
+            "ru": "Конец блока кода"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A way to close a browser tab from code",
+            "uk": "Спосіб закрити вкладку браузера з коду",
+            "de": "Ein Weg, einen Browser-Tab per Code zu schließen",
+            "ru": "Способ закрыть вкладку браузера из кода"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A search box sends a request on every key press. What helps?",
+        "uk": "Поле пошуку надсилає запит на кожне натискання клавіші. Що допоможе?",
+        "de": "Ein Suchfeld schickt bei jedem Tastendruck eine Anfrage. Was hilft?",
+        "ru": "Поле поиска отправляет запрос на каждое нажатие клавиши. Что поможет?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Hoisting"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Debounce"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Polyfill"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Currying"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is the type of x in TypeScript: const x = [\"a\", \"b\"] as const?",
+        "uk": "Який тип має x у TypeScript: const x = [\"a\", \"b\"] as const?",
+        "de": "Welchen Typ hat x in TypeScript: const x = [\"a\", \"b\"] as const?",
+        "ru": "Какой тип у x в TypeScript: const x = [\"a\", \"b\"] as const?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "[\"a\", \"b\"][]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "readonly [\"a\", \"b\"]"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "readonly string[]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "string[]"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which Core Web Vital measures how much the page jumps while loading?",
+        "uk": "Який показник Core Web Vitals вимірює, як сильно стрибає сторінка під час завантаження?",
+        "de": "Welcher Core Web Vital misst, wie stark die Seite beim Laden springt?",
+        "ru": "Какой показатель Core Web Vitals измеряет, как сильно прыгает страница при загрузке?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "CLS"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "TTFB"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "LCP"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "INP"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does a strict Content-Security-Policy mainly protect from?",
+        "uk": "Від чого насамперед захищає сувора Content-Security-Policy?",
+        "de": "Wovor schützt eine strenge Content-Security-Policy vor allem?",
+        "ru": "От чего прежде всего защищает строгая Content-Security-Policy?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "XSS"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "DDoS"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Phishing"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "SQL injection"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Why is key={index} risky in a React list that can be sorted?",
+        "uk": "Чому key={index} ризикований у списку React, який можна сортувати?",
+        "de": "Warum ist key={index} in einer sortierbaren React-Liste riskant?",
+        "ru": "Почему key={index} рискован в списке React, который можно сортировать?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "React does not accept numbers as keys",
+            "uk": "React не приймає числа як ключі",
+            "de": "React akzeptiert keine Zahlen als Keys",
+            "ru": "React не принимает числа как ключи"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The state can stick to the wrong item",
+            "uk": "Стан може прилипнути не до того елемента",
+            "de": "Der State kann am falschen Element hängen bleiben",
+            "ru": "Состояние может прилипнуть не к тому элементу"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The list is rendered twice",
+            "uk": "Список рендериться двічі",
+            "de": "Die Liste wird doppelt gerendert",
+            "ru": "Список рендерится дважды"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The items lose their styles",
+            "uk": "Елементи втрачають стилі",
+            "de": "Die Elemente verlieren ihre Styles",
+            "ru": "Элементы теряют стили"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Animating which property makes the browser recalculate the layout?",
+        "uk": "Анімація якої властивості змушує браузер перераховувати розкладку?",
+        "de": "Bei welcher animierten Eigenschaft muss der Browser das Layout neu berechnen?",
+        "ru": "Анимация какого свойства заставляет браузер пересчитывать раскладку?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "transform"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "color"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "opacity"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "width"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The page looks ready, but on weak phones buttons react only after a few seconds. What helps most?",
+        "uk": "Сторінка вже видна, але на слабких телефонах кнопки оживають лише за кілька секунд. Що допоможе найбільше?",
+        "de": "Die Seite ist schon sichtbar, aber auf schwachen Handys reagieren die Buttons erst nach Sekunden. Was hilft am meisten?",
+        "ru": "Страница уже видна, но на слабых телефонах кнопки оживают лишь через несколько секунд. Что поможет больше всего?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Using a faster database",
+            "uk": "Взяти швидшу базу даних",
+            "de": "Eine schnellere Datenbank nutzen",
+            "ru": "Взять базу данных побыстрее"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Adding a loading animation",
+            "uk": "Додати анімацію завантаження",
+            "de": "Eine Ladeanimation einbauen",
+            "ru": "Добавить анимацию загрузки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Compressing the images better",
+            "uk": "Краще стиснути зображення",
+            "de": "Die Bilder stärker komprimieren",
+            "ru": "Лучше сжать картинки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Sending less JavaScript",
+            "uk": "Надсилати менше JavaScript",
+            "de": "Weniger JavaScript ausliefern",
+            "ru": "Отправлять меньше JavaScript"
+          },
+          "score": 3
+        }
+      ]
+    }
+  ]
+}

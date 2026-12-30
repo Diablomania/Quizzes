@@ -1,28 +1,33 @@
-/** Turns a Supabase error into a sentence for the person using the site. */
-export function explain(error: { code?: string; message: string }) {
+import type { Key } from "./i18n/translate";
+
+/** Turns a Supabase error into a text for the person using the site. */
+export function explain(error: { code?: string; message: string }): Key {
   switch (error.code) {
     case "42501":
     case "PGRST301":
     case "PGRST303":
-      return "You don't have access to this, or your session has ended. Sign in again.";
+      return "error.access";
+    case "42883":
+    case "PGRST202":
+      return "error.migration";
     case "invalid_credentials":
-      return "Wrong email or password.";
+      return "error.credentials";
     case "email_not_confirmed":
-      return "Confirm your email first: open the link we sent you.";
+      return "error.notConfirmed";
     case "user_already_exists":
     case "email_exists":
-      return "This email already has an account. Log in instead.";
+      return "error.exists";
     case "email_address_not_authorized":
     case "over_email_send_rate_limit":
-      return "The confirmation email could not be sent. The site owner needs to set up email in Supabase.";
+      return "error.emailSetup";
     case "over_request_rate_limit":
-      return "Too many attempts. Wait a minute and try again.";
+      return "error.tooMany";
     case "weak_password":
-      return "This password is too easy to guess. Choose a longer one.";
+      return "error.weakPassword";
     case "same_password":
-      return "This is your current password. Choose a different one.";
+      return "error.samePassword";
     default:
       console.error(error);
-      return "Something went wrong and nothing was saved. Try again.";
+      return "error.unknown";
   }
 }

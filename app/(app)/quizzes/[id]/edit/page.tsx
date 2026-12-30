@@ -1,16 +1,19 @@
-import type { Metadata } from "next";
 import { Suspense } from "react";
+import { T } from "@/components/i18n";
 import { QuizEditor } from "@/components/quiz-editor";
 import { RowsSkeleton } from "@/components/skeleton";
 import { requireAdmin } from "@/lib/auth";
 import { getQuizDraft } from "@/lib/data";
+import { pageTitle } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Edit quiz" };
+export const generateMetadata = pageTitle("edit.title");
 
 export default function EditQuizPage({ params }: PageProps<"/quizzes/[id]/edit">) {
   return (
     <>
-      <h1 className="mb-6 text-4xl">Edit quiz</h1>
+      <h1 className="mb-6 text-4xl">
+        <T k="edit.title" />
+      </h1>
       <Suspense fallback={<RowsSkeleton />}>
         <Editor params={params} />
       </Suspense>

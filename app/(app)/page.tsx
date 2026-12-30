@@ -2,16 +2,27 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { deleteQuiz } from "@/actions/quizzes";
 import { DeleteButton } from "@/components/delete-button";
+import { T } from "@/components/i18n";
+import { ImportButton } from "@/components/import-button";
 import { RowsSkeleton } from "@/components/skeleton";
+import { content } from "@/content";
 import { getProfile } from "@/lib/auth";
 import { getQuizzes } from "@/lib/data";
-import { plural } from "@/lib/format";
+import { findLevel, percent } from "@/lib/format";
+import { pick, type Lang } from "@/lib/i18n/config";
+import { getLang, getT, pageTitle } from "@/lib/i18n/server";
+import type { Translate } from "@/lib/i18n/translate";
+import type { QuizSummary } from "@/lib/types";
+
+export const generateMetadata = pageTitle("nav.quizzes");
 
 export default function QuizzesPage() {
   return (
     <>
       <div className="mb-6 flex min-h-11 flex-wrap items-center justify-between gap-3">
-        <h1 className="text-4xl">Quizzes</h1>
+        <h1 className="text-4xl">
+          <T k="nav.quizzes" />
+        </h1>
         <Suspense>
           <NewQuizLink />
         </Suspense>
@@ -28,69 +39,101 @@ async function NewQuizLink() {
   if (!isAdmin) return null;
   return (
     <Link href="/quizzes/new" className="btn btn-outline">
-      New quiz
+      <T k="list.new" />
     </Link>
   );
 }
 
 async function QuizList() {
-  const [{ isAdmin }, quizzes] = await Promise.all([getProfile(), getQuizzes()]);
+  const [{ isAdmin }, quizzes, lang, t] = await Promise.all([getProfile(), getQuizzes(), getLang(), getT()]);
+
+  const known = new Set(quizzes.map((quiz) => quiz.id));
+  const missing = isAdmin ? content.filter((quiz) => !known.has(quiz.id)).length : 0;
 
   if (!quizzes.length) {
     return (
-      <p className="sheet px-4 py-8 text-muted sm:px-6">
-        {isAdmin
-          ? "No quizzes yet. Create the first one with the New quiz button."
-          : "No quizzes yet. Come back a little later."}
-      </p>
+      <div className="sheet space-y-5 px-4 py-8 sm:px-6">
+        <p className="text-muted">{t(isAdmin ? "list.emptyAdmin" : "list.empty")}</p>
+        {missing > 0 && <ImportButton count={missing} primary />}
+      </div>
     );
   }
 
+  const groups = Map.groupBy(quizzes, (quiz) => pick(quiz.subject, lang) || t("list.other"));
+
   return (
-    <ul className="sheet divide-y divide-line">
-      {quizzes.map((quiz) => (
-        <li key={quiz.id} className="flex flex-col gap-4 px-4 py-5 sm:flex-row sm:items-center sm:px-6">
-          <div className="min-w-0 flex-1">
-            <h2 className="text-2xl wrap-break-word">
-              <Link href={`/quizzes/${quiz.id}`} className="hover:text-violet">
-                {quiz.title}
-              </Link>
-            </h2>
-            <p className="text-muted">
-              {quiz.question_count
-                ? `${quiz.subject ? `${quiz.subject}, ` : ""}${plural(quiz.question_count, "question")}`
-                : "Hidden from players until it has questions"}
-            </p>
-            {quiz.about && <p className="mt-1 line-clamp-2 max-w-prose">{quiz.about}</p>}
-            {quiz.best_score !== null && (
-              <p className="mt-1 font-semibold text-pass">
-                Your best: {quiz.best_score} of {quiz.best_max_score}
-              </p>
-            )}
-          </div>
-          <div className="flex flex-wrap items-center gap-1 sm:justify-end">
-            {quiz.question_count > 0 && (
-              <Link href={`/quizzes/${quiz.id}`} className="btn btn-primary mr-1" aria-label={`Take quiz: ${quiz.title}`}>
-                Take quiz
-              </Link>
-            )}
-            {isAdmin && (
-              <>
-                <Link href={`/quizzes/${quiz.id}/edit`} className="btn btn-quiet" aria-label={`Edit ${quiz.title}`}>
-                  Edit
-                </Link>
-                <DeleteButton
-                  label={`Delete ${quiz.title}`}
-                  question={`Delete “${quiz.title}”?`}
-                  consequence="Its questions and everyone's results for it will be deleted too. This cannot be undone."
-                  done="Quiz deleted"
-                  action={deleteQuiz.bind(null, quiz.id)}
-                />
-              </>
-            )}
-          </div>
-        </li>
+    <div className="space-y-10">
+      {[...groups].map(([subject, items]) => (
+        <section key={subject}>
+          <h2 className="mb-3 text-2xl text-muted">{subject}</h2>
+          <ul className="sheet divide-y divide-line">
+            {items.map((quiz) => (
+              <QuizRow key={quiz.id} quiz={quiz} isAdmin={isAdmin} lang={lang} t={t} />
+            ))}
+          </ul>
+        </section>
       ))}
-    </ul>
+      {missing > 0 && <ImportButton count={missing} primary={false} />}
+    </div>
   );
+}
+
+function QuizRow({ quiz, isAdmin, lang, t }: { quiz: QuizSummary; isAdmin: boolean; lang: Lang; t: Translate }) {
+  const title = pick(quiz.title, lang);
+  const about = pick(quiz.about, lang);
+  return (
+    <li className="flex flex-col gap-4 px-4 py-5 sm:flex-row sm:items-center sm:px-6">
+      <div className="min-w-0 flex-1">
+        <h3 className="text-2xl wrap-break-word">
+          <Link href={`/quizzes/${quiz.id}`} className="hover:text-violet">
+            {title}
+          </Link>
+        </h3>
+        {about && <p className="mt-1 line-clamp-2 max-w-prose">{about}</p>}
+        <p className="mt-1 text-muted">
+          {quiz.question_count ? t("list.count", { n: quiz.question_count }) : t("list.hidden")}
+        </p>
+        {quiz.best_score !== null && (
+          <p className="mt-1 font-semibold text-pass">{t("list.best", { score: bestResult(quiz, lang, t) })}</p>
+        )}
+      </div>
+      <div className="flex flex-wrap items-center gap-1 sm:justify-end">
+        {quiz.question_count > 0 && (
+          <Link
+            href={`/quizzes/${quiz.id}`}
+            className="btn btn-primary mr-1"
+            aria-label={t("list.take.label", { title })}
+          >
+            {t("list.take")}
+          </Link>
+        )}
+        {isAdmin && (
+          <>
+            <Link
+              href={`/quizzes/${quiz.id}/edit`}
+              className="btn btn-quiet max-sm:px-2"
+              aria-label={t("list.edit.label", { title })}
+            >
+              {t("list.edit")}
+            </Link>
+            <DeleteButton
+              label={t("list.delete.label", { title })}
+              question={t("list.delete.question", { title })}
+              consequence={t("list.delete.text")}
+              done={t("list.deleted")}
+              action={deleteQuiz.bind(null, quiz.id)}
+            />
+          </>
+        )}
+      </div>
+    </li>
+  );
+}
+
+/** "B2, 74%" for a quiz with levels, "7 of 10" for one without. */
+function bestResult(quiz: QuizSummary, lang: Lang, t: Translate) {
+  const [score, max] = [quiz.best_score ?? 0, quiz.best_max_score ?? 0];
+  const share = percent(score, max);
+  const level = findLevel(quiz.levels, share);
+  return level ? `${pick(level.title, lang)}, ${share}%` : t("quiz.score", { score, max });
 }

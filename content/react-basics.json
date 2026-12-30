@@ -1,0 +1,503 @@
+{
+  "id": "0ffba1f2-7424-5561-a82a-9461fb843668",
+  "title": {
+    "en": "React basics",
+    "uk": "Основи React",
+    "de": "React-Grundlagen",
+    "ru": "Основы React"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "Components, props, state and hooks.",
+    "uk": "Компоненти, пропси, стан і хуки.",
+    "de": "Komponenten, Props, State und Hooks.",
+    "ru": "Компоненты, пропсы, состояние и хуки."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Beginner",
+        "uk": "Новачок",
+        "de": "Einsteiger",
+        "ru": "Новичок"
+      },
+      "text": {
+        "en": "A good start: now you know what to read about next.",
+        "uk": "Гарний початок: тепер відомо, про що читати далі.",
+        "de": "Ein guter Anfang: Jetzt weißt du, worüber du als Nächstes lesen kannst.",
+        "ru": "Хорошее начало: теперь понятно, о чём читать дальше."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Confident",
+        "uk": "Впевнений рівень",
+        "de": "Sicher",
+        "ru": "Уверенный уровень"
+      },
+      "text": {
+        "en": "You know the basics. A few gaps are left, and they are easy to close.",
+        "uk": "Основи ти знаєш. Лишилося кілька прогалин, і їх легко закрити.",
+        "de": "Die Grundlagen sitzen. Ein paar Lücken sind noch da, und die sind schnell geschlossen.",
+        "ru": "Основы ты знаешь. Осталось несколько пробелов, и их легко закрыть."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Pro",
+        "uk": "Профі",
+        "de": "Profi",
+        "ru": "Профи"
+      },
+      "text": {
+        "en": "You could explain this topic to others.",
+        "uk": "Ти можеш пояснювати цю тему іншим.",
+        "de": "Du kannst dieses Thema anderen erklären.",
+        "ru": "Ты можешь объяснять эту тему другим."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What does useState return?",
+        "uk": "Що повертає useState?",
+        "de": "Was gibt useState zurück?",
+        "ru": "Что возвращает useState?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A promise with the new value",
+            "uk": "Проміс із новим значенням",
+            "de": "Ein Promise mit dem neuen Wert",
+            "ru": "Промис с новым значением"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Only the current value of the state",
+            "uk": "Лише поточне значення стану",
+            "de": "Nur den aktuellen Wert des States",
+            "ru": "Только текущее значение состояния"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "An object with get and set methods",
+            "uk": "Об'єкт із методами get і set",
+            "de": "Ein Objekt mit den Methoden get und set",
+            "ru": "Объект с методами get и set"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The current value and a function to change it",
+            "uk": "Поточне значення й функцію, щоб його змінити",
+            "de": "Den aktuellen Wert und eine Funktion, um ihn zu ändern",
+            "ru": "Текущее значение и функцию, чтобы его изменить"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Why does React ask for a key on list items?",
+        "uk": "Навіщо React просить key для елементів списку?",
+        "de": "Warum will React für Listenelemente einen key?",
+        "ru": "Зачем React просит key для элементов списка?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "To sort the list in alphabetical order",
+            "uk": "Щоб сортувати список за абеткою",
+            "de": "Um die Liste alphabetisch zu sortieren",
+            "ru": "Чтобы сортировать список по алфавиту"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "To let the user select items",
+            "uk": "Щоб користувач міг вибирати елементи",
+            "de": "Damit Nutzer Elemente auswählen können",
+            "ru": "Чтобы пользователь мог выбирать элементы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "To tell the items apart between renders",
+            "uk": "Щоб розрізняти елементи між рендерами",
+            "de": "Um die Elemente zwischen den Renderings zu unterscheiden",
+            "ru": "Чтобы различать элементы между рендерами"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "To give each item its own style",
+            "uk": "Щоб дати кожному елементу свій стиль",
+            "de": "Um jedem Element einen eigenen Stil zu geben",
+            "ru": "Чтобы дать каждому элементу свой стиль"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "When does an effect with an empty dependency array run?",
+        "uk": "Коли спрацьовує ефект із порожнім масивом залежностей?",
+        "de": "Wann läuft ein Effekt mit leerem Abhängigkeits-Array?",
+        "ru": "Когда срабатывает эффект с пустым массивом зависимостей?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Before the first render",
+            "uk": "Перед першим рендером",
+            "de": "Vor dem ersten Rendern",
+            "ru": "Перед первым рендером"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "After the component mounts",
+            "uk": "Після монтування компонента",
+            "de": "Nach dem Einhängen der Komponente",
+            "ru": "После монтирования компонента"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Each time a prop changes",
+            "uk": "Щоразу, коли змінюється проп",
+            "de": "Jedes Mal, wenn sich eine Prop ändert",
+            "ru": "Каждый раз, когда меняется проп"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "After every render",
+            "uk": "Після кожного рендеру",
+            "de": "Nach jedem Rendern",
+            "ru": "После каждого рендера"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What makes a component render again?",
+        "uk": "Через що компонент рендериться знову?",
+        "de": "Wodurch rendert eine Komponente erneut?",
+        "ru": "Из-за чего компонент рендерится снова?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The current value of its ref changes",
+            "uk": "Змінилося поточне значення рефа",
+            "de": "Der aktuelle Wert ihres Refs ändert sich",
+            "ru": "Изменилось текущее значение рефа"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Its state changes",
+            "uk": "Змінився його стан",
+            "de": "Ihr State ändert sich",
+            "ru": "Изменилось его состояние"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "A plain variable inside it changes",
+            "uk": "Змінилася звичайна змінна всередині",
+            "de": "Eine normale Variable darin ändert sich",
+            "ru": "Изменилась обычная переменная внутри"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Its parent renders again",
+            "uk": "Знову рендериться його батько",
+            "de": "Ihre Elternkomponente rendert erneut",
+            "ru": "Снова рендерится его родитель"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How does a parent component pass data to its child?",
+        "uk": "Як батьківський компонент передає дані дочірньому?",
+        "de": "Wie gibt eine Elternkomponente Daten an ihr Kind weiter?",
+        "ru": "Как родительский компонент передаёт данные дочернему?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Through props",
+            "uk": "Через пропси",
+            "de": "Über Props",
+            "ru": "Через пропсы"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Through the child's state",
+            "uk": "Через стан дочірнього",
+            "de": "Über den State des Kindes",
+            "ru": "Через состояние дочернего"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Through useEffect",
+            "uk": "Через useEffect",
+            "de": "Über useEffect",
+            "ru": "Через useEffect"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Through the child's key",
+            "uk": "Через key дочірнього",
+            "de": "Über den key des Kindes",
+            "ru": "Через key дочернего"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How must the name of your own component start in JSX?",
+        "uk": "З чого має починатися назва власного компонента в JSX?",
+        "de": "Womit muss der Name einer eigenen Komponente in JSX beginnen?",
+        "ru": "С чего должно начинаться имя своего компонента в JSX?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "With a capital letter",
+            "uk": "З великої літери",
+            "de": "Mit einem Großbuchstaben",
+            "ru": "С большой буквы"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "With an underscore",
+            "uk": "З підкреслення",
+            "de": "Mit einem Unterstrich",
+            "ru": "С подчёркивания"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "With the word React",
+            "uk": "Зі слова React",
+            "de": "Mit dem Wort React",
+            "ru": "Со слова React"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "With a lowercase letter",
+            "uk": "З малої літери",
+            "de": "Mit einem Kleinbuchstaben",
+            "ru": "С маленькой буквы"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does {count > 0 && <Badge />} show when count is 5?",
+        "uk": "Що покаже {count > 0 && <Badge />}, якщо count дорівнює 5?",
+        "de": "Was zeigt {count > 0 && <Badge />}, wenn count 5 ist?",
+        "ru": "Что покажет {count > 0 && <Badge />}, если count равен 5?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The number 5",
+            "uk": "Число 5",
+            "de": "Die Zahl 5",
+            "ru": "Число 5"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The Badge component",
+            "uk": "Компонент Badge",
+            "de": "Die Komponente Badge",
+            "ru": "Компонент Badge"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The word true",
+            "uk": "Слово true",
+            "de": "Das Wort true",
+            "ru": "Слово true"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Nothing",
+            "uk": "Нічого",
+            "de": "Nichts",
+            "ru": "Ничего"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which prop sets the CSS class of an element?",
+        "uk": "Який проп задає CSS-клас елемента?",
+        "de": "Welche Prop setzt die CSS-Klasse eines Elements?",
+        "ru": "Какой проп задаёт CSS-класс элемента?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "cssClass"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "className"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "class-name"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "styleName"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which statements about hooks like useState are true?",
+        "uk": "Що правда про хуки на зразок useState?",
+        "de": "Was stimmt für Hooks wie useState?",
+        "ru": "Что верно о хуках вроде useState?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Your own hooks can call them too",
+            "uk": "Їх можуть викликати й твої власні хуки",
+            "de": "Auch eigene Hooks können sie aufrufen",
+            "ru": "Их могут вызывать и твои собственные хуки"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Call them at the top level of a component",
+            "uk": "Їх викликають на верхньому рівні компонента",
+            "de": "Man ruft sie auf der obersten Ebene der Komponente auf",
+            "ru": "Их вызывают на верхнем уровне компонента"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "They also work inside class components",
+            "uk": "Вони працюють і в класових компонентах",
+            "de": "Sie funktionieren auch in Klassenkomponenten",
+            "ru": "Они работают и в классовых компонентах"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "They can be called inside an if block",
+            "uk": "Їх можна викликати всередині if",
+            "de": "Man kann sie in einem if-Block aufrufen",
+            "ru": "Их можно вызывать внутри if"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "count is 0. One click calls setCount(count + 1) twice. What is count after the click?",
+        "uk": "count дорівнює 0. Один клік двічі викликає setCount(count + 1). Яким стане count?",
+        "de": "count ist 0. Ein Klick ruft zweimal setCount(count + 1) auf. Welchen Wert hat count danach?",
+        "ru": "count равен 0. Один клик дважды вызывает setCount(count + 1). Каким станет count?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "0"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "2"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "3"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

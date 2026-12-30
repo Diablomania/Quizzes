@@ -1,0 +1,506 @@
+{
+  "id": "5db6894d-5b09-5cd1-805f-852828679308",
+  "title": {
+    "en": "Germany: newcomer or local?",
+    "uk": "Німеччина: новачок чи вже свій?",
+    "de": "Deutschland: neu hier oder schon Profi?",
+    "ru": "Германия: новичок или уже свой?"
+  },
+  "subject": {
+    "en": "World and history",
+    "uk": "Світ та історія",
+    "de": "Welt und Geschichte",
+    "ru": "Мир и история"
+  },
+  "about": {
+    "en": "Pfand, Sundays, rubbish and other things nobody explains at the airport.",
+    "uk": "Pfand, неділі, сміття та інше, чого не пояснюють в аеропорту.",
+    "de": "Pfand, Sonntage, Mülltrennung und andere Dinge, die am Flughafen niemand erklärt.",
+    "ru": "Pfand, воскресенья, мусор и другое, чего не объясняют в аэропорту."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Just landed",
+        "uk": "Щойно приземлився",
+        "de": "Gerade gelandet",
+        "ru": "Только приземлился"
+      },
+      "text": {
+        "en": "Everything is new, and that is fine. Ask your neighbours, they know it all.",
+        "uk": "Усе нове, і це нормально. Питай сусідів, вони знають усе.",
+        "de": "Alles ist neu, und das ist völlig in Ordnung. Frag die Nachbarn, die wissen alles.",
+        "ru": "Всё новое, и это нормально. Спрашивай соседей, они знают всё."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Settling in",
+        "uk": "Обживаєшся",
+        "de": "Gut angekommen",
+        "ru": "Обживаешься"
+      },
+      "text": {
+        "en": "You already sort the rubbish and shop on Saturday. Nearly at home!",
+        "uk": "Ти вже сортуєш сміття й купуєш продукти в суботу. Майже вдома!",
+        "de": "Du trennst schon den Müll und kaufst samstags ein. Fast zu Hause!",
+        "ru": "Ты уже сортируешь мусор и закупаешься в субботу. Почти дома!"
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Local",
+        "uk": "Свій серед своїх",
+        "de": "Echter Profi",
+        "ru": "Свой среди своих"
+      },
+      "text": {
+        "en": "You wait at a red light even at night on an empty street. Welcome home.",
+        "uk": "Ти чекаєш на червоному навіть уночі на порожній вулиці. Ласкаво просимо додому.",
+        "de": "Du wartest sogar nachts auf leerer Straße an der roten Ampel. Willkommen zu Hause.",
+        "ru": "Ты ждёшь на красном даже ночью на пустой улице. Добро пожаловать домой."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "How many federal states does Germany have?",
+        "uk": "Скільки федеральних земель у Німеччині?",
+        "de": "Wie viele Bundesländer hat Deutschland?",
+        "ru": "Сколько федеральных земель в Германии?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "14"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "16"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "20"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which number do you call for an ambulance or the fire brigade?",
+        "uk": "За яким номером викликати швидку або пожежників?",
+        "de": "Unter welcher Nummer erreichst du Rettungsdienst und Feuerwehr?",
+        "ru": "По какому номеру вызвать скорую или пожарных?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "110"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "112"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "115"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "911"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is Pfand?",
+        "uk": "Що таке Pfand?",
+        "de": "Was ist Pfand?",
+        "ru": "Что такое Pfand?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A tax on sweet drinks",
+            "uk": "Податок на солодкі напої",
+            "de": "Eine Steuer auf süße Getränke",
+            "ru": "Налог на сладкие напитки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A discount card for shops",
+            "uk": "Картка зі знижками для магазинів",
+            "de": "Eine Rabattkarte für Geschäfte",
+            "ru": "Карта со скидками для магазинов"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A fine for littering",
+            "uk": "Штраф за сміття на вулиці",
+            "de": "Eine Strafe für Müll auf der Straße",
+            "ru": "Штраф за мусор на улице"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Money you get back for a bottle or can",
+            "uk": "Гроші, які повертають за пляшку чи банку",
+            "de": "Geld, das du für eine Flasche oder Dose zurückbekommst",
+            "ru": "Деньги, которые возвращают за бутылку или банку"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is usually closed on Sundays?",
+        "uk": "Що зазвичай зачинено в неділю?",
+        "de": "Was ist sonntags meistens geschlossen?",
+        "ru": "Что обычно закрыто в воскресенье?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Petrol stations",
+            "uk": "Автозаправки",
+            "de": "Tankstellen",
+            "ru": "Автозаправки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Museums",
+            "uk": "Музеї",
+            "de": "Museen",
+            "ru": "Музеи"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Supermarkets",
+            "uk": "Супермаркети",
+            "de": "Supermärkte",
+            "ru": "Супермаркеты"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Restaurants",
+            "uk": "Ресторани",
+            "de": "Restaurants",
+            "ru": "Рестораны"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "When is the Day of German Unity?",
+        "uk": "Коли День німецької єдності?",
+        "de": "Wann ist der Tag der Deutschen Einheit?",
+        "ru": "Когда День германского единства?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "24 December",
+            "uk": "24 грудня",
+            "de": "24. Dezember",
+            "ru": "24 декабря"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "9 November",
+            "uk": "9 листопада",
+            "de": "9. November",
+            "ru": "9 ноября"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "3 October",
+            "uk": "3 жовтня",
+            "de": "3. Oktober",
+            "ru": "3 октября"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1 May",
+            "uk": "1 травня",
+            "de": "1. Mai",
+            "ru": "1 мая"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What do you do at an Anmeldung in the Bürgeramt?",
+        "uk": "Що роблять на Anmeldung у Bürgeramt?",
+        "de": "Was machst du bei der Anmeldung im Bürgeramt?",
+        "ru": "Что делают на Anmeldung в Bürgeramt?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Buy a travel pass",
+            "uk": "Купують проїзний",
+            "de": "Eine Monatskarte kaufen",
+            "ru": "Покупают проездной"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Open a bank account",
+            "uk": "Відкривають рахунок у банку",
+            "de": "Ein Bankkonto eröffnen",
+            "ru": "Открывают счёт в банке"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Sign up for a language course",
+            "uk": "Записуються на мовний курс",
+            "de": "Sich für einen Sprachkurs einschreiben",
+            "ru": "Записываются на языковой курс"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Register your address",
+            "uk": "Реєструють адресу проживання",
+            "de": "Den Wohnsitz melden",
+            "ru": "Регистрируют адрес проживания"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What usually goes into the yellow bin or yellow bag?",
+        "uk": "Що зазвичай кидають у жовтий бак або жовтий мішок?",
+        "de": "Was kommt normalerweise in die gelbe Tonne oder den gelben Sack?",
+        "ru": "Что обычно бросают в жёлтый бак или жёлтый мешок?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Batteries",
+            "uk": "Батарейки",
+            "de": "Batterien",
+            "ru": "Батарейки"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Old newspapers",
+            "uk": "Старі газети",
+            "de": "Alte Zeitungen",
+            "ru": "Старые газеты"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Food leftovers",
+            "uk": "Залишки їжі",
+            "de": "Essensreste",
+            "ru": "Остатки еды"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Plastic packaging",
+            "uk": "Пластикову упаковку",
+            "de": "Plastikverpackungen",
+            "ru": "Пластиковую упаковку"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A colleague says “Feierabend!” What does it mean?",
+        "uk": "Колега каже «Feierabend!». Що це означає?",
+        "de": "Ein Kollege sagt „Feierabend!“ Was heißt das?",
+        "ru": "Коллега говорит «Feierabend!». Что это значит?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The working day is over",
+            "uk": "Робочий день закінчено",
+            "de": "Der Arbeitstag ist vorbei",
+            "ru": "Рабочий день окончен"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Tomorrow is a public holiday",
+            "uk": "Завтра державне свято",
+            "de": "Morgen ist ein Feiertag",
+            "ru": "Завтра государственный праздник"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "There is a party tonight",
+            "uk": "Сьогодні ввечері вечірка",
+            "de": "Heute Abend gibt es eine Party",
+            "ru": "Сегодня вечером вечеринка"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It is time for lunch",
+            "uk": "Час обідати",
+            "de": "Es ist Zeit für das Mittagessen",
+            "ru": "Пора обедать"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these are German federal states?",
+        "uk": "Що з цього є федеральними землями Німеччини?",
+        "de": "Was davon sind deutsche Bundesländer?",
+        "ru": "Что из этого федеральные земли Германии?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Hesse",
+            "uk": "Гессен",
+            "de": "Hessen",
+            "ru": "Гессен"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Zurich",
+            "uk": "Цюрих",
+            "de": "Zürich",
+            "ru": "Цюрих"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Tyrol",
+            "uk": "Тіроль",
+            "de": "Tirol",
+            "ru": "Тироль"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Bavaria",
+            "uk": "Баварія",
+            "de": "Bayern",
+            "ru": "Бавария"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is Ruhezeit in a block of flats?",
+        "uk": "Що таке Ruhezeit у багатоквартирному будинку?",
+        "de": "Was ist die Ruhezeit in einem Mietshaus?",
+        "ru": "Что такое Ruhezeit в многоквартирном доме?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Time for cleaning the stairs",
+            "uk": "Час прибирання сходів",
+            "de": "Die Zeit für die Treppenreinigung",
+            "ru": "Время уборки лестницы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Hours when you must not be loud",
+            "uk": "Години, коли не можна шуміти",
+            "de": "Zeiten, in denen man nicht laut sein darf",
+            "ru": "Часы, когда нельзя шуметь"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The landlord's holiday",
+            "uk": "Відпустка орендодавця",
+            "de": "Der Urlaub des Vermieters",
+            "ru": "Отпуск арендодателя"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Days when the lift does not work",
+            "uk": "Дні, коли не працює ліфт",
+            "de": "Tage, an denen der Aufzug nicht fährt",
+            "ru": "Дни, когда не работает лифт"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

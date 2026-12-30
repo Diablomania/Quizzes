@@ -1,0 +1,530 @@
+{
+  "id": "f71410de-5a8d-5413-b0ca-ce29b95beb56",
+  "title": {
+    "en": "How far does your knowledge of space reach?",
+    "uk": "Наскільки далеко сягають твої знання про космос?",
+    "de": "Wie weit reicht dein Wissen über das All?",
+    "ru": "Как далеко простираются твои знания о космосе?"
+  },
+  "subject": {
+    "en": "Science and logic",
+    "uk": "Наука й логіка",
+    "de": "Wissenschaft und Logik",
+    "ru": "Наука и логика"
+  },
+  "about": {
+    "en": "Planets, stars and why astronauts float.",
+    "uk": "Планети, зорі й чому космонавти літають у невагомості.",
+    "de": "Planeten, Sterne und warum Astronauten schweben.",
+    "ru": "Планеты, звёзды и почему космонавты парят в невесомости."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Stargazer",
+        "uk": "Спостерігач за зорями",
+        "de": "Sterngucker",
+        "ru": "Наблюдатель за звёздами"
+      },
+      "text": {
+        "en": "You look up and wonder. That is how every astronomer began.",
+        "uk": "Ти дивишся вгору й дивуєшся. Так починав кожен астроном.",
+        "de": "Du schaust nach oben und staunst. So hat jeder Astronom angefangen.",
+        "ru": "Ты смотришь вверх и удивляешься. Так начинал каждый астроном."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Pilot",
+        "uk": "Пілот",
+        "de": "Pilot",
+        "ru": "Пилот"
+      },
+      "text": {
+        "en": "You can find your way around the Solar System. Next stop: other galaxies.",
+        "uk": "Ти орієнтуєшся в Сонячній системі. Наступна зупинка: інші галактики.",
+        "de": "Im Sonnensystem findest du dich zurecht. Nächster Halt: andere Galaxien.",
+        "ru": "Ты ориентируешься в Солнечной системе. Следующая остановка: другие галактики."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Mission commander",
+        "uk": "Командир місії",
+        "de": "Missionskommandant",
+        "ru": "Командир миссии"
+      },
+      "text": {
+        "en": "Houston, we have no problem. You can be trusted with a ship.",
+        "uk": "Г'юстоне, у нас немає проблем. Тобі можна довірити корабель.",
+        "de": "Houston, wir haben kein Problem. Dir kann man ein Raumschiff anvertrauen.",
+        "ru": "Хьюстон, у нас нет проблем. Тебе можно доверить корабль."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Which planet is closest to the Sun?",
+        "uk": "Яка планета найближча до Сонця?",
+        "de": "Welcher Planet ist der Sonne am nächsten?",
+        "ru": "Какая планета ближе всего к Солнцу?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Earth",
+            "uk": "Земля",
+            "de": "Erde",
+            "ru": "Земля"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Mars",
+            "uk": "Марс",
+            "de": "Mars",
+            "ru": "Марс"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Venus",
+            "uk": "Венера",
+            "de": "Venus",
+            "ru": "Венера"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Mercury",
+            "uk": "Меркурій",
+            "de": "Merkur",
+            "ru": "Меркурий"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is the Sun?",
+        "uk": "Що таке Сонце?",
+        "de": "Was ist die Sonne?",
+        "ru": "Что такое Солнце?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A galaxy",
+            "uk": "Галактика",
+            "de": "Eine Galaxie",
+            "ru": "Галактика"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A star",
+            "uk": "Зоря",
+            "de": "Ein Stern",
+            "ru": "Звезда"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A comet",
+            "uk": "Комета",
+            "de": "Ein Komet",
+            "ru": "Комета"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A planet",
+            "uk": "Планета",
+            "de": "Ein Planet",
+            "ru": "Планета"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How long does sunlight travel to Earth?",
+        "uk": "Скільки часу світло летить від Сонця до Землі?",
+        "de": "Wie lange braucht das Sonnenlicht bis zur Erde?",
+        "ru": "Сколько времени свет летит от Солнца до Земли?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "About 8 hours",
+            "uk": "Близько 8 годин",
+            "de": "Etwa 8 Stunden",
+            "ru": "Около 8 часов"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "About 8 minutes",
+            "uk": "Близько 8 хвилин",
+            "de": "Etwa 8 Minuten",
+            "ru": "Около 8 минут"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "About 8 seconds",
+            "uk": "Близько 8 секунд",
+            "de": "Etwa 8 Sekunden",
+            "ru": "Около 8 секунд"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It arrives instantly",
+            "uk": "Прилітає миттєво",
+            "de": "Es ist sofort da",
+            "ru": "Прилетает мгновенно"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which planet in the Solar System is the largest?",
+        "uk": "Яка планета Сонячної системи найбільша?",
+        "de": "Welcher Planet im Sonnensystem ist der größte?",
+        "ru": "Какая планета Солнечной системы самая большая?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Uranus",
+            "uk": "Уран",
+            "de": "Uranus",
+            "ru": "Уран"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Neptune",
+            "uk": "Нептун",
+            "de": "Neptun",
+            "ru": "Нептун"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Saturn",
+            "uk": "Сатурн",
+            "de": "Saturn",
+            "ru": "Сатурн"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Jupiter",
+            "uk": "Юпітер",
+            "de": "Jupiter",
+            "ru": "Юпитер"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Who was the first person in space?",
+        "uk": "Хто першим із людей полетів у космос?",
+        "de": "Wer war der erste Mensch im Weltraum?",
+        "ru": "Кто первым из людей полетел в космос?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Yuri Gagarin",
+            "uk": "Юрій Гагарін",
+            "de": "Juri Gagarin",
+            "ru": "Юрий Гагарин"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Buzz Aldrin",
+            "uk": "Базз Олдрін",
+            "de": "Buzz Aldrin",
+            "ru": "Базз Олдрин"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Neil Armstrong",
+            "uk": "Ніл Армстронг",
+            "de": "Neil Armstrong",
+            "ru": "Нил Армстронг"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Valentina Tereshkova",
+            "uk": "Валентина Терешкова",
+            "de": "Walentina Tereschkowa",
+            "ru": "Валентина Терешкова"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Why does the Moon change its shape during the month?",
+        "uk": "Чому Місяць протягом місяця змінює форму?",
+        "de": "Warum ändert der Mond im Laufe des Monats seine Form?",
+        "ru": "Почему Луна в течение месяца меняет форму?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "We see different parts of its sunlit side",
+            "uk": "Ми бачимо різні частини його освітленої сторони",
+            "de": "Wir sehen verschiedene Teile seiner beleuchteten Seite",
+            "ru": "Мы видим разные части её освещённой стороны"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The Earth's shadow covers it",
+            "uk": "Його закриває тінь Землі",
+            "de": "Der Schatten der Erde verdeckt ihn",
+            "ru": "Её закрывает тень Земли"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Clouds in space hide it",
+            "uk": "Його ховають космічні хмари",
+            "de": "Wolken im All verdecken ihn",
+            "ru": "Её прячут космические облака"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "It really gets smaller and bigger",
+            "uk": "Він справді меншає й більшає",
+            "de": "Er wird wirklich kleiner und größer",
+            "ru": "Она действительно уменьшается и растёт"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does a light-year measure?",
+        "uk": "Що вимірюють світловими роками?",
+        "de": "Was misst man in Lichtjahren?",
+        "ru": "Что измеряют световыми годами?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Speed",
+            "uk": "Швидкість",
+            "de": "Geschwindigkeit",
+            "ru": "Скорость"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Distance",
+            "uk": "Відстань",
+            "de": "Entfernung",
+            "ru": "Расстояние"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Time",
+            "uk": "Час",
+            "de": "Zeit",
+            "ru": "Время"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Brightness",
+            "uk": "Яскравість",
+            "de": "Helligkeit",
+            "ru": "Яркость"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which planets have rings?",
+        "uk": "Які планети мають кільця?",
+        "de": "Welche Planeten haben Ringe?",
+        "ru": "У каких планет есть кольца?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Venus",
+            "uk": "Венера",
+            "de": "Venus",
+            "ru": "Венера"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Saturn",
+            "uk": "Сатурн",
+            "de": "Saturn",
+            "ru": "Сатурн"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Uranus",
+            "uk": "Уран",
+            "de": "Uranus",
+            "ru": "Уран"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Mercury",
+            "uk": "Меркурій",
+            "de": "Merkur",
+            "ru": "Меркурий"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is in the centre of our galaxy?",
+        "uk": "Що міститься в центрі нашої галактики?",
+        "de": "Was befindet sich im Zentrum unserer Galaxie?",
+        "ru": "Что находится в центре нашей галактики?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Empty space",
+            "uk": "Порожнеча",
+            "de": "Leerer Raum",
+            "ru": "Пустота"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The Sun",
+            "uk": "Сонце",
+            "de": "Die Sonne",
+            "ru": "Солнце"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A giant black hole",
+            "uk": "Гігантська чорна діра",
+            "de": "Ein riesiges Schwarzes Loch",
+            "ru": "Гигантская чёрная дыра"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The North Star",
+            "uk": "Полярна зоря",
+            "de": "Der Polarstern",
+            "ru": "Полярная звезда"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Why do astronauts float on the space station?",
+        "uk": "Чому на космічній станції невагомість?",
+        "de": "Warum schweben Astronauten auf der Raumstation?",
+        "ru": "Почему на космической станции невесомость?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "There is no gravity at that height",
+            "uk": "На цій висоті немає тяжіння",
+            "de": "In dieser Höhe gibt es keine Schwerkraft",
+            "ru": "На этой высоте нет притяжения"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "They keep falling around the Earth together with it",
+            "uk": "Вони разом зі станцією весь час падають навколо Землі",
+            "de": "Sie fallen mit ihr ständig um die Erde herum",
+            "ru": "Они вместе со станцией всё время падают вокруг Земли"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Magnets hold them up",
+            "uk": "Їх утримують магніти",
+            "de": "Magnete halten sie in der Luft",
+            "ru": "Их удерживают магниты"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "There is no air outside",
+            "uk": "Зовні немає повітря",
+            "de": "Draußen gibt es keine Luft",
+            "ru": "Снаружи нет воздуха"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

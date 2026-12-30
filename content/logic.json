@@ -1,0 +1,494 @@
+{
+  "id": "fee01efc-2aad-55e3-bdaf-bef15d38a6f2",
+  "title": {
+    "en": "How sharp is your logic?",
+    "uk": "Наскільки гостра твоя логіка?",
+    "de": "Wie scharf ist deine Logik?",
+    "ru": "Насколько остра твоя логика?"
+  },
+  "subject": {
+    "en": "Science and logic",
+    "uk": "Наука й логіка",
+    "de": "Wissenschaft und Logik",
+    "ru": "Наука и логика"
+  },
+  "about": {
+    "en": "Short puzzles with a catch. Do not trust the first answer that comes to mind.",
+    "uk": "Короткі задачі з підступом. Не довіряй першій відповіді, що спадає на думку.",
+    "de": "Kurze Rätsel mit Haken. Trau nicht der ersten Antwort, die dir einfällt.",
+    "ru": "Короткие задачи с подвохом. Не доверяй первому ответу, который приходит в голову."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Trusting soul",
+        "uk": "Довірлива душа",
+        "de": "Gutgläubig",
+        "ru": "Доверчивая душа"
+      },
+      "text": {
+        "en": "The traps worked. Next time read each question twice.",
+        "uk": "Пастки спрацювали. Наступного разу читай кожне питання двічі.",
+        "de": "Die Fallen haben funktioniert. Lies beim nächsten Mal jede Frage zweimal.",
+        "ru": "Ловушки сработали. В следующий раз читай каждый вопрос дважды."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Sharp eye",
+        "uk": "Гостре око",
+        "de": "Scharfes Auge",
+        "ru": "Зоркий глаз"
+      },
+      "text": {
+        "en": "You notice most tricks. A little patience and you will catch them all.",
+        "uk": "Ти помічаєш більшість хитрощів. Трохи терпіння, і впіймаєш усі.",
+        "de": "Du bemerkst die meisten Tricks. Mit etwas Geduld erwischst du alle.",
+        "ru": "Ты замечаешь большинство хитростей. Немного терпения, и поймаешь все."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Detective",
+        "uk": "Детектив",
+        "de": "Meisterdetektiv",
+        "ru": "Детектив"
+      },
+      "text": {
+        "en": "Cold mind, precise answers. Sherlock would shake your hand.",
+        "uk": "Холодний розум, точні відповіді. Шерлок потиснув би тобі руку.",
+        "de": "Kühler Kopf, präzise Antworten. Sherlock würde dir die Hand schütteln.",
+        "ru": "Холодный ум, точные ответы. Шерлок пожал бы тебе руку."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "1, 1, 2, 3, 5, 8, … What comes next?",
+        "uk": "1, 1, 2, 3, 5, 8, … Що далі?",
+        "de": "1, 1, 2, 3, 5, 8, … Was kommt als Nächstes?",
+        "ru": "1, 1, 2, 3, 5, 8, … Что дальше?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "11"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "13"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "16"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "You overtake the runner in second place. What place are you in now?",
+        "uk": "Ти обганяєш бігуна, який біжить другим. Яким біжиш тепер ти?",
+        "de": "Du überholst den Zweiten. Auf welchem Platz läufst du jetzt?",
+        "ru": "Ты обгоняешь бегуна, который бежит вторым. Каким теперь бежишь ты?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Third",
+            "uk": "Третім",
+            "de": "Auf dem dritten",
+            "ru": "Третьим"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Last",
+            "uk": "Останнім",
+            "de": "Auf dem letzten",
+            "ru": "Последним"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Second",
+            "uk": "Другим",
+            "de": "Auf dem zweiten",
+            "ru": "Вторым"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "First",
+            "uk": "Першим",
+            "de": "Auf dem ersten",
+            "ru": "Первым"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A bat and a ball cost 1.10 euros together. The bat costs 1 euro more than the ball. How much is the ball?",
+        "uk": "Бита й м'яч разом коштують 1,10 євро. Бита на 1 євро дорожча за м'яч. Скільки коштує м'яч?",
+        "de": "Schläger und Ball kosten zusammen 1,10 Euro. Der Schläger kostet 1 Euro mehr als der Ball. Was kostet der Ball?",
+        "ru": "Бита и мяч вместе стоят 1,10 евро. Бита на 1 евро дороже мяча. Сколько стоит мяч?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "15 cents",
+            "uk": "15 центів",
+            "de": "15 Cent",
+            "ru": "15 центов"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "10 cents",
+            "uk": "10 центів",
+            "de": "10 Cent",
+            "ru": "10 центов"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1 euro",
+            "uk": "1 євро",
+            "de": "1 Euro",
+            "ru": "1 евро"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "5 cents",
+            "uk": "5 центів",
+            "de": "5 Cent",
+            "ru": "5 центов"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Five machines make five parts in five minutes. How long do 100 machines need for 100 parts?",
+        "uk": "П'ять верстатів роблять п'ять деталей за п'ять хвилин. За скільки 100 верстатів зроблять 100 деталей?",
+        "de": "Fünf Maschinen machen in fünf Minuten fünf Teile. Wie lange brauchen 100 Maschinen für 100 Teile?",
+        "ru": "Пять станков делают пять деталей за пять минут. За сколько 100 станков сделают 100 деталей?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "100 minutes",
+            "uk": "100 хвилин",
+            "de": "100 Minuten",
+            "ru": "100 минут"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1 minute",
+            "uk": "1 хвилина",
+            "de": "1 Minute",
+            "ru": "1 минута"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "20 minutes",
+            "uk": "20 хвилин",
+            "de": "20 Minuten",
+            "ru": "20 минут"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "5 minutes",
+            "uk": "5 хвилин",
+            "de": "5 Minuten",
+            "ru": "5 минут"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Water lilies double their area every day and cover the lake in 48 days. When was half the lake covered?",
+        "uk": "Латаття щодня подвоює площу і вкриває озеро за 48 днів. Коли було вкрито половину озера?",
+        "de": "Seerosen verdoppeln jeden Tag ihre Fläche und bedecken den See nach 48 Tagen. Wann war der halbe See bedeckt?",
+        "ru": "Кувшинки каждый день удваивают площадь и покрывают озеро за 48 дней. Когда была покрыта половина озера?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "On day 12",
+            "uk": "На 12-й день",
+            "de": "Am 12. Tag",
+            "ru": "На 12-й день"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "On day 46",
+            "uk": "На 46-й день",
+            "de": "Am 46. Tag",
+            "ru": "На 46-й день"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "On day 24",
+            "uk": "На 24-й день",
+            "de": "Am 24. Tag",
+            "ru": "На 24-й день"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "On day 47",
+            "uk": "На 47-й день",
+            "de": "Am 47. Tag",
+            "ru": "На 47-й день"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many months have 28 days?",
+        "uk": "У скількох місяцях є 28 днів?",
+        "de": "Wie viele Monate haben 28 Tage?",
+        "ru": "В скольких месяцах есть 28 дней?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "2"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "11"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "All roses are flowers. Some flowers fade quickly. What follows from this?",
+        "uk": "Усі троянди квіти. Деякі квіти швидко в'януть. Що з цього випливає?",
+        "de": "Alle Rosen sind Blumen. Manche Blumen verwelken schnell. Was folgt daraus?",
+        "ru": "Все розы цветы. Некоторые цветы быстро вянут. Что из этого следует?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Nothing certain about roses",
+            "uk": "Про троянди нічого певного",
+            "de": "Über Rosen nichts Sicheres",
+            "ru": "О розах ничего определённого"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "All roses fade quickly",
+            "uk": "Усі троянди швидко в'януть",
+            "de": "Alle Rosen verwelken schnell",
+            "ru": "Все розы быстро вянут"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "No rose fades quickly",
+            "uk": "Жодна троянда не в'яне швидко",
+            "de": "Keine Rose verwelkt schnell",
+            "ru": "Ни одна роза не вянет быстро"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Some roses fade quickly",
+            "uk": "Деякі троянди швидко в'януть",
+            "de": "Manche Rosen verwelken schnell",
+            "ru": "Некоторые розы быстро вянут"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Today is Wednesday. What day will it be in 100 days?",
+        "uk": "Сьогодні середа. Який день буде за 100 днів?",
+        "de": "Heute ist Mittwoch. Welcher Tag ist in 100 Tagen?",
+        "ru": "Сегодня среда. Какой день будет через 100 дней?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Wednesday",
+            "uk": "Середа",
+            "de": "Mittwoch",
+            "ru": "Среда"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Thursday",
+            "uk": "Четвер",
+            "de": "Donnerstag",
+            "ru": "Четверг"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Friday",
+            "uk": "П'ятниця",
+            "de": "Freitag",
+            "ru": "Пятница"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Sunday",
+            "uk": "Неділя",
+            "de": "Sonntag",
+            "ru": "Воскресенье"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Four friends meet, and each shakes hands with each other once. How many handshakes are there?",
+        "uk": "Зустрілися четверо друзів, і кожен по разу потиснув руку кожному. Скільки було рукостискань?",
+        "de": "Vier Freunde treffen sich, und jeder gibt jedem einmal die Hand. Wie viele Handschläge gibt es?",
+        "ru": "Встретились четверо друзей, и каждый по разу пожал руку каждому. Сколько было рукопожатий?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "6"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "8"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "12"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A doctor gives you three pills to take every half hour. How long do they last?",
+        "uk": "Лікар дав три таблетки й сказав приймати по одній кожні пів години. На скільки їх вистачить?",
+        "de": "Du bekommst drei Tabletten und sollst jede halbe Stunde eine nehmen. Wie lange reichen sie?",
+        "ru": "Врач дал три таблетки и велел принимать по одной каждые полчаса. На сколько их хватит?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "2 hours",
+            "uk": "2 години",
+            "de": "2 Stunden",
+            "ru": "2 часа"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1 hour",
+            "uk": "1 година",
+            "de": "1 Stunde",
+            "ru": "1 час"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1.5 hours",
+            "uk": "1,5 години",
+            "de": "1,5 Stunden",
+            "ru": "1,5 часа"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "3 hours",
+            "uk": "3 години",
+            "de": "3 Stunden",
+            "ru": "3 часа"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

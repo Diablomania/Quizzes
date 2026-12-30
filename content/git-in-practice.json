@@ -1,0 +1,488 @@
+{
+  "id": "6abede81-5c23-516e-b313-f8b05ec0159d",
+  "title": {
+    "en": "Git in practice",
+    "uk": "Git на практиці",
+    "de": "Git in der Praxis",
+    "ru": "Git на практике"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "Branches, commits and how to get out of trouble.",
+    "uk": "Гілки, коміти й те, як виплутатися з халепи.",
+    "de": "Branches, Commits und wie du aus der Klemme kommst.",
+    "ru": "Ветки, коммиты и то, как выпутаться из беды."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Beginner",
+        "uk": "Новачок",
+        "de": "Einsteiger",
+        "ru": "Новичок"
+      },
+      "text": {
+        "en": "A good start: now you know what to read about next.",
+        "uk": "Гарний початок: тепер відомо, про що читати далі.",
+        "de": "Ein guter Anfang: Jetzt weißt du, worüber du als Nächstes lesen kannst.",
+        "ru": "Хорошее начало: теперь понятно, о чём читать дальше."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Confident",
+        "uk": "Впевнений рівень",
+        "de": "Sicher",
+        "ru": "Уверенный уровень"
+      },
+      "text": {
+        "en": "You know the basics. A few gaps are left, and they are easy to close.",
+        "uk": "Основи ти знаєш. Лишилося кілька прогалин, і їх легко закрити.",
+        "de": "Die Grundlagen sitzen. Ein paar Lücken sind noch da, und die sind schnell geschlossen.",
+        "ru": "Основы ты знаешь. Осталось несколько пробелов, и их легко закрыть."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Pro",
+        "uk": "Профі",
+        "de": "Profi",
+        "ru": "Профи"
+      },
+      "text": {
+        "en": "You could explain this topic to others.",
+        "uk": "Ти можеш пояснювати цю тему іншим.",
+        "de": "Du kannst dieses Thema anderen erklären.",
+        "ru": "Ты можешь объяснять эту тему другим."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Which commands create the branch feature and switch to it?",
+        "uk": "Які команди створюють гілку feature і перемикають на неї?",
+        "de": "Welche Befehle legen den Branch feature an und wechseln dorthin?",
+        "ru": "Какие команды создают ветку feature и переключают на неё?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "git merge feature"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "git checkout -b feature"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "git branch feature"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "git switch -c feature"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does git add do?",
+        "uk": "Що робить git add?",
+        "de": "Was macht git add?",
+        "ru": "Что делает git add?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Saves changes to the history",
+            "uk": "Зберігає зміни в історії",
+            "de": "Es speichert Änderungen in der Historie",
+            "ru": "Сохраняет изменения в истории"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Uploads changes to the server",
+            "uk": "Вивантажує зміни на сервер",
+            "de": "Es lädt Änderungen auf den Server",
+            "ru": "Выгружает изменения на сервер"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Creates a new empty file",
+            "uk": "Створює новий порожній файл",
+            "de": "Es erstellt eine neue leere Datei",
+            "ru": "Создаёт новый пустой файл"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Puts changes into the staging area",
+            "uk": "Додає зміни до індексу (staging)",
+            "de": "Es legt Änderungen in die Staging-Area",
+            "ru": "Добавляет изменения в индекс (staging)"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which command shows changed files that are not committed yet?",
+        "uk": "Яка команда показує змінені файли, яких ще немає в коміті?",
+        "de": "Welcher Befehl zeigt geänderte Dateien, die noch nicht committet sind?",
+        "ru": "Какая команда показывает изменённые файлы, которых ещё нет в коммите?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "git remote"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "git status"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "git log"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "git push"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is git pull made of?",
+        "uk": "З чого складається git pull?",
+        "de": "Woraus besteht git pull?",
+        "ru": "Из чего состоит git pull?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "git clone, then a checkout",
+            "uk": "git clone, а тоді checkout",
+            "de": "git clone, dann ein Checkout",
+            "ru": "git clone, а затем checkout"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "git fetch, then a merge or a rebase",
+            "uk": "git fetch, а тоді merge або rebase",
+            "de": "git fetch, dann ein Merge oder Rebase",
+            "ru": "git fetch, а затем merge или rebase"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "git add, then a commit",
+            "uk": "git add, а тоді commit",
+            "de": "git add, dann ein Commit",
+            "ru": "git add, а затем commit"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "git stash, then a push",
+            "uk": "git stash, а тоді push",
+            "de": "git stash, dann ein Push",
+            "ru": "git stash, а затем push"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is the .gitignore file for?",
+        "uk": "Для чого потрібен файл .gitignore?",
+        "de": "Wofür ist die Datei .gitignore da?",
+        "ru": "Для чего нужен файл .gitignore?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Deleting files from the history",
+            "uk": "Видалити файли з історії",
+            "de": "Um Dateien aus der Historie zu löschen",
+            "ru": "Удалить файлы из истории"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Storing passwords safely",
+            "uk": "Безпечно зберігати паролі",
+            "de": "Um Passwörter sicher zu speichern",
+            "ru": "Безопасно хранить пароли"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Listing files that Git should not track",
+            "uk": "Перелічити файли, за якими Git не стежить",
+            "de": "Um Dateien aufzulisten, die Git nicht verfolgen soll",
+            "ru": "Перечислить файлы, за которыми Git не следит"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Hiding branches from other people",
+            "uk": "Приховати гілки від інших",
+            "de": "Um Branches vor anderen zu verbergen",
+            "ru": "Скрыть ветки от других"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Your last commit is not pushed yet and its message has a typo. What fixes it?",
+        "uk": "Останній коміт ще не відправлено, а в його описі помилка. Що це виправить?",
+        "de": "Dein letzter Commit ist noch nicht gepusht, und die Nachricht hat einen Tippfehler. Was hilft?",
+        "ru": "Последний коммит ещё не отправлен, а в его описании опечатка. Что это исправит?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "git stash"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "git commit --amend"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "git fetch --all"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "git add --fix"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does git stash do?",
+        "uk": "Що робить git stash?",
+        "de": "Was macht git stash?",
+        "ru": "Что делает git stash?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Uploads a backup to the server",
+            "uk": "Вивантажує резервну копію на сервер",
+            "de": "Es lädt ein Backup auf den Server",
+            "ru": "Выгружает резервную копию на сервер"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Merges two branches into one",
+            "uk": "Об'єднує дві гілки в одну",
+            "de": "Es führt zwei Branches zusammen",
+            "ru": "Объединяет две ветки в одну"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Sets uncommitted changes aside for later",
+            "uk": "Відкладає незакомічені зміни на потім",
+            "de": "Es legt nicht committete Änderungen für später beiseite",
+            "ru": "Откладывает незакоммиченные изменения на потом"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Deletes the last commit for good",
+            "uk": "Назавжди видаляє останній коміт",
+            "de": "Es löscht den letzten Commit endgültig",
+            "ru": "Навсегда удаляет последний коммит"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "A bad commit is already on the shared main branch. What is the safest way to undo it?",
+        "uk": "Невдалий коміт уже у спільній гілці main. Як найбезпечніше його скасувати?",
+        "de": "Ein fehlerhafter Commit ist schon im gemeinsamen main-Branch. Wie machst du ihn am sichersten rückgängig?",
+        "ru": "Неудачный коммит уже в общей ветке main. Как безопаснее всего его отменить?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "git reset --hard and a force push",
+            "uk": "git reset --hard і примусовий push",
+            "de": "git reset --hard und ein Force-Push",
+            "ru": "git reset --hard и принудительный push"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Deleting the .git folder",
+            "uk": "Видалити папку .git",
+            "de": "Den Ordner .git löschen",
+            "ru": "Удалить папку .git"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "git rebase -i and a force push",
+            "uk": "git rebase -i і примусовий push",
+            "de": "git rebase -i und ein Force-Push",
+            "ru": "git rebase -i и принудительный push"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "git revert"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does HEAD point to?",
+        "uk": "На що вказує HEAD?",
+        "de": "Worauf zeigt HEAD?",
+        "ru": "На что указывает HEAD?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The newest tag in the project",
+            "uk": "На найновіший тег проєкту",
+            "de": "Auf das neueste Tag im Projekt",
+            "ru": "На самый новый тег проекта"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The commit or branch you have checked out",
+            "uk": "На коміт або гілку, де ти зараз",
+            "de": "Auf den Commit oder Branch, auf dem du gerade bist",
+            "ru": "На коммит или ветку, где ты сейчас"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The main branch on the server",
+            "uk": "На гілку main на сервері",
+            "de": "Auf den main-Branch auf dem Server",
+            "ru": "На ветку main на сервере"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The very first commit in the project",
+            "uk": "На найперший коміт проєкту",
+            "de": "Auf den allerersten Commit im Projekt",
+            "ru": "На самый первый коммит проекта"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What usually causes a merge conflict?",
+        "uk": "Що зазвичай спричиняє конфлікт злиття?",
+        "de": "Was führt meistens zu einem Merge-Konflikt?",
+        "ru": "Что обычно вызывает конфликт слияния?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A file in the branch is too large",
+            "uk": "Файл у гілці завеликий",
+            "de": "Eine Datei im Branch ist zu groß",
+            "ru": "Файл в ветке слишком большой"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The branches have different names",
+            "uk": "Гілки мають різні назви",
+            "de": "Die Branches heißen unterschiedlich",
+            "ru": "У веток разные названия"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Both branches changed the same lines",
+            "uk": "Обидві гілки змінили ті самі рядки",
+            "de": "Beide Branches haben dieselben Zeilen geändert",
+            "ru": "Обе ветки изменили одни и те же строки"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "One branch has too many commits",
+            "uk": "В одній гілці забагато комітів",
+            "de": "Ein Branch hat zu viele Commits",
+            "ru": "В одной ветке слишком много коммитов"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

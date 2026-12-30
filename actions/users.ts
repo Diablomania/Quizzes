@@ -14,7 +14,7 @@ export async function updateUser(
 ): Promise<ActionResult> {
   const cleanName = name.trim();
   if (!cleanName || cleanName.length > 55) {
-    return { ok: false, error: "The name must have between 1 and 55 characters." };
+    return { ok: false, error: "error.userName" };
   }
   const supabase = await createClient();
   const { error } = await supabase.rpc("update_user", {

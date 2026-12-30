@@ -1,0 +1,515 @@
+{
+  "id": "3c87e37d-e6b3-57c0-86c0-7837da8519db",
+  "title": {
+    "en": "Online safety",
+    "uk": "Безпека в інтернеті",
+    "de": "Sicher im Internet",
+    "ru": "Безопасность в интернете"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "Passwords, scams and backups. For everyone who goes online.",
+    "uk": "Паролі, шахраї й резервні копії. Для кожного, хто користується інтернетом.",
+    "de": "Passwörter, Betrug und Backups. Für alle, die online unterwegs sind.",
+    "ru": "Пароли, мошенники и резервные копии. Для всех, кто пользуется интернетом."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Beginner",
+        "uk": "Новачок",
+        "de": "Einsteiger",
+        "ru": "Новичок"
+      },
+      "text": {
+        "en": "A good start: now you know what to read about next.",
+        "uk": "Гарний початок: тепер відомо, про що читати далі.",
+        "de": "Ein guter Anfang: Jetzt weißt du, worüber du als Nächstes lesen kannst.",
+        "ru": "Хорошее начало: теперь понятно, о чём читать дальше."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Confident",
+        "uk": "Впевнений рівень",
+        "de": "Sicher",
+        "ru": "Уверенный уровень"
+      },
+      "text": {
+        "en": "You know the basics. A few gaps are left, and they are easy to close.",
+        "uk": "Основи ти знаєш. Лишилося кілька прогалин, і їх легко закрити.",
+        "de": "Die Grundlagen sitzen. Ein paar Lücken sind noch da, und die sind schnell geschlossen.",
+        "ru": "Основы ты знаешь. Осталось несколько пробелов, и их легко закрыть."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Pro",
+        "uk": "Профі",
+        "de": "Profi",
+        "ru": "Профи"
+      },
+      "text": {
+        "en": "You could explain this topic to others.",
+        "uk": "Ти можеш пояснювати цю тему іншим.",
+        "de": "Du kannst dieses Thema anderen erklären.",
+        "ru": "Ты можешь объяснять эту тему другим."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "Which password is the hardest to guess?",
+        "uk": "Який пароль найважче вгадати?",
+        "de": "Welches Passwort ist am schwersten zu erraten?",
+        "ru": "Какой пароль труднее всего угадать?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Summer2026"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "P@ssw0rd"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "maple-rocket-sofa-tundra-91"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "qwerty123456"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is phishing?",
+        "uk": "Що таке фішинг?",
+        "de": "Was ist Phishing?",
+        "ru": "Что такое фишинг?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A message that pretends to be from someone you trust",
+            "uk": "Повідомлення, що вдає, ніби воно від когось надійного",
+            "de": "Eine Nachricht, die vorgibt, von jemand Vertrautem zu sein",
+            "ru": "Сообщение, которое притворяется, будто оно от кого-то надёжного"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A way to speed up a weak Wi-Fi signal",
+            "uk": "Спосіб прискорити слабкий Wi-Fi",
+            "de": "Ein Weg, schwaches WLAN zu beschleunigen",
+            "ru": "Способ ускорить слабый Wi-Fi"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A program that makes your computer slower",
+            "uk": "Програма, що сповільнює комп'ютер",
+            "de": "Ein Programm, das den Computer langsamer macht",
+            "ru": "Программа, которая замедляет компьютер"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A search for free files on the internet",
+            "uk": "Пошук безкоштовних файлів в інтернеті",
+            "de": "Die Suche nach kostenlosen Dateien im Internet",
+            "ru": "Поиск бесплатных файлов в интернете"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these work as a second factor when you log in?",
+        "uk": "Що годиться як другий фактор для входу?",
+        "de": "Was taugt als zweiter Faktor bei der Anmeldung?",
+        "ru": "Что годится как второй фактор для входа?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The same password typed twice",
+            "uk": "Той самий пароль, уведений двічі",
+            "de": "Dasselbe Passwort zweimal eingegeben",
+            "ru": "Тот же пароль, введённый дважды"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "A hardware security key",
+            "uk": "Апаратний ключ безпеки",
+            "de": "Ein Hardware-Sicherheitsschlüssel",
+            "ru": "Аппаратный ключ безопасности"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "A code from an authenticator app",
+            "uk": "Код із застосунку-автентифікатора",
+            "de": "Ein Code aus einer Authenticator-App",
+            "ru": "Код из приложения-аутентификатора"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Your email address",
+            "uk": "Адреса твоєї пошти",
+            "de": "Deine E-Mail-Adresse",
+            "ru": "Адрес твоей почты"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Your bank emails you a link and asks you to log in at once. What should you do?",
+        "uk": "Банк надіслав посилання й просить негайно увійти. Що робити?",
+        "de": "Deine Bank schickt dir einen Link und bittet dich, dich sofort anzumelden. Was tust du?",
+        "ru": "Банк прислал ссылку и просит немедленно войти. Что делать?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Reply and ask whether the email is real",
+            "uk": "Відповісти й запитати, чи лист справжній",
+            "de": "Antworten und fragen, ob die E-Mail echt ist",
+            "ru": "Ответить и спросить, настоящее ли письмо"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Open the link and enter a wrong password first",
+            "uk": "Перейти й спершу ввести неправильний пароль",
+            "de": "Den Link öffnen und erst ein falsches Passwort eingeben",
+            "ru": "Перейти и сначала ввести неверный пароль"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Forward the email to your friends",
+            "uk": "Переслати лист друзям",
+            "de": "Die E-Mail an Freunde weiterleiten",
+            "ru": "Переслать письмо друзьям"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Open the bank's site yourself and check there",
+            "uk": "Відкрити сайт банку окремо й перевірити там",
+            "de": "Die Seite der Bank selbst öffnen und dort nachsehen",
+            "ru": "Открыть сайт банка отдельно и проверить там"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Why do people use a password manager?",
+        "uk": "Навіщо потрібен менеджер паролів?",
+        "de": "Wozu dient ein Passwortmanager?",
+        "ru": "Зачем нужен менеджер паролей?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "To use one short password on every site",
+            "uk": "Щоб мати один короткий пароль для всіх сайтів",
+            "de": "Um überall dasselbe kurze Passwort zu nutzen",
+            "ru": "Чтобы иметь один короткий пароль для всех сайтов"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "To have a different strong password for every site",
+            "uk": "Щоб мати різний надійний пароль для кожного сайту",
+            "de": "Um für jede Seite ein anderes starkes Passwort zu haben",
+            "ru": "Чтобы иметь разный надёжный пароль для каждого сайта"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "To hide their location from websites",
+            "uk": "Щоб приховати від сайтів, де ти",
+            "de": "Um deinen Standort vor Webseiten zu verbergen",
+            "ru": "Чтобы скрыть от сайтов, где ты"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "To clean the computer of viruses",
+            "uk": "Щоб очистити комп'ютер від вірусів",
+            "de": "Um den Computer von Viren zu befreien",
+            "ru": "Чтобы очистить компьютер от вирусов"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does ransomware do?",
+        "uk": "Що робить програма-вимагач (ransomware)?",
+        "de": "Was macht Ransomware?",
+        "ru": "Что делает программа-вымогатель (ransomware)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Shows more ads in the browser",
+            "uk": "Показує більше реклами в браузері",
+            "de": "Sie zeigt mehr Werbung im Browser",
+            "ru": "Показывает больше рекламы в браузере"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Speeds up the computer for a fee",
+            "uk": "Пришвидшує комп'ютер за плату",
+            "de": "Sie macht den Computer gegen Bezahlung schneller",
+            "ru": "Ускоряет компьютер за плату"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Locks your files and demands money",
+            "uk": "Блокує твої файли й вимагає гроші",
+            "de": "Sie sperrt deine Dateien und verlangt Geld",
+            "ru": "Блокирует твои файлы и требует деньги"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Sends spam from your address book",
+            "uk": "Розсилає спам за твоїми контактами",
+            "de": "Sie verschickt Spam an deine Kontakte",
+            "ru": "Рассылает спам по твоим контактам"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What helps most if your disk breaks?",
+        "uk": "Що найбільше допоможе, якщо зламається диск?",
+        "de": "Was hilft am meisten, wenn deine Festplatte kaputtgeht?",
+        "ru": "Что больше всего поможет, если сломается диск?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A long and strong password",
+            "uk": "Довгий і надійний пароль",
+            "de": "Ein langes und starkes Passwort",
+            "ru": "Длинный и надёжный пароль"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A recent backup kept somewhere else",
+            "uk": "Свіжа резервна копія в іншому місці",
+            "de": "Ein aktuelles Backup an einem anderen Ort",
+            "ru": "Свежая резервная копия в другом месте"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "A copy in another folder on that disk",
+            "uk": "Копія в іншій папці на цьому диску",
+            "de": "Eine Kopie in einem anderen Ordner auf der Platte",
+            "ru": "Копия в другой папке на этом диске"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "An antivirus with fresh updates",
+            "uk": "Антивірус зі свіжими оновленнями",
+            "de": "Ein Virenscanner mit frischen Updates",
+            "ru": "Антивирус со свежими обновлениями"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Why is it better to install updates soon?",
+        "uk": "Чому варто швидко встановлювати оновлення?",
+        "de": "Warum solltest du Updates bald installieren?",
+        "ru": "Почему стоит быстро устанавливать обновления?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "They often close known security holes",
+            "uk": "Вони часто закривають відомі діри в безпеці",
+            "de": "Sie schließen oft bekannte Sicherheitslücken",
+            "ru": "Они часто закрывают известные дыры в безопасности"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Old versions stop working the next day",
+            "uk": "Старі версії вимикаються наступного дня",
+            "de": "Alte Versionen laufen am nächsten Tag nicht mehr",
+            "ru": "Старые версии отключаются на следующий день"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "They always free up disk space",
+            "uk": "Вони завжди звільняють місце на диску",
+            "de": "Sie schaffen immer Platz auf der Festplatte",
+            "ru": "Они всегда освобождают место на диске"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "They make passwords unnecessary",
+            "uk": "З ними паролі вже не потрібні",
+            "de": "Mit ihnen braucht man keine Passwörter mehr",
+            "ru": "С ними пароли больше не нужны"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does a private (incognito) window do?",
+        "uk": "Що робить приватне вікно (інкогніто)?",
+        "de": "Was macht ein privates Fenster (Inkognito)?",
+        "ru": "Что делает приватное окно (инкогнито)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Hides you from your internet provider",
+            "uk": "Приховує тебе від провайдера",
+            "de": "Es versteckt dich vor deinem Internetanbieter",
+            "ru": "Скрывает тебя от провайдера"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Forgets your history when you close it",
+            "uk": "Забуває історію, коли його закрито",
+            "de": "Es vergisst den Verlauf, wenn du es schließt",
+            "ru": "Забывает историю, когда его закрыли"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Makes you invisible to websites",
+            "uk": "Робить тебе невидимим для сайтів",
+            "de": "Es macht dich für Webseiten unsichtbar",
+            "ru": "Делает тебя невидимым для сайтов"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Blocks viruses in downloads",
+            "uk": "Блокує віруси в завантаженнях",
+            "de": "Es blockiert Viren in Downloads",
+            "ru": "Блокирует вирусы в загрузках"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which signs suggest that a message is a scam?",
+        "uk": "Які ознаки видають шахрайське повідомлення?",
+        "de": "Woran erkennst du eine betrügerische Nachricht?",
+        "ru": "Какие признаки выдают мошенническое сообщение?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "It is written in your language",
+            "uk": "Воно написане твоєю мовою",
+            "de": "Sie ist in deiner Sprache geschrieben",
+            "ru": "Оно написано на твоём языке"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "The sender's domain is slightly misspelled",
+            "uk": "У домені відправника є дрібна помилка",
+            "de": "Die Domain des Absenders ist leicht falsch geschrieben",
+            "ru": "В домене отправителя есть мелкая ошибка"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "It has the company's logo",
+            "uk": "У ньому є логотип компанії",
+            "de": "Sie enthält das Logo der Firma",
+            "ru": "В нём есть логотип компании"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "It rushes you to act right now",
+            "uk": "Тебе квапять діяти просто зараз",
+            "de": "Sie drängt dich, sofort zu handeln",
+            "ru": "Тебя торопят действовать прямо сейчас"
+          },
+          "score": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "id": "3b8eaf7b-52eb-5b5f-8081-d131e4833c59",
+  "title": {
+    "en": "How well do you know the world map?",
+    "uk": "Наскільки добре ти знаєш карту світу?",
+    "de": "Wie gut kennst du die Weltkarte?",
+    "ru": "Насколько хорошо ты знаешь карту мира?"
+  },
+  "subject": {
+    "en": "World and history",
+    "uk": "Світ та історія",
+    "de": "Welt und Geschichte",
+    "ru": "Мир и история"
+  },
+  "about": {
+    "en": "Capitals, rivers, mountains and one very small country.",
+    "uk": "Столиці, річки, гори й одна зовсім маленька країна.",
+    "de": "Hauptstädte, Flüsse, Berge und ein sehr kleines Land.",
+    "ru": "Столицы, реки, горы и одна совсем маленькая страна."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Homebody",
+        "uk": "Домосід",
+        "de": "Stubenhocker",
+        "ru": "Домосед"
+      },
+      "text": {
+        "en": "Your best journeys are still ahead. Start with a map on the wall.",
+        "uk": "Найкращі подорожі ще попереду. Почни з карти на стіні.",
+        "de": "Deine schönsten Reisen kommen noch. Fang mit einer Karte an der Wand an.",
+        "ru": "Лучшие путешествия ещё впереди. Начни с карты на стене."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Traveller",
+        "uk": "Мандрівник",
+        "de": "Reisender",
+        "ru": "Путешественник"
+      },
+      "text": {
+        "en": "You will not get lost and can suggest a good route to others.",
+        "uk": "Ти не заблукаєш і ще й іншим підкажеш маршрут.",
+        "de": "Du verläufst dich nicht und kannst anderen eine gute Route empfehlen.",
+        "ru": "Ты не заблудишься и ещё другим подскажешь маршрут."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Living atlas",
+        "uk": "Живий атлас",
+        "de": "Lebender Atlas",
+        "ru": "Живой атлас"
+      },
+      "text": {
+        "en": "You need no navigator. The world map is already in your head.",
+        "uk": "Навігатор тобі не потрібен: карта світу вже в голові.",
+        "de": "Du brauchst kein Navi, die Weltkarte ist schon in deinem Kopf.",
+        "ru": "Навигатор тебе не нужен: карта мира уже в голове."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What is the capital of Australia?",
+        "uk": "Яке місто є столицею Австралії?",
+        "de": "Was ist die Hauptstadt von Australien?",
+        "ru": "Какой город столица Австралии?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Melbourne",
+            "uk": "Мельбурн",
+            "de": "Melbourne",
+            "ru": "Мельбурн"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Canberra",
+            "uk": "Канберра",
+            "de": "Canberra",
+            "ru": "Канберра"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Perth",
+            "uk": "Перт",
+            "de": "Perth",
+            "ru": "Перт"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Sydney",
+            "uk": "Сідней",
+            "de": "Sydney",
+            "ru": "Сидней"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which ocean is the largest?",
+        "uk": "Який океан найбільший?",
+        "de": "Welcher Ozean ist der größte?",
+        "ru": "Какой океан самый большой?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Arctic",
+            "uk": "Північний Льодовитий",
+            "de": "Arktischer Ozean",
+            "ru": "Северный Ледовитый"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Atlantic",
+            "uk": "Атлантичний",
+            "de": "Atlantik",
+            "ru": "Атлантический"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Pacific",
+            "uk": "Тихий",
+            "de": "Pazifik",
+            "ru": "Тихий"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Indian",
+            "uk": "Індійський",
+            "de": "Indischer Ozean",
+            "ru": "Индийский"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which river flows through Vienna, Bratislava, Budapest and Belgrade?",
+        "uk": "Яка річка тече через Відень, Братиславу, Будапешт і Белград?",
+        "de": "Welcher Fluss fließt durch Wien, Bratislava, Budapest und Belgrad?",
+        "ru": "Какая река течёт через Вену, Братиславу, Будапешт и Белград?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Rhine",
+            "uk": "Рейн",
+            "de": "Rhein",
+            "ru": "Рейн"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Danube",
+            "uk": "Дунай",
+            "de": "Donau",
+            "ru": "Дунай"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Vistula",
+            "uk": "Вісла",
+            "de": "Weichsel",
+            "ru": "Висла"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Elbe",
+            "uk": "Ельба",
+            "de": "Elbe",
+            "ru": "Эльба"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which mountain is the highest above sea level?",
+        "uk": "Яка гора найвища над рівнем моря?",
+        "de": "Welcher Berg ist der höchste über dem Meeresspiegel?",
+        "ru": "Какая гора самая высокая над уровнем моря?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "K2",
+            "uk": "К2",
+            "de": "K2",
+            "ru": "К2"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Mont Blanc",
+            "uk": "Монблан",
+            "de": "Mont Blanc",
+            "ru": "Монблан"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Everest",
+            "uk": "Еверест",
+            "de": "Mount Everest",
+            "ru": "Эверест"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Kilimanjaro",
+            "uk": "Кіліманджаро",
+            "de": "Kilimandscharo",
+            "ru": "Килиманджаро"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which continent has no permanent population?",
+        "uk": "На якому континенті немає постійного населення?",
+        "de": "Welcher Kontinent hat keine ständige Bevölkerung?",
+        "ru": "На каком континенте нет постоянного населения?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "South America",
+            "uk": "Південна Америка",
+            "de": "Südamerika",
+            "ru": "Южная Америка"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Australia",
+            "uk": "Австралія",
+            "de": "Australien",
+            "ru": "Австралия"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Antarctica",
+            "uk": "Антарктида",
+            "de": "Antarktika",
+            "ru": "Антарктида"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Africa",
+            "uk": "Африка",
+            "de": "Afrika",
+            "ru": "Африка"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which countries have no access to the sea?",
+        "uk": "Які країни не мають виходу до моря?",
+        "de": "Welche Länder haben keinen Zugang zum Meer?",
+        "ru": "У каких стран нет выхода к морю?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Mongolia",
+            "uk": "Монголія",
+            "de": "Mongolei",
+            "ru": "Монголия"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Switzerland",
+            "uk": "Швейцарія",
+            "de": "Schweiz",
+            "ru": "Швейцария"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Portugal",
+            "uk": "Португалія",
+            "de": "Portugal",
+            "ru": "Португалия"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Vietnam",
+            "uk": "В'єтнам",
+            "de": "Vietnam",
+            "ru": "Вьетнам"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which city lies on two continents?",
+        "uk": "Яке місто лежить на двох континентах?",
+        "de": "Welche Stadt liegt auf zwei Kontinenten?",
+        "ru": "Какой город лежит на двух континентах?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Athens",
+            "uk": "Афіни",
+            "de": "Athen",
+            "ru": "Афины"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Cairo",
+            "uk": "Каїр",
+            "de": "Kairo",
+            "ru": "Каир"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Istanbul",
+            "uk": "Стамбул",
+            "de": "Istanbul",
+            "ru": "Стамбул"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Lisbon",
+            "uk": "Лісабон",
+            "de": "Lissabon",
+            "ru": "Лиссабон"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which country is the smallest by area?",
+        "uk": "Яка країна найменша за площею?",
+        "de": "Welches Land hat die kleinste Fläche?",
+        "ru": "Какая страна самая маленькая по площади?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Monaco",
+            "uk": "Монако",
+            "de": "Monaco",
+            "ru": "Монако"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Liechtenstein",
+            "uk": "Ліхтенштейн",
+            "de": "Liechtenstein",
+            "ru": "Лихтенштейн"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Malta",
+            "uk": "Мальта",
+            "de": "Malta",
+            "ru": "Мальта"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Vatican City",
+            "uk": "Ватикан",
+            "de": "Vatikanstadt",
+            "ru": "Ватикан"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In which country is Machu Picchu?",
+        "uk": "У якій країні розташоване Мачу-Пікчу?",
+        "de": "In welchem Land liegt Machu Picchu?",
+        "ru": "В какой стране находится Мачу-Пикчу?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Peru",
+            "uk": "Перу",
+            "de": "Peru",
+            "ru": "Перу"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Brazil",
+            "uk": "Бразилія",
+            "de": "Brasilien",
+            "ru": "Бразилия"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Mexico",
+            "uk": "Мексика",
+            "de": "Mexiko",
+            "ru": "Мексика"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Chile",
+            "uk": "Чилі",
+            "de": "Chile",
+            "ru": "Чили"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which line divides the Earth into the Northern and Southern Hemispheres?",
+        "uk": "Яка лінія ділить Землю на Північну й Південну півкулі?",
+        "de": "Welche Linie teilt die Erde in Nord- und Südhalbkugel?",
+        "ru": "Какая линия делит Землю на Северное и Южное полушария?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The equator",
+            "uk": "Екватор",
+            "de": "Der Äquator",
+            "ru": "Экватор"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The date line",
+            "uk": "Лінія зміни дат",
+            "de": "Die Datumsgrenze",
+            "ru": "Линия перемены дат"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The Tropic of Cancer",
+            "uk": "Тропік Рака",
+            "de": "Der Wendekreis des Krebses",
+            "ru": "Тропик Рака"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The prime meridian",
+            "uk": "Нульовий меридіан",
+            "de": "Der Nullmeridian",
+            "ru": "Нулевой меридиан"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

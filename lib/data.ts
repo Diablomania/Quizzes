@@ -27,7 +27,7 @@ export async function getQuizDraft(id: string): Promise<{ quiz: QuizDraft; updat
   const supabase = await createClient();
   const { data, error } = await supabase
     .from("quizzes")
-    .select("id, title, subject, about, updated_at, questions(id, text, answers(id, text, score))")
+    .select("id, title, subject, about, levels, updated_at, questions(id, text, answers(id, text, score))")
     .eq("id", id)
     .order("position", { referencedTable: "questions" })
     .order("position", { referencedTable: "questions.answers" })
@@ -42,7 +42,7 @@ export async function getResults(): Promise<ResultRow[]> {
   const supabase = await createClient();
   const { data, error } = await supabase
     .from("results")
-    .select("id, quiz_id, score, max_score, seconds, finished_at, quizzes(title)")
+    .select("id, quiz_id, score, max_score, seconds, finished_at, quizzes(title, levels)")
     .not("finished_at", "is", null)
     .order("finished_at", { ascending: false })
     .limit(200)
@@ -54,7 +54,7 @@ export async function getResults(): Promise<ResultRow[]> {
         max_score: number;
         seconds: number;
         finished_at: string;
-        quizzes: { title: string };
+        quizzes: Pick<ResultRow, "title" | "levels">;
       }[],
       { merge: false }
     >();
@@ -63,6 +63,7 @@ export async function getResults(): Promise<ResultRow[]> {
     id: row.id,
     quizId: row.quiz_id,
     title: row.quizzes.title,
+    levels: row.quizzes.levels,
     score: row.score,
     maxScore: row.max_score,
     seconds: row.seconds,

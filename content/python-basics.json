@@ -1,0 +1,434 @@
+{
+  "id": "35254363-e83e-59a7-a06d-54182e14b45e",
+  "title": {
+    "en": "Python basics",
+    "uk": "Основи Python",
+    "de": "Python-Grundlagen",
+    "ru": "Основы Python"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "Lists, slices, dictionaries and one famous trap.",
+    "uk": "Списки, зрізи, словники й одна відома пастка.",
+    "de": "Listen, Slices, Dictionaries und eine berühmte Falle.",
+    "ru": "Списки, срезы, словари и одна известная ловушка."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Beginner",
+        "uk": "Новачок",
+        "de": "Einsteiger",
+        "ru": "Новичок"
+      },
+      "text": {
+        "en": "A good start: now you know what to read about next.",
+        "uk": "Гарний початок: тепер відомо, про що читати далі.",
+        "de": "Ein guter Anfang: Jetzt weißt du, worüber du als Nächstes lesen kannst.",
+        "ru": "Хорошее начало: теперь понятно, о чём читать дальше."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Confident",
+        "uk": "Впевнений рівень",
+        "de": "Sicher",
+        "ru": "Уверенный уровень"
+      },
+      "text": {
+        "en": "You know the basics. A few gaps are left, and they are easy to close.",
+        "uk": "Основи ти знаєш. Лишилося кілька прогалин, і їх легко закрити.",
+        "de": "Die Grundlagen sitzen. Ein paar Lücken sind noch da, und die sind schnell geschlossen.",
+        "ru": "Основы ты знаешь. Осталось несколько пробелов, и их легко закрыть."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Pro",
+        "uk": "Профі",
+        "de": "Profi",
+        "ru": "Профи"
+      },
+      "text": {
+        "en": "You could explain this topic to others.",
+        "uk": "Ти можеш пояснювати цю тему іншим.",
+        "de": "Du kannst dieses Thema anderen erklären.",
+        "ru": "Ты можешь объяснять эту тему другим."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What is \"hello\"[1]?",
+        "uk": "Що дасть \"hello\"[1]?",
+        "de": "Was ist \"hello\"[1]?",
+        "ru": "Что даст \"hello\"[1]?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "\"h\""
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "\"l\""
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "\"e\""
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "\"he\""
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which types cannot be changed after they are created?",
+        "uk": "Які типи не можна змінити після створення?",
+        "de": "Welche Typen kann man nach dem Erstellen nicht mehr ändern?",
+        "ru": "Какие типы нельзя изменить после создания?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "tuple"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "str"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "dict"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "list"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is 7 // 2?",
+        "uk": "Скільки буде 7 // 2?",
+        "de": "Was ergibt 7 // 2?",
+        "ru": "Сколько будет 7 // 2?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "3.5"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "4"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "3"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "1"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does list(range(1, 5)) give?",
+        "uk": "Що дасть list(range(1, 5))?",
+        "de": "Was ergibt list(range(1, 5))?",
+        "ru": "Что даст list(range(1, 5))?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "[1, 5]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "[1, 2, 3, 4, 5]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "[0, 1, 2, 3, 4]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "[1, 2, 3, 4]"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which keyword starts a function definition?",
+        "uk": "З якого ключового слова починається опис функції?",
+        "de": "Mit welchem Schlüsselwort beginnt eine Funktionsdefinition?",
+        "ru": "С какого ключевого слова начинается описание функции?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "func"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "function"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "def"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "fn"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is [x * x for x in range(4)]?",
+        "uk": "Що дасть [x * x for x in range(4)]?",
+        "de": "Was ergibt [x * x for x in range(4)]?",
+        "ru": "Что даст [x * x for x in range(4)]?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "[1, 4, 9, 16]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "[0, 1, 2, 3]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "[0, 2, 4, 6]"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "[0, 1, 4, 9]"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does {\"a\": 1}.get(\"b\", 0) return?",
+        "uk": "Що поверне {\"a\": 1}.get(\"b\", 0)?",
+        "de": "Was gibt {\"a\": 1}.get(\"b\", 0) zurück?",
+        "ru": "Что вернёт {\"a\": 1}.get(\"b\", 0)?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "None"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "1"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "0"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "It raises a KeyError",
+            "uk": "Виникне KeyError",
+            "de": "Es gibt einen KeyError",
+            "ru": "Возникнет KeyError"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does with open(\"notes.txt\") as f: take care of?",
+        "uk": "Про що подбає with open(\"notes.txt\") as f:?",
+        "de": "Worum kümmert sich with open(\"notes.txt\") as f:?",
+        "ru": "О чём позаботится with open(\"notes.txt\") as f:?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Creating the file if it is missing",
+            "uk": "Створить файл, якщо його немає",
+            "de": "Um das Anlegen der Datei, falls sie fehlt",
+            "ru": "Создаст файл, если его нет"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Closing the file, even after an error",
+            "uk": "Закриє файл навіть після помилки",
+            "de": "Um das Schließen der Datei, auch nach einem Fehler",
+            "ru": "Закроет файл даже после ошибки"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Locking the file for other programs",
+            "uk": "Заблокує файл для інших програм",
+            "de": "Um das Sperren der Datei für andere Programme",
+            "ru": "Заблокирует файл для других программ"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Making a backup copy of the file",
+            "uk": "Зробить резервну копію файлу",
+            "de": "Um eine Sicherungskopie der Datei",
+            "ru": "Сделает резервную копию файла"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which values count as false in an if?",
+        "uk": "Які значення в if вважаються хибними?",
+        "de": "Welche Werte gelten in einem if als falsch?",
+        "ru": "Какие значения в if считаются ложными?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "0"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "\"False\""
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "[]"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "[0]"
+          },
+          "score": -2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is the trap in def add(item, items=[]):?",
+        "uk": "Яка пастка в def add(item, items=[]):?",
+        "de": "Was ist die Falle in def add(item, items=[]):?",
+        "ru": "Какая ловушка в def add(item, items=[]):?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The same list is reused in every call",
+            "uk": "Той самий список використовується в усіх викликах",
+            "de": "Dieselbe Liste wird bei jedem Aufruf wiederverwendet",
+            "ru": "Один и тот же список используется во всех вызовах"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The function works only once",
+            "uk": "Функція спрацює лише раз",
+            "de": "Die Funktion klappt nur einmal",
+            "ru": "Функция сработает только раз"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "An empty list is not allowed there",
+            "uk": "Порожній список там заборонено",
+            "de": "Eine leere Liste ist dort nicht erlaubt",
+            "ru": "Пустой список там запрещён"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "items is always None inside",
+            "uk": "items усередині завжди None",
+            "de": "items ist innen immer None",
+            "ru": "items внутри всегда None"
+          },
+          "score": -1
+        }
+      ]
+    }
+  ]
+}

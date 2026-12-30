@@ -2,6 +2,8 @@
 
 import { useActionState } from "react";
 import type { FormState } from "@/actions/auth";
+import type { Key } from "@/lib/i18n/translate";
+import { useT } from "./i18n";
 
 type Field = "name" | "email" | "password" | "new-password";
 
@@ -13,31 +15,32 @@ export function AuthForm({
 }: {
   action: (state: FormState, form: FormData) => Promise<FormState>;
   fields: Field[];
-  submit: string;
+  submit: Key;
 }) {
+  const t = useT();
   const [state, formAction, pending] = useActionState(action, {});
 
   return (
     <form action={formAction} className="space-y-5">
       {state.error && (
-        <p role="alert" className="border-l-4 border-danger bg-white px-4 py-3 text-danger">
-          {state.error}
+        <p role="alert" className="border-l-4 border-danger bg-paper px-4 py-3 text-danger">
+          {t(state.error)}
         </p>
       )}
       {state.notice && (
-        <p role="status" className="border-l-4 border-pass bg-white px-4 py-3 text-pass">
-          {state.notice}
+        <p role="status" className="border-l-4 border-pass bg-paper px-4 py-3 text-pass">
+          {t(state.notice.key, state.notice.vars)}
         </p>
       )}
       {fields.includes("name") && (
         <label className="block space-y-1.5">
-          <span className="font-semibold">Name</span>
+          <span className="font-semibold">{t("auth.name")}</span>
           <input name="name" className="field" required maxLength={55} autoComplete="name" defaultValue={state.name} />
         </label>
       )}
       {fields.includes("email") && (
         <label className="block space-y-1.5">
-          <span className="font-semibold">Email</span>
+          <span className="font-semibold">{t("auth.email")}</span>
           <input
             name="email"
             type="email"
@@ -50,14 +53,14 @@ export function AuthForm({
       )}
       {fields.includes("password") && (
         <label className="block space-y-1.5">
-          <span className="font-semibold">Password</span>
+          <span className="font-semibold">{t("auth.password")}</span>
           <input name="password" type="password" className="field" required autoComplete="current-password" />
         </label>
       )}
       {fields.includes("new-password") && (
         <label className="block space-y-1.5">
           <span className="font-semibold">
-            Password <span className="font-normal text-muted">(at least 8 characters)</span>
+            {t("auth.password")} <span className="font-normal text-muted">{t("auth.passwordHint")}</span>
           </span>
           <input
             name="password"
@@ -71,7 +74,7 @@ export function AuthForm({
         </label>
       )}
       <button className="btn btn-primary w-full" disabled={pending}>
-        {pending ? "One moment…" : submit}
+        {pending ? t("auth.wait") : t(submit)}
       </button>
     </form>
   );

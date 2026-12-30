@@ -1,0 +1,479 @@
+{
+  "id": "2541a1e3-4145-5541-b1c8-308bb96acfd4",
+  "title": {
+    "en": "Networks and HTTP",
+    "uk": "Мережі та HTTP",
+    "de": "Netzwerke und HTTP",
+    "ru": "Сети и HTTP"
+  },
+  "subject": {
+    "en": "IT"
+  },
+  "about": {
+    "en": "What happens between typing an address and seeing the page.",
+    "uk": "Що відбувається між уведенням адреси й появою сторінки.",
+    "de": "Was zwischen dem Eintippen der Adresse und der fertigen Seite passiert.",
+    "ru": "Что происходит между вводом адреса и появлением страницы."
+  },
+  "levels": [
+    {
+      "min": 0,
+      "title": {
+        "en": "Beginner",
+        "uk": "Новачок",
+        "de": "Einsteiger",
+        "ru": "Новичок"
+      },
+      "text": {
+        "en": "A good start: now you know what to read about next.",
+        "uk": "Гарний початок: тепер відомо, про що читати далі.",
+        "de": "Ein guter Anfang: Jetzt weißt du, worüber du als Nächstes lesen kannst.",
+        "ru": "Хорошее начало: теперь понятно, о чём читать дальше."
+      }
+    },
+    {
+      "min": 40,
+      "title": {
+        "en": "Confident",
+        "uk": "Впевнений рівень",
+        "de": "Sicher",
+        "ru": "Уверенный уровень"
+      },
+      "text": {
+        "en": "You know the basics. A few gaps are left, and they are easy to close.",
+        "uk": "Основи ти знаєш. Лишилося кілька прогалин, і їх легко закрити.",
+        "de": "Die Grundlagen sitzen. Ein paar Lücken sind noch da, und die sind schnell geschlossen.",
+        "ru": "Основы ты знаешь. Осталось несколько пробелов, и их легко закрыть."
+      }
+    },
+    {
+      "min": 75,
+      "title": {
+        "en": "Pro",
+        "uk": "Профі",
+        "de": "Profi",
+        "ru": "Профи"
+      },
+      "text": {
+        "en": "You could explain this topic to others.",
+        "uk": "Ти можеш пояснювати цю тему іншим.",
+        "de": "Du kannst dieses Thema anderen erklären.",
+        "ru": "Ты можешь объяснять эту тему другим."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "text": {
+        "en": "What does DNS do?",
+        "uk": "Що робить DNS?",
+        "de": "Was macht DNS?",
+        "ru": "Что делает DNS?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Gives your computer its host name",
+            "uk": "Дає твоєму комп'ютеру ім'я",
+            "de": "Es gibt deinem Computer seinen Namen",
+            "ru": "Даёт твоему компьютеру имя"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Stores copies of web pages",
+            "uk": "Зберігає копії вебсторінок",
+            "de": "Es speichert Kopien von Webseiten",
+            "ru": "Хранит копии веб-страниц"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Encrypts the data you send",
+            "uk": "Шифрує дані, які ти надсилаєш",
+            "de": "Es verschlüsselt die Daten, die du sendest",
+            "ru": "Шифрует данные, которые ты отправляешь"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Turns domain names into IP addresses",
+            "uk": "Перетворює імена сайтів на IP-адреси",
+            "de": "Es übersetzt Domainnamen in IP-Adressen",
+            "ru": "Превращает имена сайтов в IP-адреса"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does the status code 404 mean?",
+        "uk": "Що означає код 404?",
+        "de": "Was bedeutet der Statuscode 404?",
+        "ru": "Что означает код 404?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "The server has crashed",
+            "uk": "Сервер упав",
+            "de": "Der Server ist abgestürzt",
+            "ru": "Сервер упал"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "The page was not found",
+            "uk": "Сторінку не знайдено",
+            "de": "Die Seite wurde nicht gefunden",
+            "ru": "Страница не найдена"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "The page has moved for good",
+            "uk": "Сторінка переїхала назавжди",
+            "de": "Die Seite ist dauerhaft umgezogen",
+            "ru": "Страница переехала навсегда"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "You have to log in first",
+            "uk": "Спершу треба увійти",
+            "de": "Du musst dich erst anmelden",
+            "ru": "Сначала нужно войти"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which status codes report a problem on the server's side?",
+        "uk": "Які коди говорять про проблему на боці сервера?",
+        "de": "Welche Statuscodes melden ein Problem auf der Serverseite?",
+        "ru": "Какие коды говорят о проблеме на стороне сервера?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "301"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "403"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "500"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "503"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does HTTPS add to HTTP?",
+        "uk": "Що HTTPS додає до HTTP?",
+        "de": "Was fügt HTTPS zu HTTP hinzu?",
+        "ru": "Что HTTPS добавляет к HTTP?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Protection from viruses in files",
+            "uk": "Захист від вірусів у файлах",
+            "de": "Schutz vor Viren in Dateien",
+            "ru": "Защиту от вирусов в файлах"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Faster downloads of large files",
+            "uk": "Швидше завантаження великих файлів",
+            "de": "Schnellere Downloads großer Dateien",
+            "ru": "Более быструю загрузку больших файлов"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A guarantee that the site is honest",
+            "uk": "Гарантію, що сайт чесний",
+            "de": "Eine Garantie, dass die Seite ehrlich ist",
+            "ru": "Гарантию, что сайт честный"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Encryption and a check of who the server is",
+            "uk": "Шифрування і перевірку, що це той самий сервер",
+            "de": "Verschlüsselung und eine Prüfung, wer der Server ist",
+            "ru": "Шифрование и проверку, что это тот самый сервер"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which method is meant for reading data without changing it?",
+        "uk": "Який метод призначено для читання даних без їх зміни?",
+        "de": "Welche Methode ist zum Lesen von Daten gedacht, ohne sie zu ändern?",
+        "ru": "Какой метод предназначен для чтения данных без их изменения?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "DELETE"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "GET"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "PUT"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "POST"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which of these is a private address from a home network?",
+        "uk": "Яка з цих адрес приватна, з домашньої мережі?",
+        "de": "Welche dieser Adressen ist eine private aus einem Heimnetz?",
+        "ru": "Какой из этих адресов частный, из домашней сети?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "1.1.1.1"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "8.8.8.8"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "9.9.9.9"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "192.168.1.10"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Which port does HTTPS use by default?",
+        "uk": "Який порт HTTPS використовує за замовчуванням?",
+        "de": "Welchen Port nutzt HTTPS standardmäßig?",
+        "ru": "Какой порт HTTPS использует по умолчанию?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "22"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "25"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "80"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "443"
+          },
+          "score": 3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What does TCP do that UDP does not?",
+        "uk": "Що робить TCP, чого не робить UDP?",
+        "de": "Was macht TCP, das UDP nicht macht?",
+        "ru": "Что делает TCP, чего не делает UDP?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Encrypts everything it sends",
+            "uk": "Шифрує все, що надсилає",
+            "de": "Es verschlüsselt alles, was es sendet",
+            "ru": "Шифрует всё, что отправляет"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Puts the data in the right order",
+            "uk": "Розставляє дані в правильному порядку",
+            "de": "Es bringt die Daten in die richtige Reihenfolge",
+            "ru": "Расставляет данные в правильном порядке"
+          },
+          "score": 2
+        },
+        {
+          "text": {
+            "en": "Works without any connection",
+            "uk": "Працює без жодного з'єднання",
+            "de": "Es funktioniert ganz ohne Verbindung",
+            "ru": "Работает без всякого соединения"
+          },
+          "score": -2
+        },
+        {
+          "text": {
+            "en": "Sends lost packets again",
+            "uk": "Повторно надсилає втрачені пакети",
+            "de": "Es sendet verlorene Pakete erneut",
+            "ru": "Повторно отправляет потерянные пакеты"
+          },
+          "score": 2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is the main job of a router?",
+        "uk": "Яке головне завдання роутера?",
+        "de": "Was ist die Hauptaufgabe eines Routers?",
+        "ru": "Какая главная задача роутера?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "Passing data between networks",
+            "uk": "Передавати дані між мережами",
+            "de": "Daten zwischen Netzwerken weiterleiten",
+            "ru": "Передавать данные между сетями"
+          },
+          "score": 3
+        },
+        {
+          "text": {
+            "en": "Storing the sites you visit",
+            "uk": "Зберігати сайти, які ти відвідуєш",
+            "de": "Besuchte Webseiten speichern",
+            "ru": "Хранить сайты, которые ты посещаешь"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Turning domain names into addresses",
+            "uk": "Перетворювати імена сайтів на адреси",
+            "de": "Domainnamen in Adressen übersetzen",
+            "ru": "Превращать имена сайтов в адреса"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "Checking files for viruses",
+            "uk": "Перевіряти файли на віруси",
+            "de": "Dateien auf Viren prüfen",
+            "ru": "Проверять файлы на вирусы"
+          },
+          "score": -1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What is a cookie?",
+        "uk": "Що таке cookie?",
+        "de": "Was ist ein Cookie?",
+        "ru": "Что такое cookie?"
+      },
+      "answers": [
+        {
+          "text": {
+            "en": "A program that a site installs on your computer",
+            "uk": "Програма, яку сайт установлює на комп'ютер",
+            "de": "Ein Programm, das eine Seite auf dem Computer installiert",
+            "ru": "Программа, которую сайт устанавливает на компьютер"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A picture that loads together with the page",
+            "uk": "Картинка, що завантажується разом зі сторінкою",
+            "de": "Ein Bild, das mit der Seite geladen wird",
+            "ru": "Картинка, которая загружается вместе со страницей"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A saved copy of the whole web page",
+            "uk": "Збережена копія всієї сторінки",
+            "de": "Eine gespeicherte Kopie der ganzen Seite",
+            "ru": "Сохранённая копия всей страницы"
+          },
+          "score": -1
+        },
+        {
+          "text": {
+            "en": "A small piece of data a site keeps in your browser",
+            "uk": "Маленький шматок даних, який сайт тримає в браузері",
+            "de": "Ein kleines Stück Daten, das eine Seite im Browser ablegt",
+            "ru": "Маленький кусочек данных, который сайт держит в браузере"
+          },
+          "score": 3
+        }
+      ]
+    }
+  ]
+}

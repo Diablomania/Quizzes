@@ -1,19 +1,20 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { signup } from "@/actions/auth";
 import { AuthForm } from "@/components/auth-form";
 import { GuestPanel } from "@/components/guest-panel";
+import { T } from "@/components/i18n";
+import { pageTitle } from "@/lib/i18n/server";
 
-export const metadata: Metadata = { title: "Create an account" };
+export const generateMetadata = pageTitle("auth.signup");
 
 export default function SignupPage() {
   return (
-    <GuestPanel title="Create an account">
-      <AuthForm action={signup} fields={["name", "email", "new-password"]} submit="Create account" />
+    <GuestPanel title="auth.signup">
+      <AuthForm action={signup} fields={["name", "email", "new-password"]} submit="auth.signup.submit" />
       <p className="mt-6">
-        Already have one?{" "}
+        <T k="auth.haveAccount" />{" "}
         <Link href="/login" className="link">
-          Log in
+          <T k="auth.login" />
         </Link>
       </p>
     </GuestPanel>

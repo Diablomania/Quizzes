@@ -3,9 +3,15 @@
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { explain } from "@/lib/errors";
+import type { Key, Vars } from "@/lib/i18n/translate";
 import { createClient } from "@/lib/supabase";
 
-export type FormState = { error?: string; notice?: string; name?: string; email?: string };
+export type FormState = {
+  error?: Key;
+  notice?: { key: Key; vars?: Vars };
+  name?: string;
+  email?: string;
+};
 
 const MIN_PASSWORD = 8;
 
@@ -35,9 +41,9 @@ export async function signup(_: FormState, form: FormData): Promise<FormState> {
   const email = text(form, "email");
   const password = String(form.get("password") ?? "");
 
-  if (!name) return { name, email, error: "Enter your name." };
+  if (!name) return { name, email, error: "error.noName" };
   if (password.length < MIN_PASSWORD) {
-    return { name, email, error: `Use at least ${MIN_PASSWORD} characters in the password.` };
+    return { name, email, error: "error.shortPassword" };
   }
 
   const supabase = await createClient();
@@ -48,7 +54,7 @@ export async function signup(_: FormState, form: FormData): Promise<FormState> {
   });
   if (error) return { name, email, error: explain(error) };
   if (!data.session) {
-    return { notice: `Almost done. Open the link we sent to ${email} to confirm your email.` };
+    return { notice: { key: "notice.checkEmail", vars: { email } } };
   }
   redirect("/");
 }
@@ -60,16 +66,16 @@ export async function requestPasswordReset(_: FormState, form: FormData): Promis
     redirectTo: await callbackUrl("?next=/account"),
   });
   if (error) return { email, error: explain(error) };
-  return { notice: `If ${email} has an account, a link to set a new password is on its way.` };
+  return { notice: { key: "notice.resetSent", vars: { email } } };
 }
 
 export async function changePassword(_: FormState, form: FormData): Promise<FormState> {
   const password = String(form.get("password") ?? "");
   if (password.length < MIN_PASSWORD) {
-    return { error: `Use at least ${MIN_PASSWORD} characters in the password.` };
+    return { error: "error.shortPassword" };
   }
   const supabase = await createClient();
   const { error } = await supabase.auth.updateUser({ password });
   if (error) return { error: explain(error) };
-  return { notice: "Password changed." };
+  return { notice: { key: "notice.passwordChanged" } };
 }
